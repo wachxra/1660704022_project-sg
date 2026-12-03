@@ -1,0 +1,4680 @@
+fileFormatVersion: 2
+guid: e8e7e486f59486a4fb042c294731a142
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 17140724225868614
+    second: Yellow-Wood_Button_0
+  - first:
+      213: -5096976509614043076
+    second: Yellow-Wood_Button_1
+  - first:
+      213: 3948108989453973839
+    second: Yellow-Wood_Button_2
+  - first:
+      213: -3753789456790366849
+    second: Yellow-Wood_Button_3
+  - first:
+      213: -2291865162038337984
+    second: Yellow-Wood_Button_4
+  - first:
+      213: -2928950028249859394
+    second: Yellow-Wood_Button_5
+  - first:
+      213: 8424965272208417750
+    second: Yellow-Wood_Button_6
+  - first:
+      213: -9163549898809719978
+    second: Yellow-Wood_Button_7
+  - first:
+      213: -5660886877577577975
+    second: Yellow-Wood_Button_8
+  - first:
+      213: 2318533092189295893
+    second: Yellow-Wood_Button_9
+  - first:
+      213: -2393303719088431747
+    second: Yellow-Wood_Button_10
+  - first:
+      213: -8998420888838784065
+    second: Yellow-Wood_Button_11
+  - first:
+      213: -1815597481427273112
+    second: Yellow-Wood_Button_12
+  - first:
+      213: -5318257297046801541
+    second: Yellow-Wood_Button_13
+  - first:
+      213: 8213020862589049919
+    second: Yellow-Wood_Button_14
+  - first:
+      213: -7806562166975012107
+    second: Yellow-Wood_Button_15
+  - first:
+      213: 1683217874240502527
+    second: Yellow-Wood_Button_16
+  - first:
+      213: -8288596582868056338
+    second: Yellow-Wood_Button_17
+  - first:
+      213: 678755205390867141
+    second: Yellow-Wood_Button_18
+  - first:
+      213: -6062761338064529525
+    second: Yellow-Wood_Button_19
+  - first:
+      213: 553895524595262903
+    second: Yellow-Wood_Button_20
+  - first:
+      213: -4288962954153138875
+    second: Yellow-Wood_Button_21
+  - first:
+      213: -5704814813612993096
+    second: Yellow-Wood_Button_22
+  - first:
+      213: 6705299625209349170
+    second: Yellow-Wood_Button_23
+  - first:
+      213: 4286065741077303940
+    second: Yellow-Wood_Button_24
+  - first:
+      213: 369992896848873411
+    second: Yellow-Wood_Button_25
+  - first:
+      213: -121215465845401771
+    second: Yellow-Wood_Button_26
+  - first:
+      213: -3586112290700584482
+    second: Yellow-Wood_Button_27
+  - first:
+      213: -3754014793095837555
+    second: Yellow-Wood_Button_28
+  - first:
+      213: -145247268022152591
+    second: Yellow-Wood_Button_29
+  - first:
+      213: -7553261728533821162
+    second: Yellow-Wood_Button_30
+  - first:
+      213: -4213685588149730314
+    second: Yellow-Wood_Button_31
+  - first:
+      213: 7855827527525639240
+    second: Yellow-Wood_Button_32
+  - first:
+      213: 8519801887870874975
+    second: Yellow-Wood_Button_33
+  - first:
+      213: 8012411391574969710
+    second: Yellow-Wood_Button_34
+  - first:
+      213: -2659430102346406169
+    second: Yellow-Wood_Button_35
+  - first:
+      213: 7909386322110591449
+    second: Yellow-Wood_Button_36
+  - first:
+      213: -1020681961283767371
+    second: Yellow-Wood_Button_37
+  - first:
+      213: 2700881466227775306
+    second: Yellow-Wood_Button_38
+  - first:
+      213: -5535506739888839270
+    second: Yellow-Wood_Button_39
+  - first:
+      213: 4323108503754853893
+    second: Yellow-Wood_Button_40
+  - first:
+      213: 3908865943627307619
+    second: Yellow-Wood_Button_41
+  - first:
+      213: 2462385848020406358
+    second: Yellow-Wood_Button_42
+  - first:
+      213: -8148647390435453411
+    second: Yellow-Wood_Button_43
+  - first:
+      213: -5871023113865648052
+    second: Yellow-Wood_Button_44
+  - first:
+      213: -4703954561883253892
+    second: Yellow-Wood_Button_45
+  - first:
+      213: -1320356050955231448
+    second: Yellow-Wood_Button_46
+  - first:
+      213: -7113896375960795950
+    second: Yellow-Wood_Button_47
+  - first:
+      213: -7161353237960950757
+    second: Yellow-Wood_Button_48
+  - first:
+      213: -7072723587754507920
+    second: Yellow-Wood_Button_49
+  - first:
+      213: -7941752877209197679
+    second: Yellow-Wood_Button_50
+  - first:
+      213: 1835885625519619334
+    second: Yellow-Wood_Button_51
+  - first:
+      213: -4416766023673034120
+    second: Yellow-Wood_Button_52
+  - first:
+      213: 3371487472729494320
+    second: Yellow-Wood_Button_53
+  - first:
+      213: -3400073232599894897
+    second: Yellow-Wood_Button_54
+  - first:
+      213: 5288709814195579146
+    second: Yellow-Wood_Button_55
+  - first:
+      213: 5027700372684099751
+    second: Yellow-Wood_Button_56
+  - first:
+      213: -937822769888638156
+    second: Yellow-Wood_Button_57
+  - first:
+      213: -8960910640408074242
+    second: Yellow-Wood_Button_58
+  - first:
+      213: 616715185382539440
+    second: Yellow-Wood_Button_59
+  - first:
+      213: -3572779518794513536
+    second: Yellow-Wood_Button_60
+  - first:
+      213: 6950282629832601620
+    second: Yellow-Wood_Button_61
+  - first:
+      213: 1024376978202410567
+    second: Yellow-Wood_Button_62
+  - first:
+      213: -4052623137344876927
+    second: Yellow-Wood_Button_63
+  - first:
+      213: -7110851549700191310
+    second: Yellow-Wood_Button_64
+  - first:
+      213: -1625822849754259932
+    second: Yellow-Wood_Button_65
+  - first:
+      213: -1483976505213802837
+    second: Yellow-Wood_Button_66
+  - first:
+      213: 8029881746022861427
+    second: Yellow-Wood_Button_67
+  - first:
+      213: -8057087999560620549
+    second: Yellow-Wood_Button_68
+  - first:
+      213: 6584761084885382172
+    second: Yellow-Wood_Button_69
+  - first:
+      213: -3009304770066896457
+    second: Yellow-Wood_Button_70
+  - first:
+      213: 6305186163010753659
+    second: Yellow-Wood_Button_71
+  - first:
+      213: 2041538095440345900
+    second: Yellow-Wood_Button_72
+  - first:
+      213: -1888926949037376242
+    second: Yellow-Wood_Button_73
+  - first:
+      213: -3006626860481961963
+    second: Yellow-Wood_Button_74
+  - first:
+      213: 2947315907965220124
+    second: Yellow-Wood_Button_75
+  - first:
+      213: 5777943199311012660
+    second: Yellow-Wood_Button_76
+  - first:
+      213: 4992351747244527776
+    second: Yellow-Wood_Button_77
+  - first:
+      213: -5588024543280648878
+    second: Yellow-Wood_Button_78
+  - first:
+      213: 3528195900337920851
+    second: Yellow-Wood_Button_79
+  - first:
+      213: -2391509364700891630
+    second: Yellow-Wood_Button_80
+  - first:
+      213: 8416292680491169769
+    second: Yellow-Wood_Button_81
+  - first:
+      213: 4867588457581828471
+    second: Yellow-Wood_Button_82
+  - first:
+      213: 1374192384861567409
+    second: Yellow-Wood_Button_83
+  - first:
+      213: -1950512738096670515
+    second: Yellow-Wood_Button_84
+  - first:
+      213: 2918108290784343006
+    second: Yellow-Wood_Button_85
+  - first:
+      213: -8472344380176964869
+    second: Yellow-Wood_Button_86
+  - first:
+      213: -2762422868704147613
+    second: Yellow-Wood_Button_87
+  - first:
+      213: -3252987713308825344
+    second: Yellow-Wood_Button_88
+  - first:
+      213: -794709537919884749
+    second: Yellow-Wood_Button_89
+  - first:
+      213: 4913036774457395284
+    second: Yellow-Wood_Button_90
+  - first:
+      213: 8649416066760472400
+    second: Yellow-Wood_Button_91
+  - first:
+      213: 1736070847129766487
+    second: Yellow-Wood_Button_92
+  - first:
+      213: 7437496377337157745
+    second: Yellow-Wood_Button_93
+  - first:
+      213: -3770809749295646151
+    second: Yellow-Wood_Button_94
+  - first:
+      213: 3619727511671060030
+    second: Yellow-Wood_Button_95
+  - first:
+      213: -3807061106883858615
+    second: Yellow-Wood_Button_96
+  - first:
+      213: -597404885640428231
+    second: Yellow-Wood_Button_97
+  - first:
+      213: 3678256225102648346
+    second: Yellow-Wood_Button_98
+  - first:
+      213: -5673092579687190602
+    second: Yellow-Wood_Button_99
+  - first:
+      213: -6974792923274094379
+    second: Yellow-Wood_Button_100
+  - first:
+      213: 7928491159019961934
+    second: Yellow-Wood_Button_101
+  - first:
+      213: 143049707461033937
+    second: Yellow-Wood_Button_102
+  - first:
+      213: -7313076633198488005
+    second: Yellow-Wood_Button_103
+  - first:
+      213: -7335633329411452062
+    second: Yellow-Wood_Button_104
+  - first:
+      213: -9195941297743564032
+    second: Yellow-Wood_Button_105
+  - first:
+      213: 499900858656168085
+    second: Yellow-Wood_Button_106
+  - first:
+      213: -2163667350901020232
+    second: Yellow-Wood_Button_107
+  - first:
+      213: -5893403139926441464
+    second: Yellow-Wood_Button_108
+  - first:
+      213: -1739198989748916442
+    second: Yellow-Wood_Button_109
+  - first:
+      213: 1950748079535924894
+    second: Yellow-Wood_Button_110
+  - first:
+      213: -1464341668105696744
+    second: Yellow-Wood_Button_111
+  - first:
+      213: 400935907229901877
+    second: Yellow-Wood_Button_112
+  - first:
+      213: -2148615665131788640
+    second: Yellow-Wood_Button_113
+  - first:
+      213: 1196246194600615124
+    second: Yellow-Wood_Button_114
+  - first:
+      213: -7386229727115618257
+    second: Yellow-Wood_Button_115
+  - first:
+      213: 2502396792891378950
+    second: Yellow-Wood_Button_116
+  - first:
+      213: 6600061671778262375
+    second: Yellow-Wood_Button_117
+  - first:
+      213: 3424936810299602920
+    second: Yellow-Wood_Button_118
+  - first:
+      213: -4785611368283122528
+    second: Yellow-Wood_Button_119
+  - first:
+      213: -4747043672753252732
+    second: Yellow-Wood_Button_120
+  - first:
+      213: 5592364111750854763
+    second: Yellow-Wood_Button_121
+  - first:
+      213: -1926501844088430031
+    second: Yellow-Wood_Button_122
+  - first:
+      213: -2490085171296447051
+    second: Yellow-Wood_Button_123
+  - first:
+      213: 1292895358920322130
+    second: Yellow-Wood_Button_124
+  - first:
+      213: 2378701664733811676
+    second: Yellow-Wood_Button_125
+  - first:
+      213: 5466989431839231035
+    second: Yellow-Wood_Button_126
+  - first:
+      213: -7589409090831933972
+    second: Yellow-Wood_Button_127
+  - first:
+      213: 3658011578881521710
+    second: Yellow-Wood_Button_128
+  - first:
+      213: 5538724099109509707
+    second: Yellow-Wood_Button_129
+  - first:
+      213: 4297722444047946993
+    second: Yellow-Wood_Button_130
+  - first:
+      213: 6711237706593614298
+    second: Yellow-Wood_Button_131
+  - first:
+      213: 7426059727831520383
+    second: Yellow-Wood_Button_132
+  - first:
+      213: 1287341695646845062
+    second: Yellow-Wood_Button_133
+  - first:
+      213: 4575929091007076143
+    second: Yellow-Wood_Button_134
+  - first:
+      213: 197629710491003420
+    second: Yellow-Wood_Button_135
+  - first:
+      213: 7610908714933487954
+    second: Yellow-Wood_Button_136
+  - first:
+      213: 4541382806896210450
+    second: Yellow-Wood_Button_137
+  - first:
+      213: -4358826151211877901
+    second: Yellow-Wood_Button_138
+  - first:
+      213: 3423994788332598045
+    second: Yellow-Wood_Button_139
+  - first:
+      213: 3903585541740892476
+    second: Yellow-Wood_Button_140
+  - first:
+      213: 6667269945598165508
+    second: Yellow-Wood_Button_141
+  - first:
+      213: 6309371450090222844
+    second: Yellow-Wood_Button_142
+  - first:
+      213: -2425575545043140347
+    second: Yellow-Wood_Button_143
+  - first:
+      213: -4364185787075918358
+    second: Yellow-Wood_Button_144
+  - first:
+      213: 1633362417956740612
+    second: Yellow-Wood_Button_145
+  - first:
+      213: 2636368879578973542
+    second: Yellow-Wood_Button_146
+  - first:
+      213: 386462881877807652
+    second: Yellow-Wood_Button_147
+  - first:
+      213: 607945435814570241
+    second: Yellow-Wood_Button_148
+  - first:
+      213: 7869942401970801169
+    second: Yellow-Wood_Button_149
+  - first:
+      213: 4063467456521197468
+    second: Yellow-Wood_Button_150
+  - first:
+      213: 7344798102354972763
+    second: Yellow-Wood_Button_151
+  - first:
+      213: 966672581798011844
+    second: Yellow-Wood_Button_152
+  - first:
+      213: -8135183797683084366
+    second: Yellow-Wood_Button_153
+  - first:
+      213: -1074986764511675839
+    second: Yellow-Wood_Button_154
+  - first:
+      213: -8967252510200652544
+    second: Yellow-Wood_Button_155
+  - first:
+      213: -3477367155004328295
+    second: Yellow-Wood_Button_156
+  - first:
+      213: 9191539816976940073
+    second: Yellow-Wood_Button_157
+  - first:
+      213: -3964329079078881941
+    second: Yellow-Wood_Button_158
+  - first:
+      213: 1085512376087192622
+    second: Yellow-Wood_Button_159
+  - first:
+      213: 5963285980728782745
+    second: Yellow-Wood_Button_160
+  - first:
+      213: 2245946545075406345
+    second: Yellow-Wood_Button_161
+  - first:
+      213: -6535463807270513472
+    second: Yellow-Wood_Button_162
+  - first:
+      213: -1259332712919444779
+    second: Yellow-Wood_Button_163
+  - first:
+      213: 4806722100215535249
+    second: Yellow-Wood_Button_164
+  - first:
+      213: 2102222853005521427
+    second: Yellow-Wood_Button_165
+  - first:
+      213: -905867128408936597
+    second: Yellow-Wood_Button_166
+  - first:
+      213: -6629758572559682428
+    second: Yellow-Wood_Button_167
+  - first:
+      213: -4330986763705835338
+    second: Yellow-Wood_Button_168
+  - first:
+      213: -8646846894243598523
+    second: Yellow-Wood_Button_169
+  - first:
+      213: -1322560714724197866
+    second: Yellow-Wood_Button_170
+  - first:
+      213: 9195485461391258065
+    second: Yellow-Wood_Button_171
+  - first:
+      213: 8745171706503094489
+    second: Yellow-Wood_Button_172
+  - first:
+      213: 6240149825050971021
+    second: Yellow-Wood_Button_173
+  - first:
+      213: -694121418974081128
+    second: Yellow-Wood_Button_174
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_0
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 538
+        width: 132
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6430daad565ec3000800000000000000
+      internalID: 17140724225868614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_1
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 709
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30d1f39ed6e349b0800000000000000
+      internalID: -5096976509614043076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_2
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 666
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f493eea35308ac630800000000000000
+      internalID: 3948108989453973839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_3
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 634
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f755762a06cd7ebc0800000000000000
+      internalID: -3753789456790366849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_4
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 578
+        width: 82
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e9c9727c8a130e0800000000000000
+      internalID: -2291865162038337984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_5
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 522
+        width: 316
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebafb41b7774a57d0800000000000000
+      internalID: -2928950028249859394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_6
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 524
+        width: 152
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d32cf6174d7be470800000000000000
+      internalID: 8424965272208417750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_7
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 591
+        width: 33
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65341e7eae784d080800000000000000
+      internalID: -9163549898809719978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_8
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 681
+        width: 46
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a7154a06d7071b0800000000000000
+      internalID: -5660886877577577975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_9
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 622
+        width: 80
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5155eef20951d2020800000000000000
+      internalID: 2318533092189295893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_10
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 676
+        width: 79
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ddc10a2f649ced0800000000000000
+      internalID: -2393303719088431747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_11
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 675
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb3f4590ef2f1380800000000000000
+      internalID: -8998420888838784065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_12
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 683
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86afe68c5b3bdc6e0800000000000000
+      internalID: -1815597481427273112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_13
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 677
+        width: 55
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7375696a21c136b0800000000000000
+      internalID: -5318257297046801541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_14
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 675
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c1e77c5f28af170800000000000000
+      internalID: 8213020862589049919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_15
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 659
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f26370f11589a390800000000000000
+      internalID: -7806562166975012107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_16
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 663
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa71b11dbdfb5710800000000000000
+      internalID: 1683217874240502527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_17
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 620
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee602af925df8fc80800000000000000
+      internalID: -8288596582868056338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_18
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 538
+        width: 182
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca15ca534c6b6900800000000000000
+      internalID: 678755205390867141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 644
+        width: 62
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8711b65faebcdba0800000000000000
+      internalID: -6062761338064529525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_20
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 659
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5ed228b05dfa700800000000000000
+      internalID: 553895524595262903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_21
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 632
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54564e6caea8a74c0800000000000000
+      internalID: -4288962954153138875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_22
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 642
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b51635072d64d0b0800000000000000
+      internalID: -5704814813612993096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_23
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 540
+        width: 73
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234c921ab720e0d50800000000000000
+      internalID: 6705299625209349170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_24
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 643
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48252ec351a2b7b30800000000000000
+      internalID: 4286065741077303940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_25
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 592
+        width: 22
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c74812549a722500800000000000000
+      internalID: 369992896848873411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_26
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 594
+        width: 101
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55750011d2b515ef0800000000000000
+      internalID: -121215465845401771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_27
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 598
+        width: 71
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed911242fd19b3ec0800000000000000
+      internalID: -3586112290700584482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_28
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 640
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8806ff6f6f07ebc0800000000000000
+      internalID: -3754014793095837555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_29
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 643
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17291f8116afbfdf0800000000000000
+      internalID: -145247268022152591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_30
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 548
+        width: 53
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619403f0a7c6d2790800000000000000
+      internalID: -7553261728533821162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_31
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 624
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3072b584bf585c0800000000000000
+      internalID: -4213685588149730314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_32
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 645
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844a6eaa381850d60800000000000000
+      internalID: 7855827527525639240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_33
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 634
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55fe3b5daa6c3670800000000000000
+      internalID: 8519801887870874975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 546
+        width: 58
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d8e1585bdc13f60800000000000000
+      internalID: 8012411391574969710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_35
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 594
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e669a4896ec71bd0800000000000000
+      internalID: -2659430102346406169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_36
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 626
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d13cb844f8c3cd60800000000000000
+      internalID: 7909386322110591449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_37
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 616
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3380df92fc5d1f0800000000000000
+      internalID: -1020681961283767371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_38
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 610
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4751f632657b7520800000000000000
+      internalID: 2700881466227775306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_39
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 618
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95252dc2fded23b0800000000000000
+      internalID: -5535506739888839270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_40
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 600
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e47c38744cefb30800000000000000
+      internalID: 4323108503754853893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_41
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 626
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a178c9dd41f3630800000000000000
+      internalID: 3908865943627307619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_42
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 604
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650943be1e62c2220800000000000000
+      internalID: 2462385848020406358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_43
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 602
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d165e2d2f503aee80800000000000000
+      internalID: -8148647390435453411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_44
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 607
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c482eed759fe58ea0800000000000000
+      internalID: -5871023113865648052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_45
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 624
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73de53af3238beb0800000000000000
+      internalID: -4703954561883253892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_46
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 546
+        width: 88
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f96cdca272dade0800000000000000
+      internalID: -1320356050955231448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_47
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 609
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d40be5efec564d90800000000000000
+      internalID: -7113896375960795950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_48
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 592
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c7e3c2c23cd9c90800000000000000
+      internalID: -7161353237960950757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_49
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 609
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071cd5dae53a8dd90800000000000000
+      internalID: -7072723587754507920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_50
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 610
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193620cd5d939c190800000000000000
+      internalID: -7941752877209197679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_51
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 619
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60db75ddf306a7910800000000000000
+      internalID: 1835885625519619334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_52
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 617
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a44f6d3be74b2c0800000000000000
+      internalID: -4416766023673034120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_53
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 616
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03398b85efde9ce20800000000000000
+      internalID: 3371487472729494320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_54
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 626
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84b198c86380d0d0800000000000000
+      internalID: -3400073232599894897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_55
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 618
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09ef332e85456940800000000000000
+      internalID: 5288709814195579146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_56
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 614
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a05feed9daf5c540800000000000000
+      internalID: 5027700372684099751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_57
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 603
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43bc38ad82f2cf2f0800000000000000
+      internalID: -937822769888638156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_58
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 600
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7657edf3374a380800000000000000
+      internalID: -8960910640408074242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_59
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 514
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0c05091330f8800800000000000000
+      internalID: 616715185382539440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_60
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 570
+        width: 60
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083467105ffea6ec0800000000000000
+      internalID: -3572779518794513536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_61
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 610
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4107db74a3d547060800000000000000
+      internalID: 6950282629832601620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_62
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 610
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74eb7dd2f61573e00800000000000000
+      internalID: 1024376978202410567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_63
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 608
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e87027ab032c7c0800000000000000
+      internalID: -4052623137344876927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_64
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 600
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb8591c03e215d90800000000000000
+      internalID: -7110851549700191310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_65
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 602
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e1fac6bbaef69e0800000000000000
+      internalID: -1625822849754259932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_66
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 546
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6a4bf1b3bd76be0800000000000000
+      internalID: -1483976505213802837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_67
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 506
+        width: 69
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a061467eedf6f60800000000000000
+      internalID: 8029881746022861427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_68
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 609
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5602617297f2090800000000000000
+      internalID: -8057087999560620549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_69
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 562
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14b863b155c16b50800000000000000
+      internalID: 6584761084885382172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_70
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 578
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9264f614dcc36d0800000000000000
+      internalID: -3009304770066896457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_71
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 583
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74d6f0b865808750800000000000000
+      internalID: 6305186163010753659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_72
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 522
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b362ec410055c10800000000000000
+      internalID: 2041538095440345900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_73
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 578
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0df6f3a2fe29c5e0800000000000000
+      internalID: -1888926949037376242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_74
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 584
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51023d8dcc05646d0800000000000000
+      internalID: -3006626860481961963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_75
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 594
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15ff17e338f6e820800000000000000
+      internalID: 2947315907965220124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_76
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 594
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43321571ab06f2050800000000000000
+      internalID: 5777943199311012660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_77
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 586
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a09f48a675684540800000000000000
+      internalID: 4992351747244527776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_78
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 530
+        width: 89
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25da795d8495372b0800000000000000
+      internalID: -5588024543280648878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_79
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 604
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b91a96a7ba6f030800000000000000
+      internalID: 3528195900337920851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_80
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 611
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216bbff47e6afced0800000000000000
+      internalID: -2391509364700891630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_81
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 607
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7756af99dacc470800000000000000
+      internalID: 8416292680491169769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_82
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 584
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779d4fe99e52d8340800000000000000
+      internalID: 4867588457581828471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_83
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 584
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b978b871bc121310800000000000000
+      internalID: 1374192384861567409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_84
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 562
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc89fdbbff26ee4e0800000000000000
+      internalID: -1950512738096670515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_85
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 576
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3b25897043f7820800000000000000
+      internalID: 2918108290784343006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_86
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 570
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf266c4bcaf2c6a80800000000000000
+      internalID: -8472344380176964869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_87
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 564
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367497f6907e9a9d0800000000000000
+      internalID: -2762422868704147613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_88
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 564
+        width: 42
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0096489e8e01bd2d0800000000000000
+      internalID: -3252987713308825344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_89
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 540
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332aba4c2ef98f4f0800000000000000
+      internalID: -794709537919884749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_90
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 577
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458c6fd7aec9e2440800000000000000
+      internalID: 4913036774457395284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_91
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 582
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05770dd0616e80870800000000000000
+      internalID: 8649416066760472400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_92
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 586
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ac414cc33c71810800000000000000
+      internalID: 1736070847129766487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_93
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 459
+        width: 102
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1789f65bc8b473760800000000000000
+      internalID: 7437496377337157745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_94
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 399
+        width: 63
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a37a9f2846babc0800000000000000
+      internalID: -3770809749295646151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_95
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 538
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36bcd46efadb3230800000000000000
+      internalID: 3619727511671060030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_96
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 562
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f6bfd081a9a2bc0800000000000000
+      internalID: -3807061106883858615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_97
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 562
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935c154fb6795b7f0800000000000000
+      internalID: -597404885640428231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_98
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 539
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14dc1a6c8acb0330800000000000000
+      internalID: 3678256225102648346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_99
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 561
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf27d92b502541b0800000000000000
+      internalID: -5673092579687190602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_100
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 562
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8d6525ace843f90800000000000000
+      internalID: -6974792923274094379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_101
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 554
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4eb532c3b8a70e60800000000000000
+      internalID: 7928491159019961934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_102
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 562
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df307673f63cf100800000000000000
+      internalID: 143049707461033937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_103
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 548
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b369ef66c8bb28a90800000000000000
+      internalID: -7313076633198488005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_104
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 544
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2631aed4a58923a90800000000000000
+      internalID: -7335633329411452062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_105
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 103
+        width: 84
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00376a4ac14716080800000000000000
+      internalID: -9195941297743564032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_106
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 79
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5981d1fae2100f600800000000000000
+      internalID: 499900858656168085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_107
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 95
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b92f69020c19f1e0800000000000000
+      internalID: -2163667350901020232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_108
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 2053
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802438e911d663ea0800000000000000
+      internalID: -5893403139926441464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_109
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 31
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f2c46cbbf1dd7e0800000000000000
+      internalID: -1739198989748916442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_110
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 45
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96a307fa03721b10800000000000000
+      internalID: 1950748079535924894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_111
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ac1c2e20d9dabe0800000000000000
+      internalID: -1464341668105696744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_112
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 95
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53423285519609500800000000000000
+      internalID: 400935907229901877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_113
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 93
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6eaf8bf659e22e0800000000000000
+      internalID: -2148615665131788640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_114
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 83
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc1515739be99010800000000000000
+      internalID: 1196246194600615124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_115
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 95
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28d7d57237de7990800000000000000
+      internalID: -7386229727115618257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_116
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 112
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d0e57ff9c4ab220800000000000000
+      internalID: 2502396792891378950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_117
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 81
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d93023f11289b50800000000000000
+      internalID: 6600061671778262375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_118
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 103
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7311402e1d78f20800000000000000
+      internalID: 3424936810299602920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_119
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 95
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4d968d0d7169db0800000000000000
+      internalID: -4785611368283122528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_120
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 112
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486d6483eec1f1eb0800000000000000
+      internalID: -4747043672753252732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_121
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 82
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b687d8fa7811c9d40800000000000000
+      internalID: 5592364111750854763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_122
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 112
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13269f3a7c0b345e0800000000000000
+      internalID: -1926501844088430031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_123
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 78
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b55860dab0717dd0800000000000000
+      internalID: -2490085171296447051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_124
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 100
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c62389a7941f110800000000000000
+      internalID: 1292895358920322130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_125
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 47
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3d619af88d20120800000000000000
+      internalID: 2378701664733811676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_126
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 166
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c87934ce5aedb40800000000000000
+      internalID: 5466989431839231035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_127
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 101
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced97dd64a00da690800000000000000
+      internalID: -7589409090831933972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_128
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 81
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28bf77662ed3c230800000000000000
+      internalID: 3658011578881521710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_129
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 75
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a515409308ddc40800000000000000
+      internalID: 5538724099109509707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_130
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 0
+        width: 19
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f493b4eac394ab30800000000000000
+      internalID: 4297722444047946993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_131
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 98
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad938b0f22b132d50800000000000000
+      internalID: 6711237706593614298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_132
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f745b3e3af9ae0760800000000000000
+      internalID: 7426059727831520383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_133
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 91
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6884499937e8dd110800000000000000
+      internalID: 1287341695646845062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_134
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 101
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f275ad29347f08f30800000000000000
+      internalID: 4575929091007076143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_135
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 190
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a21e2bc2f1eb200800000000000000
+      internalID: 197629710491003420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_136
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 160
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2590983e6216f9960800000000000000
+      internalID: 7610908714933487954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_137
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2127d120a9b360f30800000000000000
+      internalID: 4541382806896210450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_138
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 128
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f93553a5b65283c0800000000000000
+      internalID: -4358826151211877901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_139
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 118
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d137a5f6e19748f20800000000000000
+      internalID: 3423994788332598045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_140
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 96
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3111dd3e525c2630800000000000000
+      internalID: 3903585541740892476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_141
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 95
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4024409d0b6e68c50800000000000000
+      internalID: 6667269945598165508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_142
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 23
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf47e96c7e36f8750800000000000000
+      internalID: 6309371450090222844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_143
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 0
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50144dd94ef965ed0800000000000000
+      internalID: -2425575545043140347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_144
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5088b262c4f63c0800000000000000
+      internalID: -4364185787075918358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_145
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 91
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ed8c7177edaa610800000000000000
+      internalID: 1633362417956740612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_146
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 212
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66503342783469420800000000000000
+      internalID: 2636368879578973542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_147
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 90
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422533981fdfc5500800000000000000
+      internalID: 386462881877807652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_148
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 110
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1092c80272bdf6800800000000000000
+      internalID: 607945435814570241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_149
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 96
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a0148fae6a73d60800000000000000
+      internalID: 7869942401970801169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_150
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 120
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c975e4e5f16546830800000000000000
+      internalID: 4063467456521197468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_151
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 91
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50d4dda5f6fde560800000000000000
+      internalID: 7344798102354972763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_152
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 114
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c32e2c679f4a6d00800000000000000
+      internalID: 966672581798011844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_153
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 63
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3269420750a1f80800000000000000
+      internalID: -8135183797683084366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_154
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 77
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14af803bb31e411f0800000000000000
+      internalID: -1074986764511675839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_155
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 71
+        width: 52
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d924e3a5bed8380800000000000000
+      internalID: -8967252510200652544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_156
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 99
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9963b541ff8edbfc0800000000000000
+      internalID: -3477367155004328295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_157
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 74
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cf4c1c3c8ee8f70800000000000000
+      internalID: 9191539816976940073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_158
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 89
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6570ccd4bfdbf8c0800000000000000
+      internalID: -3964329079078881941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_159
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 86
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24a7f731c3801f00800000000000000
+      internalID: 1085512376087192622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_160
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 82
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fe76f2109d1c250800000000000000
+      internalID: 5963285980728782745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_161
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 83
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9064cb3bb743b2f10800000000000000
+      internalID: 2245946545075406345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_162
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4183d2b4e5d45a0800000000000000
+      internalID: -6535463807270513472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_163
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 93
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d25860e193f58ee0800000000000000
+      internalID: -1259332712919444779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_164
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 49
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196dd557848e4b240800000000000000
+      internalID: 4806722100215535249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_165
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 83
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3123a18fb889c2d10800000000000000
+      internalID: 2102222853005521427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_166
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 34
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f6b7d65a6bd63f0800000000000000
+      internalID: -905867128408936597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_167
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 53
+        width: 60
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484baf744bd5ef3a0800000000000000
+      internalID: -6629758572559682428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_168
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 31
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b025662c7e35e3c0800000000000000
+      internalID: -4330986763705835338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_169
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 104
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fab69009a300880800000000000000
+      internalID: -8646846894243598523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_170
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 63
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a3af4890255ade0800000000000000
+      internalID: -1322560714724197866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_171
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 114
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1be7fae4dec9f70800000000000000
+      internalID: 9195485461391258065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_172
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 71
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0e9e945571d5970800000000000000
+      internalID: 8745171706503094489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_173
+      rect:
+        serializedVersion: 2
+        x: 2013
+        y: 69
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b01634437799650800000000000000
+      internalID: 6240149825050971021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow-Wood_Button_174
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 85
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f4f0f3f3cfd56f0800000000000000
+      internalID: -694121418974081128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Yellow-Wood_Button_0: 17140724225868614
+      Yellow-Wood_Button_1: -5096976509614043076
+      Yellow-Wood_Button_10: -2393303719088431747
+      Yellow-Wood_Button_100: -6974792923274094379
+      Yellow-Wood_Button_101: 7928491159019961934
+      Yellow-Wood_Button_102: 143049707461033937
+      Yellow-Wood_Button_103: -7313076633198488005
+      Yellow-Wood_Button_104: -7335633329411452062
+      Yellow-Wood_Button_105: -9195941297743564032
+      Yellow-Wood_Button_106: 499900858656168085
+      Yellow-Wood_Button_107: -2163667350901020232
+      Yellow-Wood_Button_108: -5893403139926441464
+      Yellow-Wood_Button_109: -1739198989748916442
+      Yellow-Wood_Button_11: -8998420888838784065
+      Yellow-Wood_Button_110: 1950748079535924894
+      Yellow-Wood_Button_111: -1464341668105696744
+      Yellow-Wood_Button_112: 400935907229901877
+      Yellow-Wood_Button_113: -2148615665131788640
+      Yellow-Wood_Button_114: 1196246194600615124
+      Yellow-Wood_Button_115: -7386229727115618257
+      Yellow-Wood_Button_116: 2502396792891378950
+      Yellow-Wood_Button_117: 6600061671778262375
+      Yellow-Wood_Button_118: 3424936810299602920
+      Yellow-Wood_Button_119: -4785611368283122528
+      Yellow-Wood_Button_12: -1815597481427273112
+      Yellow-Wood_Button_120: -4747043672753252732
+      Yellow-Wood_Button_121: 5592364111750854763
+      Yellow-Wood_Button_122: -1926501844088430031
+      Yellow-Wood_Button_123: -2490085171296447051
+      Yellow-Wood_Button_124: 1292895358920322130
+      Yellow-Wood_Button_125: 2378701664733811676
+      Yellow-Wood_Button_126: 5466989431839231035
+      Yellow-Wood_Button_127: -7589409090831933972
+      Yellow-Wood_Button_128: 3658011578881521710
+      Yellow-Wood_Button_129: 5538724099109509707
+      Yellow-Wood_Button_13: -5318257297046801541
+      Yellow-Wood_Button_130: 4297722444047946993
+      Yellow-Wood_Button_131: 6711237706593614298
+      Yellow-Wood_Button_132: 7426059727831520383
+      Yellow-Wood_Button_133: 1287341695646845062
+      Yellow-Wood_Button_134: 4575929091007076143
+      Yellow-Wood_Button_135: 197629710491003420
+      Yellow-Wood_Button_136: 7610908714933487954
+      Yellow-Wood_Button_137: 4541382806896210450
+      Yellow-Wood_Button_138: -4358826151211877901
+      Yellow-Wood_Button_139: 3423994788332598045
+      Yellow-Wood_Button_14: 8213020862589049919
+      Yellow-Wood_Button_140: 3903585541740892476
+      Yellow-Wood_Button_141: 6667269945598165508
+      Yellow-Wood_Button_142: 6309371450090222844
+      Yellow-Wood_Button_143: -2425575545043140347
+      Yellow-Wood_Button_144: -4364185787075918358
+      Yellow-Wood_Button_145: 1633362417956740612
+      Yellow-Wood_Button_146: 2636368879578973542
+      Yellow-Wood_Button_147: 386462881877807652
+      Yellow-Wood_Button_148: 607945435814570241
+      Yellow-Wood_Button_149: 7869942401970801169
+      Yellow-Wood_Button_15: -7806562166975012107
+      Yellow-Wood_Button_150: 4063467456521197468
+      Yellow-Wood_Button_151: 7344798102354972763
+      Yellow-Wood_Button_152: 966672581798011844
+      Yellow-Wood_Button_153: -8135183797683084366
+      Yellow-Wood_Button_154: -1074986764511675839
+      Yellow-Wood_Button_155: -8967252510200652544
+      Yellow-Wood_Button_156: -3477367155004328295
+      Yellow-Wood_Button_157: 9191539816976940073
+      Yellow-Wood_Button_158: -3964329079078881941
+      Yellow-Wood_Button_159: 1085512376087192622
+      Yellow-Wood_Button_16: 1683217874240502527
+      Yellow-Wood_Button_160: 5963285980728782745
+      Yellow-Wood_Button_161: 2245946545075406345
+      Yellow-Wood_Button_162: -6535463807270513472
+      Yellow-Wood_Button_163: -1259332712919444779
+      Yellow-Wood_Button_164: 4806722100215535249
+      Yellow-Wood_Button_165: 2102222853005521427
+      Yellow-Wood_Button_166: -905867128408936597
+      Yellow-Wood_Button_167: -6629758572559682428
+      Yellow-Wood_Button_168: -4330986763705835338
+      Yellow-Wood_Button_169: -8646846894243598523
+      Yellow-Wood_Button_17: -8288596582868056338
+      Yellow-Wood_Button_170: -1322560714724197866
+      Yellow-Wood_Button_171: 9195485461391258065
+      Yellow-Wood_Button_172: 8745171706503094489
+      Yellow-Wood_Button_173: 6240149825050971021
+      Yellow-Wood_Button_174: -694121418974081128
+      Yellow-Wood_Button_18: 678755205390867141
+      Yellow-Wood_Button_19: -6062761338064529525
+      Yellow-Wood_Button_2: 3948108989453973839
+      Yellow-Wood_Button_20: 553895524595262903
+      Yellow-Wood_Button_21: -4288962954153138875
+      Yellow-Wood_Button_22: -5704814813612993096
+      Yellow-Wood_Button_23: 6705299625209349170
+      Yellow-Wood_Button_24: 4286065741077303940
+      Yellow-Wood_Button_25: 369992896848873411
+      Yellow-Wood_Button_26: -121215465845401771
+      Yellow-Wood_Button_27: -3586112290700584482
+      Yellow-Wood_Button_28: -3754014793095837555
+      Yellow-Wood_Button_29: -145247268022152591
+      Yellow-Wood_Button_3: -3753789456790366849
+      Yellow-Wood_Button_30: -7553261728533821162
+      Yellow-Wood_Button_31: -4213685588149730314
+      Yellow-Wood_Button_32: 7855827527525639240
+      Yellow-Wood_Button_33: 8519801887870874975
+      Yellow-Wood_Button_34: 8012411391574969710
+      Yellow-Wood_Button_35: -2659430102346406169
+      Yellow-Wood_Button_36: 7909386322110591449
+      Yellow-Wood_Button_37: -1020681961283767371
+      Yellow-Wood_Button_38: 2700881466227775306
+      Yellow-Wood_Button_39: -5535506739888839270
+      Yellow-Wood_Button_4: -2291865162038337984
+      Yellow-Wood_Button_40: 4323108503754853893
+      Yellow-Wood_Button_41: 3908865943627307619
+      Yellow-Wood_Button_42: 2462385848020406358
+      Yellow-Wood_Button_43: -8148647390435453411
+      Yellow-Wood_Button_44: -5871023113865648052
+      Yellow-Wood_Button_45: -4703954561883253892
+      Yellow-Wood_Button_46: -1320356050955231448
+      Yellow-Wood_Button_47: -7113896375960795950
+      Yellow-Wood_Button_48: -7161353237960950757
+      Yellow-Wood_Button_49: -7072723587754507920
+      Yellow-Wood_Button_5: -2928950028249859394
+      Yellow-Wood_Button_50: -7941752877209197679
+      Yellow-Wood_Button_51: 1835885625519619334
+      Yellow-Wood_Button_52: -4416766023673034120
+      Yellow-Wood_Button_53: 3371487472729494320
+      Yellow-Wood_Button_54: -3400073232599894897
+      Yellow-Wood_Button_55: 5288709814195579146
+      Yellow-Wood_Button_56: 5027700372684099751
+      Yellow-Wood_Button_57: -937822769888638156
+      Yellow-Wood_Button_58: -8960910640408074242
+      Yellow-Wood_Button_59: 616715185382539440
+      Yellow-Wood_Button_6: 8424965272208417750
+      Yellow-Wood_Button_60: -3572779518794513536
+      Yellow-Wood_Button_61: 6950282629832601620
+      Yellow-Wood_Button_62: 1024376978202410567
+      Yellow-Wood_Button_63: -4052623137344876927
+      Yellow-Wood_Button_64: -7110851549700191310
+      Yellow-Wood_Button_65: -1625822849754259932
+      Yellow-Wood_Button_66: -1483976505213802837
+      Yellow-Wood_Button_67: 8029881746022861427
+      Yellow-Wood_Button_68: -8057087999560620549
+      Yellow-Wood_Button_69: 6584761084885382172
+      Yellow-Wood_Button_7: -9163549898809719978
+      Yellow-Wood_Button_70: -3009304770066896457
+      Yellow-Wood_Button_71: 6305186163010753659
+      Yellow-Wood_Button_72: 2041538095440345900
+      Yellow-Wood_Button_73: -1888926949037376242
+      Yellow-Wood_Button_74: -3006626860481961963
+      Yellow-Wood_Button_75: 2947315907965220124
+      Yellow-Wood_Button_76: 5777943199311012660
+      Yellow-Wood_Button_77: 4992351747244527776
+      Yellow-Wood_Button_78: -5588024543280648878
+      Yellow-Wood_Button_79: 3528195900337920851
+      Yellow-Wood_Button_8: -5660886877577577975
+      Yellow-Wood_Button_80: -2391509364700891630
+      Yellow-Wood_Button_81: 8416292680491169769
+      Yellow-Wood_Button_82: 4867588457581828471
+      Yellow-Wood_Button_83: 1374192384861567409
+      Yellow-Wood_Button_84: -1950512738096670515
+      Yellow-Wood_Button_85: 2918108290784343006
+      Yellow-Wood_Button_86: -8472344380176964869
+      Yellow-Wood_Button_87: -2762422868704147613
+      Yellow-Wood_Button_88: -3252987713308825344
+      Yellow-Wood_Button_89: -794709537919884749
+      Yellow-Wood_Button_9: 2318533092189295893
+      Yellow-Wood_Button_90: 4913036774457395284
+      Yellow-Wood_Button_91: 8649416066760472400
+      Yellow-Wood_Button_92: 1736070847129766487
+      Yellow-Wood_Button_93: 7437496377337157745
+      Yellow-Wood_Button_94: -3770809749295646151
+      Yellow-Wood_Button_95: 3619727511671060030
+      Yellow-Wood_Button_96: -3807061106883858615
+      Yellow-Wood_Button_97: -597404885640428231
+      Yellow-Wood_Button_98: 3678256225102648346
+      Yellow-Wood_Button_99: -5673092579687190602
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

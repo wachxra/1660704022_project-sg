@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f9c84b25b3b003f4c892f2e224bdae4f
+guid: 5726aa994ed6a3042bd3ded5ab228ddc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3002867295805333206
-    second: "\u0E18\u0E07_0"
+      213: 1670792510678339224
+    second: Down_Panel_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\u0E18\u0E07_0"
+      name: Down_Panel_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 1159
-        height: 580
+        y: 39
+        width: 1269
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a21a2e5ba1ca356d0800000000000000
-      internalID: -3002867295805333206
+      spriteID: 89e8d5cafe8df2710800000000000000
+      internalID: 1670792510678339224
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\u0E18\u0E07_0": -3002867295805333206
+      Down_Panel_0: 1670792510678339224
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

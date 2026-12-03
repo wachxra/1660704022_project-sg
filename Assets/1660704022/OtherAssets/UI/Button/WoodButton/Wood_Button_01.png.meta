@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: fb4d8111b0b46ae4cadf59f9e902114a
+guid: bd6115936939aee4c92b6907f6305762
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4413618363971125451
-    second: "\u0E1C\u0E39\u0E49\u0E19\u0E3304_0"
+      213: 7303330191937437911
+    second: Wood_Button_01_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\u0E1C\u0E39\u0E49\u0E19\u0E3304_0"
+      name: Wood_Button_01_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1312
-        height: 1199
+        width: 2071
+        height: 387
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bc0c3a68482504d30800000000000000
-      internalID: 4413618363971125451
+      spriteID: 7d001d76d14aa5560800000000000000
+      internalID: 7303330191937437911
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\u0E1C\u0E39\u0E49\u0E19\u0E3304_0": 4413618363971125451
+      Wood_Button_01_0: 7303330191937437911
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
