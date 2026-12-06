@@ -67,7 +67,8 @@ public class Hex : MonoBehaviour, IPointerClickHandler
 
     [SerializeField]
     private int moveCost = 1;
-    public int MoveCost { get { return moveCost; } }
+    // My Additional
+    public int MoveCost { get { return moveCost; } set { moveCost = value; } }
 
     [Header("Terrain")]
     [SerializeField]
@@ -118,13 +119,13 @@ public class Hex : MonoBehaviour, IPointerClickHandler
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     private void RandomTerrainSprite(Sprite[] sprites)
@@ -234,9 +235,9 @@ public class Hex : MonoBehaviour, IPointerClickHandler
             {
                 //Debug.Log("Adjacent-True");
 
-                Unit target = 
+                Unit target =
                     HexCalculator.CheckIfThisHexHasOtherFactionUnit(this, gameMgr.CurUnit.Faction);
-                
+
                 if (target != null)
                 {
                     if (target.Faction.AtPeaceWithPlayer == false)//normal attack
@@ -250,6 +251,17 @@ public class Hex : MonoBehaviour, IPointerClickHandler
         }
     }
 
+    // My Additional
+    public bool SaveDark { get { return darkSprite.gameObject.activeSelf; } }
+    public bool SaveFog { get { return fogSprite.gameObject.activeSelf; } }
+    public void RestoreVisual(int terrain, int forest, bool dark, bool fog)
+    {
+        if (terrain >= 0 && terrain < terrainSprites.Length) terrainSprite.sprite = terrainSprites[terrain];
+        if (forest >= 0 && forest < forestSprites.Length) forestSprite.sprite = forestSprites[forest];
+        forestSprite.gameObject.SetActive(hasForest);
+        ToggleDark(dark);
+        ToggleFog(fog);
+    }
     public void ClearForest()
     {
         hasForest = false;

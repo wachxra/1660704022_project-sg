@@ -41,13 +41,14 @@ public class EuropeManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        InitStartPrice();
+        // My Additional
+        if (!SaveManager.Restored) InitStartPrice();
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     private void InitStartPrice()

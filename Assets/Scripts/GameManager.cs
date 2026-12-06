@@ -1,6 +1,5 @@
 using System.Collections;
 using System.Collections.Generic;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -18,7 +17,8 @@ public class GameManager : MonoBehaviour
     public const int WIDTH = 50; //no. of Column in this map
     public const int HEIGHT = 60; //no. of Row in this map
 
-    [SerializeField]
+    // My Additional
+    [System.NonSerialized]
     private Hex[,] allHexes = new Hex[WIDTH, HEIGHT];
     public Hex[,] AllHexes { get { return allHexes; } }
 
@@ -31,6 +31,8 @@ public class GameManager : MonoBehaviour
 
     [SerializeField]
     private int oceanEdgeIndex;
+    // My Additional
+    public int OceanEdgeIndex { get { return oceanEdgeIndex; } set { oceanEdgeIndex = value; } }
 
     [SerializeField]
     private Faction playerFaction;
@@ -142,6 +144,21 @@ public class GameManager : MonoBehaviour
     {
         SetUpFaction();
         SelectPlayerFaction();
+        // My Additional
+        if (SaveManager.Pending != null)
+        {
+            playerTurn = false;
+            try
+            {
+                SaveManager.Restore(this, grid, hexPrefab, hexParent, landUnitPrefab, navalUnitPrefab);
+            }
+            catch (System.Exception ex)
+            {
+                SaveManager.FailLoad(ex);
+            }
+            return;
+        }
+        SaveManager.Restored = false;
         DetermineOcean();
         GenerateAllHexes();
 
@@ -151,6 +168,8 @@ public class GameManager : MonoBehaviour
         GenerateAllNativeUnits();
 
         ShowFirstKingDialogText();
+        // My Additional
+        StartCoroutine(SaveCheckpoint());
     }
 
     // Update is called once per frame
@@ -663,6 +682,22 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    // My Additional
+    private int pendingCombats;
+    public bool HasPendingActions()
+    {
+        if (pendingCombats > 0) return true;
+        foreach (Faction faction in factions)
+            foreach (Unit unit in faction.Units)
+                if (unit != null && unit.IsMoving && unit.gameObject.activeInHierarchy) return true;
+        return false;
+    }
+    private IEnumerator SaveCheckpoint()
+    {
+        yield return null;
+        if (playerTurn && !HasPendingActions()) SaveManager.Save(this);
+    }
+
     public void StartNewTurn()
     {
         playerTurn = true;
@@ -674,6 +709,8 @@ public class GameManager : MonoBehaviour
         EuropeManager.instance.ConsumeEUStock();
 
         DialogManager.instance.ToggleAiMoveDialog(false);
+        // My Additional
+        StartCoroutine(SaveCheckpoint());
     }
 
     public void HideOtherLandUnits(Unit thisUnit)
@@ -806,6 +843,8 @@ public class GameManager : MonoBehaviour
 
     public void SetupDeadUnit(Unit deadUnit)
     {
+        // My Additional
+        if (deadUnit == null) return;
         Faction faction = deadUnit.Faction;
         Hex hex = deadUnit.CurHex;
 
@@ -819,7 +858,9 @@ public class GameManager : MonoBehaviour
                     hex.UnitsInHex.Remove(passenger);
 
                 faction.Units.Remove(passenger);
-                Destroy(passenger.gameObject);
+                // My Additional
+                if (passenger != null)
+                    Destroy(passenger.gameObject);
             }
         }
 
@@ -861,8 +902,15 @@ public class GameManager : MonoBehaviour
         //loser dies animation
         Debug.Log("Animation");
 
-        SetupDeadUnit(loser);
-        ShowMilitaryResultDialog(winner, loser);
+        // My Additional
+        try
+        {
+            if (loser == null) yield break;
+            SetupDeadUnit(loser);
+            if (winner != null && loser != null)
+                ShowMilitaryResultDialog(winner, loser);
+        }
+        finally { pendingCombats--; }
     }
 
     public void StartCombat(Unit attacker, Unit defender)
@@ -874,6 +922,8 @@ public class GameManager : MonoBehaviour
 
         CalculateCombatLogic(attacker, defender);
 
+        // My Additional
+        pendingCombats++;
         StartCoroutine(ShowUnitDies(4f, winner, loser));
     }
 

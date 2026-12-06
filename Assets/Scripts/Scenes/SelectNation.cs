@@ -22,18 +22,6 @@ public class SelectNation : MonoBehaviour
     [SerializeField]
     private GameObject[] panels;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
     public void SelectEuropeNation(int i)
     {
         index = i;
@@ -45,6 +33,10 @@ public class SelectNation : MonoBehaviour
 
     public void StartGame()
     {
+        // My Additional
+        Settings.playerNationId = index;
+        SaveManager.Pending = null;
+
         SceneManager.LoadScene(nextScene);
     }
 
