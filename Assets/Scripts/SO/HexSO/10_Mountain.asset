@@ -10,15 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9c6e664f78db6cf4ea442f2a32ce0257, type: 3}
-  m_Name: 00_Ocean
+  m_Name: 10_Mountain
   m_EditorClassIdentifier: Assembly-CSharp::HexData
-  hexName: Ocean
-  type: 0
+  hexName: Mountains
+  type: 10
   terrainSprites:
-  - {fileID: 21300000, guid: 574425846cafb814fb5c90091cb4ebe9, type: 3}
-  - {fileID: 21300000, guid: 25ae98f9c2333cc4ab828a7835e1212e, type: 3}
-  - {fileID: 21300000, guid: 2146bd22d55757340a0f1e5b04d4c65c, type: 3}
-  - {fileID: 21300000, guid: 37508a4e417246e4291c37a1034246f6, type: 3}
+  - {fileID: 21300000, guid: abd8f7be19a46784098168e0b65ad6fb, type: 3}
   forestSprites: []
-  resourceYield: 0400000000000000000000000000000000000000000000000000000000000000
-  moveCost: 1
+  resourceYield: 0000000000000000000000000000000000000000000000000300000003000000
+  moveCost: 3
