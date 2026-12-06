@@ -116,10 +116,10 @@ TextureImporter:
       name: England_SirFrancisDrake_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 473
-        height: 712
+        x: 7
+        y: 14
+        width: 486
+        height: 722
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

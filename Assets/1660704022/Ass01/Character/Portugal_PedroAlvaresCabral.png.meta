@@ -116,10 +116,10 @@ TextureImporter:
       name: Portugal_PedroAlvaresCabral_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 361
-        height: 707
+        x: 65
+        y: 14
+        width: 370
+        height: 722
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

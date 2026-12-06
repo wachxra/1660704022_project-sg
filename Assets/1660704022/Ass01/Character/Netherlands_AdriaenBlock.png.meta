@@ -116,10 +116,10 @@ TextureImporter:
       name: Netherlands_AdriaenBlock_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 339
-        height: 709
+        x: 77
+        y: 14
+        width: 346
+        height: 722
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

@@ -116,10 +116,10 @@ TextureImporter:
       name: Spain_HernanCortes_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 361
-        height: 711
+        x: 66
+        y: 14
+        width: 368
+        height: 722
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
