@@ -566,7 +566,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 39554672}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -16476,7 +16476,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 897407906}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -22780,7 +22780,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1261430367
 RectTransform:
   m_ObjectHideFlags: 0
@@ -30375,14 +30375,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.74213827, g: 0.74213827, b: 0.74213827, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 2baa8fee6b385e04bb59ef2f86f91478, type: 3}
+  m_Sprite: {fileID: -6919318190434990356, guid: 89462b54883d4a0458b4ce035fb09ceb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -34041,6 +34041,21 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 76b6e9dc13fafb046a084222f17d16ac, type: 2}
   - {fileID: 11400000, guid: e341c7e4396508e4186a4a0ca908bdd3, type: 2}
   - {fileID: 11400000, guid: 859cb1972fb8c5d43ab0d7ef7dbfd52c, type: 2}
+  - {fileID: 11400000, guid: 70e2dc89043ef874da8fc7943181c935, type: 2}
+  - {fileID: 11400000, guid: a6b172e5bbe2153478a2fa1e5e4d696b, type: 2}
+  - {fileID: 11400000, guid: 1bbebfb83d5015b49aadaf9035e26795, type: 2}
+  - {fileID: 11400000, guid: 64d559f55a3c3984cba2942139582b22, type: 2}
+  - {fileID: 11400000, guid: 73b73e608eae837478fa01b01ff2f147, type: 2}
+  - {fileID: 11400000, guid: 81c43db90f0b86546a4fd1f65c142b69, type: 2}
+  - {fileID: 11400000, guid: 405ad04350cf6aa45b903a566a626aed, type: 2}
+  - {fileID: 11400000, guid: 0142a9fd3ba635f4f85655373726d717, type: 2}
+  - {fileID: 11400000, guid: 0f71831fc0f74e34d94a6873eee6b722, type: 2}
+  - {fileID: 11400000, guid: 1cbbe7e4d32787342bcb6f11871861a7, type: 2}
+  - {fileID: 11400000, guid: 9dbff218fb0bf614b94efe1e22f10ae3, type: 2}
+  - {fileID: 11400000, guid: 9e595d636d49d5e4ab0c6c1e59c8884b, type: 2}
+  - {fileID: 11400000, guid: 099a82de1a8fdcc43bcd56e535733d02, type: 2}
+  - {fileID: 11400000, guid: 7e3271f131f2f12408381fee68a520fa, type: 2}
+  - {fileID: 11400000, guid: f3660ac10b457694187c202dff55fd02, type: 2}
   navalUnitData:
   - {fileID: 11400000, guid: c2b629827c9821d4185b71e921d8e2b9, type: 2}
   - {fileID: 11400000, guid: 7a2216c04fddf454f9d2e84a0c848308, type: 2}
@@ -37108,7 +37123,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: XXX
+  m_text: Ai is moving...
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -37135,13 +37150,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 48
-  m_fontSizeBase: 48
+  m_fontSize: 40
+  m_fontSizeBase: 40
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -39952,9 +39967,9 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 519420032}
+  - {fileID: 1794083198}
   - {fileID: 619394802}
   - {fileID: 1472359757}
-  - {fileID: 1794083198}
   - {fileID: 1080899239}
   - {fileID: 1894178265}
   - {fileID: 578239381}

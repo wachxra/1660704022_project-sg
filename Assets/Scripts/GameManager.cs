@@ -175,6 +175,9 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        // My Additional
+        if (Keyboard.current == null) return;
+
         if (Keyboard.current.iKey.wasPressedThisFrame)
             ToggleHexText();
 
@@ -335,6 +338,8 @@ public class GameManager : MonoBehaviour
 
     public void SelectPlayerUnit(Unit unit)
     {
+        // My Additional
+        if (unit == null || pendingDeadUnits.Contains(unit)) return;
         if (curUnit != null)
         {
             ClearToggleBorder(curUnit);
@@ -362,6 +367,8 @@ public class GameManager : MonoBehaviour
 
     public bool CheckIfHexIsAdjacent(Hex centerHex, Hex targetHex)
     {
+        // My Additional
+        if (centerHex == null || targetHex == null || allHexes == null) return false;
         List<Hex> adjHexes = HexCalculator.GetHexAround(allHexes, centerHex);
 
         return (adjHexes.Contains(targetHex)) ? true : false;
@@ -496,13 +503,17 @@ public class GameManager : MonoBehaviour
 
     private void SelectNextPlayerUnit()
     {
-        int i = FindIndexOfCurUnit();
-        i++;
-
-        if (i >= playerFaction.Units.Count)
-            i = 0;
-
-        SelectPlayerUnit(playerFaction.Units[i]);
+        // My Additional
+        if (playerFaction == null || playerFaction.Units == null || playerFaction.Units.Count == 0) return;
+        int start = FindIndexOfCurUnit();
+        int count = playerFaction.Units.Count;
+        for (int offset = 1; offset <= count; offset++)
+        {
+            Unit unit = playerFaction.Units[(start + offset) % count];
+            if (unit == null || pendingDeadUnits.Contains(unit)) continue;
+            SelectPlayerUnit(unit);
+            return;
+        }
     }
 
     public void GenerateTown(Faction faction, Hex curHex)
@@ -599,6 +610,8 @@ public class GameManager : MonoBehaviour
     {
         foreach (Unit unit in faction.Units)
         {
+            // My Additional
+            if (IsPendingDeath(unit)) continue;
             CheckUnitClearingLand(faction, unit);
             CheckUnitBuildingSettlement(faction, unit);
             unit.MovePoint = unit.MovePointMax;
@@ -621,17 +634,21 @@ public class GameManager : MonoBehaviour
 
     public void SelectPlayerFirstUnit()
     {
-        if (playerFaction.Units.Count > 0)
+        // My Additional
+        if (playerFaction == null || playerFaction.Units == null) return;
+        foreach (Unit firstUnit in playerFaction.Units)
         {
-            Unit firstUnit = playerFaction.Units[0];
+            if (firstUnit == null || pendingDeadUnits.Contains(firstUnit)) continue;
             SelectPlayerUnit(firstUnit);
             CameraController.instance.MoveCamera(firstUnit.CurPos);
+            break;
         }
     }
 
     public void Endturn()
     {
-        if (playerTurn == false)
+        // My Additional
+        if (playerTurn == false || CombatInProgress)
             return;
 
         if (curUnit != null)
@@ -652,6 +669,8 @@ public class GameManager : MonoBehaviour
     {
         foreach (Unit unit in hex.UnitsInHex)
         {
+            // My Additional
+            if (unit == null) continue;
             if (unit.UnitType == UnitType.Naval && unit.Faction == playerFaction)
             {
                 NavalUnit ship = (NavalUnit)unit;
@@ -684,6 +703,22 @@ public class GameManager : MonoBehaviour
 
     // My Additional
     private int pendingCombats;
+
+    // My Additional
+    public bool CombatInProgress => pendingCombats > 0;
+    public bool IsPendingDeath(Unit unit) => unit == null || pendingDeadUnits.Contains(unit);
+
+    // My Additional
+    private readonly HashSet<Unit> pendingDeadUnits = new HashSet<Unit>();
+
+    public bool CanStartCombat(Unit attacker, Unit defender)
+    {
+        return !CombatInProgress && attacker != null && defender != null && attacker != defender
+            && attacker.CurHex != null && defender.CurHex != null
+            && attacker.Faction != null && defender.Faction != null
+            && attacker.UnitSprite != null && defender.UnitSprite != null
+            && !pendingDeadUnits.Contains(attacker) && !pendingDeadUnits.Contains(defender);
+    }
     public bool HasPendingActions()
     {
         if (pendingCombats > 0) return true;
@@ -694,8 +729,13 @@ public class GameManager : MonoBehaviour
     }
     private IEnumerator SaveCheckpoint()
     {
+        // My Additional
+        int checkpointTurn = GameTurn;
         yield return null;
-        if (playerTurn && !HasPendingActions()) SaveManager.Save(this);
+        float deadline = Time.realtimeSinceStartup + 20f;
+        while (playerTurn && GameTurn == checkpointTurn && HasPendingActions() && Time.realtimeSinceStartup < deadline)
+            yield return null;
+        if (playerTurn && GameTurn == checkpointTurn && !HasPendingActions()) SaveManager.Save(this);
     }
 
     public void StartNewTurn()
@@ -720,6 +760,8 @@ public class GameManager : MonoBehaviour
 
         foreach (Unit other in thisUnit.CurHex.UnitsInHex)
         {
+            // My Additional
+            if (other == null) continue;
             if (other.UnitType == UnitType.Land && other.Faction == playerFaction)
             {
                 if (other != thisUnit)
@@ -735,6 +777,8 @@ public class GameManager : MonoBehaviour
 
         foreach (Unit other in thisUnit.CurHex.UnitsInHex)
         {
+            // My Additional
+            if (other == null) continue;
             if (other.UnitType == UnitType.Land && other.Faction == playerFaction)
             {
                 if (other != thisUnit && (other.UnitStatus != UnitStatus.WorkInField && other.UnitStatus != UnitStatus.OnBoard))
@@ -756,6 +800,8 @@ public class GameManager : MonoBehaviour
         //Debug.Log("Checking Ship");
         foreach (Unit unit in playerFaction.Units)
         {
+            // My Additional
+            if (unit == null) continue;
             if (unit.UnitType == UnitType.Naval && unit.CurHex != null)
             {
                 if (unit.CurHex.X == WIDTH - 1)
@@ -848,13 +894,20 @@ public class GameManager : MonoBehaviour
         Faction faction = deadUnit.Faction;
         Hex hex = deadUnit.CurHex;
 
+        // My Additional
+        if (curTarget == deadUnit) curTarget = null;
+        if (curUnit == deadUnit) curUnit = null;
+
         if (deadUnit.UnitType == UnitType.Naval)
         {
             NavalUnit ship = (NavalUnit)deadUnit;
 
             foreach (LandUnit passenger in ship.Passengers)
             {
-                if (hex.UnitsInHex.Contains(passenger))
+                // My Additional
+                if (curTarget == passenger) curTarget = null;
+                if (curUnit == passenger) curUnit = null;
+                if (hex != null && hex.UnitsInHex.Contains(passenger))
                     hex.UnitsInHex.Remove(passenger);
 
                 faction.Units.Remove(passenger);
@@ -864,7 +917,8 @@ public class GameManager : MonoBehaviour
             }
         }
 
-        if (hex.UnitsInHex.Contains(deadUnit))
+        // My Additional
+        if (hex != null && hex.UnitsInHex.Contains(deadUnit))
             hex.UnitsInHex.Remove(deadUnit);
 
         faction.Units.Remove(deadUnit);
@@ -897,7 +951,8 @@ public class GameManager : MonoBehaviour
     {
         yield return new WaitForSeconds(seconds);
         Debug.Log("Hide Combat Dialog");
-        DialogManager.instance.ToggleCombatPanel(false);
+        // My Additional
+        if (DialogManager.instance != null) DialogManager.instance.ToggleCombatPanel(false);
 
         //loser dies animation
         Debug.Log("Animation");
@@ -906,15 +961,23 @@ public class GameManager : MonoBehaviour
         try
         {
             if (loser == null) yield break;
-            SetupDeadUnit(loser);
-            if (winner != null && loser != null)
-                ShowMilitaryResultDialog(winner, loser);
+            // My Additional
+            try
+            {
+                if (winner != null && loser != null && winner.Faction != null && loser.Faction != null && DialogManager.instance != null)
+                    ShowMilitaryResultDialog(winner, loser);
+            }
+            finally { SetupDeadUnit(loser); }
         }
-        finally { pendingCombats--; }
+        // My Additional
+        finally { pendingDeadUnits.Remove(loser); pendingCombats--; }
     }
 
     public void StartCombat(Unit attacker, Unit defender)
     {
+        // My Additional
+        if (!CanStartCombat(attacker, defender)) return;
+
         DialogManager.instance.CombatAnalysisInit(attacker, defender);
 
         if (attacker.Faction == playerFaction || defender.Faction == playerFaction)
@@ -923,6 +986,7 @@ public class GameManager : MonoBehaviour
         CalculateCombatLogic(attacker, defender);
 
         // My Additional
+        pendingDeadUnits.Add(loser);
         pendingCombats++;
         StartCoroutine(ShowUnitDies(4f, winner, loser));
     }
@@ -1140,11 +1204,15 @@ public class GameManager : MonoBehaviour
 
     public void ToAttackNationAtPeace(Unit defender)
     {
+        // My Additional
+        if (!CanStartCombat(curUnit, defender)) return;
         if (defender.Faction != null)
         {
             curForeignFaction = defender.Faction;
             curTarget = defender;
             DialogManager.instance.ToggleArmyDialog(true);
+            // My Additional
+            DialogManager.instance.RememberWarAttack(curUnit, defender);
             DialogManager.instance.WhetherToDeclareWarOnNation();
         }
     }

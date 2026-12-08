@@ -21,13 +21,13 @@ public class DialogManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     #region Naval Dialog
@@ -88,14 +88,27 @@ public class DialogManager : MonoBehaviour
         dialogs[2].YouHaveDeclaredWarByAttack(GameManager.instance.CurForeignFaction);
     }
 
+    // My Additional
+    private Unit warAttacker;
+    private Unit warDefender;
+    public void RememberWarAttack(Unit attacker, Unit defender)
+    {
+        warAttacker = attacker;
+        warDefender = defender;
+    }
+
     public void AttackAfterDeclareWar()
     {
         ToggleArmyDialog(false);
-        if (GameManager.instance.CurTarget != null)
-        {
-            Unit defender = GameManager.instance.CurTarget;
-            GameManager.instance.CurUnit.AttackUnit(defender.CurHex, defender);
-        }
+        // My Additional
+        GameManager manager = GameManager.instance;
+        if (manager == null) return;
+        Unit attacker = warAttacker;
+        Unit defender = warDefender;
+        warAttacker = null;
+        warDefender = null;
+        if (manager.CanStartCombat(attacker, defender) && manager.CheckIfHexIsAdjacent(attacker.CurHex, defender.CurHex))
+            attacker.AttackUnit(defender.CurHex, defender);
     }
 
     public void ShowArmyCombatResult(Unit winner, Unit loser)
@@ -232,11 +245,15 @@ public class DialogManager : MonoBehaviour
     #region Combat Dialog
     public void CombatAnalysisInit(Unit ourUnit, Unit enemyUnit)
     {
+        // My Additional
+        if (dialogs == null || dialogs.Length <= 9 || dialogs[9] == null) return;
         dialogs[9].DialogCombatAnalysisInit(ourUnit, enemyUnit);
     }
 
     public void ToggleCombatPanel(bool flag)
     {
+        // My Additional
+        if (dialogs == null || dialogs.Length <= 9 || dialogs[9] == null) return;
         dialogs[9].gameObject.SetActive(flag);
     }
     #endregion

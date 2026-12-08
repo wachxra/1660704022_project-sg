@@ -230,6 +230,8 @@ public class Hex : MonoBehaviour, IPointerClickHandler
     {
         if (eventData.button == PointerEventData.InputButton.Right)
         {
+            // My Additional
+            if (gameMgr == null || !gameMgr.PlayerTurn || gameMgr.CombatInProgress || gameMgr.IsPendingDeath(gameMgr.CurUnit) || gameMgr.CurUnit.CurHex == null) return;
             //Debug.Log($"Right Click-Hex:{x}, {y}");
             if (gameMgr.CheckIfHexIsAdjacent(gameMgr.CurUnit.CurHex, this))
             {

@@ -15,6 +15,6 @@ MonoBehaviour:
   id: 10
   productName: Cigar
   icons:
-  - {fileID: 21300000, guid: 76f1f20ff5e98f243ad7f0f10041eead, type: 3}
+  - {fileID: 5275482368464045013, guid: a46a62a2f2b5e6949a5d5986ecf292c5, type: 3}
   startBid: 11
   startAsk: 12

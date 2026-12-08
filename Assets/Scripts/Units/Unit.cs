@@ -115,7 +115,7 @@ public class Unit : MonoBehaviour, IPointerClickHandler
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
@@ -126,7 +126,8 @@ public class Unit : MonoBehaviour, IPointerClickHandler
             MoveToHex();
         }
 
-        if (Keyboard.current.enterKey.wasPressedThisFrame)
+        // My Additional
+        if (Keyboard.current != null && gameMgr != null && curHex != null && Keyboard.current.enterKey.wasPressedThisFrame)
         {
             if (this == gameMgr.CurUnit && curHex.HasTown)
             {
@@ -149,6 +150,9 @@ public class Unit : MonoBehaviour, IPointerClickHandler
 
         if (eventData.button == PointerEventData.InputButton.Right)
         {
+            // My Additional
+            if (gameMgr == null || !gameMgr.PlayerTurn || gameMgr.CombatInProgress || gameMgr.IsPendingDeath(gameMgr.CurUnit) || gameMgr.CurUnit.CurHex == null) return;
+            if (curHex == null || faction == null || gameMgr.IsPendingDeath(this)) return;
             if (gameMgr.CheckIfHexIsAdjacent(gameMgr.CurUnit.CurHex, curHex))
             {
                 if (faction == gameMgr.PlayerFaction)//same side unit
@@ -177,26 +181,34 @@ public class Unit : MonoBehaviour, IPointerClickHandler
 
     public void ToggleBorder(bool flag, Color32 color)
     {
-        borderSprite.gameObject.SetActive(flag);
-        borderSprite.color = color;
+        // My Additional
+        if (borderSprite != null) borderSprite.gameObject.SetActive(flag);
+        // My Additional
+        if (borderSprite != null) borderSprite.color = color;
     }
 
     public void ShowHideSprite(bool flag)
     {
-        unitSprite.gameObject.SetActive(flag);
-        flagSprite.gameObject.SetActive(flag);
+        // My Additional
+        if (unitSprite != null) unitSprite.gameObject.SetActive(flag);
+        // My Additional
+        if (flagSprite != null) flagSprite.gameObject.SetActive(flag);
     }
 
     public void SetUnitToFrontLayerOrder()
     {
-        unitSprite.sortingOrder = 5;
-        flagSprite.sortingOrder = 6;
+        // My Additional
+        if (unitSprite != null) unitSprite.sortingOrder = 5;
+        // My Additional
+        if (flagSprite != null) flagSprite.sortingOrder = 6;
     }
 
     public void SetUnitToNormalLayerOrder()
     {
-        unitSprite.sortingOrder = 2;
-        flagSprite.sortingOrder = 3;
+        // My Additional
+        if (unitSprite != null) unitSprite.sortingOrder = 2;
+        // My Additional
+        if (flagSprite != null) flagSprite.sortingOrder = 3;
     }
 
     public virtual void PrepareMoveToHex(Hex target) //Begin to move by RC or AI auto movement
@@ -263,6 +275,10 @@ public class Unit : MonoBehaviour, IPointerClickHandler
         //Debug.Log($"UnitMovementP-{movePoint}");
         //Debug.Log("Attack");
 
+        // My Additional
+        if (target == null || gameMgr == null || !gameMgr.CanStartCombat(this, defender))
+            return;
+
         if (target.MoveCost > movePoint)
             return;
 
@@ -285,11 +301,13 @@ public class Unit : MonoBehaviour, IPointerClickHandler
         {
             case UnitStatus.Clearing:
                 statusSprite.gameObject.SetActive(true);
-                statusSprite.sprite = statusSpritesList[0];
+                // My Additional
+                statusSprite.sprite = statusSpritesList != null && statusSpritesList.Length > 0 ? statusSpritesList[0] : null;
                 break;
             case UnitStatus.Building:
                 statusSprite.gameObject.SetActive(true);
-                statusSprite.sprite = statusSpritesList[1];
+                // My Additional
+                statusSprite.sprite = statusSpritesList != null && statusSpritesList.Length > 1 ? statusSpritesList[1] : null;
                 break;
             default:
                 statusSprite.gameObject.SetActive(false);

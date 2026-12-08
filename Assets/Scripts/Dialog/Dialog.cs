@@ -68,7 +68,7 @@ public class Dialog : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void DialogGoToEuropeInit(DialogData data)
@@ -85,16 +85,28 @@ public class Dialog : MonoBehaviour
 
     public void DialogCombatAnalysisInit(Unit attacker, Unit defender)
     {
-        //Debug.Log(attackerFactionImage);
-        attackerFactionImage.sprite = attacker.Faction.ShieldIcon;
-        attackerImage[0].sprite = attacker.UnitSprite.sprite;
-        attackerNameText[0].text = attacker.UnitName;
-        attackerStrText[0].text = attacker.Strength.ToString();
+        // My Additional
+        if (attacker == null || defender == null || attacker.UnitSprite == null || defender.UnitSprite == null)
+            return;
 
-        defenderFactionImage.sprite = defender.Faction.ShieldIcon;
-        defenderImage[0].sprite = defender.UnitSprite.sprite;
-        defenderNameText[0].text = defender.UnitName;
-        defenderStrText[0].text = defender.Strength.ToString();
+        //Debug.Log(attackerFactionImage);
+        // My Additional
+        if (attackerFactionImage != null && attacker.Faction != null) attackerFactionImage.sprite = attacker.Faction.ShieldIcon;
+        // My Additional
+        if (attackerImage != null && attackerImage.Length > 0 && attackerImage[0] != null) attackerImage[0].sprite = attacker.UnitSprite.sprite;
+        // My Additional
+        if (attackerNameText != null && attackerNameText.Length > 0 && attackerNameText[0] != null) attackerNameText[0].text = attacker.UnitName;
+        // My Additional
+        if (attackerStrText != null && attackerStrText.Length > 0 && attackerStrText[0] != null) attackerStrText[0].text = attacker.Strength.ToString();
+
+        // My Additional
+        if (defenderFactionImage != null && defender.Faction != null) defenderFactionImage.sprite = defender.Faction.ShieldIcon;
+        // My Additional
+        if (defenderImage != null && defenderImage.Length > 0 && defenderImage[0] != null) defenderImage[0].sprite = defender.UnitSprite.sprite;
+        // My Additional
+        if (defenderNameText != null && defenderNameText.Length > 0 && defenderNameText[0] != null) defenderNameText[0].text = defender.UnitName;
+        // My Additional
+        if (defenderStrText != null && defenderStrText.Length > 0 && defenderStrText[0] != null) defenderStrText[0].text = defender.Strength.ToString();
     }
 
     public void DialogCombatResultInit(Unit winner, Unit loser)
@@ -238,7 +250,7 @@ public class Dialog : MonoBehaviour
     {
         if (notiText != null)
         {
-            notiText.text = 
+            notiText.text =
                 $"<color=yellow>{productName}</color> price in Europe changes to <color=yellow>{newPrice}</color>.";
         }
 

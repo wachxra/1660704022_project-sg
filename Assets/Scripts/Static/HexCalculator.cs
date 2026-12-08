@@ -15,8 +15,10 @@ public static class HexCalculator
 {
     public static Hex FindHexByDir(Hex center, HexDirection dir, Hex[,] hexes)
     {
-        int width = GameManager.WIDTH;
-        int height = GameManager.HEIGHT;
+        // My Additional
+        if (center == null || hexes == null) return null;
+        int width = hexes.GetLength(0);
+        int height = hexes.GetLength(1);
 
         Hex hexResult = null;
 
@@ -116,6 +118,8 @@ public static class HexCalculator
         {
             foreach (Unit other in hex.UnitsInHex)
             {
+                // My Additional
+                if (other == null || other.Faction == null) continue;
                 if (other.Faction != playerUnit.Faction)
                 {
                     if (other.Faction.MetByPlayer == false)
@@ -137,6 +141,8 @@ public static class HexCalculator
         {
             foreach (Unit other in hex.UnitsInHex)
             {
+                // My Additional
+                if (other == null || other.Faction == null) continue;
                 if (other.Faction == GameManager.instance.PlayerFaction)
                 {
                     if (unmetFactionUnit.Faction.MetByPlayer == false)
@@ -250,9 +256,12 @@ public static class HexCalculator
 
     public static Unit CheckIfThisHexHasOtherFactionUnit(Hex hex, Faction faction)
     {
+        // My Additional
+        if (hex == null || faction == null) return null;
         foreach (Unit u in hex.UnitsInHex)
         {
-            if (u.Faction != faction)
+            // My Additional
+            if (u != null && u.Faction != null && u.Faction != faction)
                 return u;
         }
         return null;
@@ -267,6 +276,8 @@ public static class HexCalculator
         {
             foreach (Unit other in hex.UnitsInHex)
             {
+                // My Additional
+                if (other == null || other.Faction == null) continue;
                 if (other.Faction == GameManager.instance.PlayerFaction)
                 {
                     return true;

@@ -116,10 +116,10 @@ TextureImporter:
       name: 03_King_0
       rect:
         serializedVersion: 2
-        x: 30
-        y: 15
-        width: 731
-        height: 255
+        x: 0
+        y: 0
+        width: 728
+        height: 245
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

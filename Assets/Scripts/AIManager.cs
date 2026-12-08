@@ -45,26 +45,34 @@ public class AIManager : MonoBehaviour
     {
         foreach (Faction faction in GameManager.instance.Factions)
         {
+            // My Additional
+            while (GameManager.instance.CombatInProgress) yield return null;
+            if (faction == null) continue;
             GameManager.instance.ResetAllUnits(faction);
 
             if (faction == GameManager.instance.PlayerFaction)
                 continue;
 
-            for (int i = 0; i < faction.Units.Count; i++)
+            // My Additional
+            foreach (Unit unit in faction.Units.ToArray())
             {
-                GameManager.instance.SelectAiUnit(faction.Units[i]);
+                while (GameManager.instance.CombatInProgress) yield return null;
+                if (GameManager.instance.IsPendingDeath(unit) || !faction.Units.Contains(unit)) continue;
+                GameManager.instance.SelectAiUnit(unit);
 
-                if (faction.Units[i].Visible)
-                    CameraController.instance.MoveCamera(faction.Units[i].CurPos);
+                if (unit.Visible)
+                    CameraController.instance.MoveCamera(unit.CurPos);
 
-                if (faction.Units[i].UnitStatus == UnitStatus.OnBoard)
+                if (unit.UnitStatus == UnitStatus.OnBoard || unit.CurHex == null)
                     continue;
                 //Debug.Log("Move");
-                AutoMoveToHex(faction.Units[i]);
+                AutoMoveToHex(unit);
 
                 yield return new WaitForSeconds(0.1f);
             }
         }
+        // My Additional
+        while (GameManager.instance.CombatInProgress) yield return null;
         GameManager.instance.GameTurn++;
         //New Turn Dialog and Focus on Player's unit
         Cursor.lockState = CursorLockMode.None;
