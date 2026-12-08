@@ -116,10 +116,10 @@ TextureImporter:
       name: 16_Custom_House_0
       rect:
         serializedVersion: 2
-        x: 11
-        y: 46
-        width: 234
-        height: 165
+        x: 0
+        y: 0
+        width: 229
+        height: 162
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

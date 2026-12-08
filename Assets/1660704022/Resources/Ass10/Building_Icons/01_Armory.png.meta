@@ -116,10 +116,10 @@ TextureImporter:
       name: 01_Armory_0
       rect:
         serializedVersion: 2
-        x: 11
-        y: 42
-        width: 234
-        height: 172
+        x: 0
+        y: 0
+        width: 230
+        height: 169
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

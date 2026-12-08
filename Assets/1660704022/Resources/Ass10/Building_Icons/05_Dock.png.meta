@@ -116,10 +116,10 @@ TextureImporter:
       name: 05_Dock_0
       rect:
         serializedVersion: 2
-        x: 11
-        y: 48
-        width: 234
-        height: 161
+        x: 0
+        y: 0
+        width: 231
+        height: 140
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

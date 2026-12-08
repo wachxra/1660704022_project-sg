@@ -116,10 +116,10 @@ TextureImporter:
       name: 13_Warehouse_0
       rect:
         serializedVersion: 2
-        x: 11
-        y: 55
-        width: 234
-        height: 146
+        x: 0
+        y: 0
+        width: 230
+        height: 143
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

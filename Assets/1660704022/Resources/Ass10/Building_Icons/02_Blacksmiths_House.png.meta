@@ -5,12 +5,6 @@ TextureImporter:
   - first:
       213: -5120872098448808952
     second: 02_Blacksmiths_House_0
-  - first:
-      213: -6166701368853192935
-    second: 02_Blacksmiths_House_1
-  - first:
-      213: 4524408389713426569
-    second: 02_Blacksmiths_House_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -122,10 +116,10 @@ TextureImporter:
       name: 02_Blacksmiths_House_0
       rect:
         serializedVersion: 2
-        x: 11
-        y: 34
-        width: 234
-        height: 181
+        x: 0
+        y: 0
+        width: 230
+        height: 167
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -136,50 +130,6 @@ TextureImporter:
       bones: []
       spriteID: 804efbf35f10fe8b0800000000000000
       internalID: -5120872098448808952
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Blacksmiths_House_1
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 202
-        width: 22
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 91f179117c97b6aa0800000000000000
-      internalID: -6166701368853192935
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Blacksmiths_House_2
-      rect:
-        serializedVersion: 2
-        x: 207
-        y: 214
-        width: 7
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9887aa7857de9ce30800000000000000
-      internalID: 4524408389713426569
       vertices: []
       indices: 
       edges: []
@@ -199,8 +149,6 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       02_Blacksmiths_House_0: -5120872098448808952
-      02_Blacksmiths_House_1: -6166701368853192935
-      02_Blacksmiths_House_2: 4524408389713426569
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
