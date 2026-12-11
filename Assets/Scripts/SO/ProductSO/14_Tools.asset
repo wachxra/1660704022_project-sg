@@ -15,6 +15,6 @@ MonoBehaviour:
   id: 14
   productName: Tools
   icons:
-  - {fileID: 21300000, guid: cedfa9ccc6fbbae42b52ebc56efb92cf, type: 3}
+  - {fileID: 21300000, guid: 5f6913db030117440bbaa04c68ed2432, type: 3}
   startBid: 2
   startAsk: 3

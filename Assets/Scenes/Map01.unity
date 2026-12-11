@@ -1379,6 +1379,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -2335,6 +2339,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -4699,6 +4707,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -5495,6 +5507,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -9172,6 +9188,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -11752,6 +11772,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -12173,6 +12197,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -14699,6 +14727,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -33311,6 +33343,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -36912,7 +36948,7 @@ RectTransform:
   m_Father: {fileID: 935555405}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -100, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -38775,6 +38811,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -40142,6 +40182,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -41777,6 +41821,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -42839,6 +42887,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -43120,6 +43172,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -44162,6 +44218,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -46574,6 +46634,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8253635177538392793, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 604079425f5c4364c857cea8f4fbbea8, type: 3}
     - target: {fileID: 8374949956007411824, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_Color.a
       value: 0
