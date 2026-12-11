@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 4eede8ae5a42c014cb3bbeee16ecf4e9
+guid: f73cd3544587a7d4caef164452464e9f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8947643610777421520
-    second: Town_Panel_0
+      213: 6287596667331473821
+    second: Europe_Panel_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Town_Panel_0
+      name: Europe_Panel_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1674
-        height: 940
+        width: 1589
+        height: 990
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 03971daea8593d380800000000000000
-      internalID: -8947643610777421520
+      spriteID: d91f8371bd7024750800000000000000
+      internalID: 6287596667331473821
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Town_Panel_0: -8947643610777421520
+      Europe_Panel_0: 6287596667331473821
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
