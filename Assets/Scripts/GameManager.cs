@@ -132,6 +132,10 @@ public class GameManager : MonoBehaviour
     private bool firstTimeMakeLandfall = false;
     public bool FirstTimeMakeLandfall { get { return firstTimeMakeLandfall; } set { firstTimeMakeLandfall = value; } }
 
+    // My Additional
+    [SerializeField] private TutorialPanel tutorialPanel;
+    private bool tutorialRunning;
+
     public static GameManager instance;
 
     void Awake()
@@ -167,8 +171,24 @@ public class GameManager : MonoBehaviour
         GenerateAllNativeTowns();
         GenerateAllNativeUnits();
 
-        ShowFirstKingDialogText();
         // My Additional
+        if (tutorialPanel != null)
+        {
+            tutorialRunning = true;
+            playerTurn = false;
+            if (tutorialPanel.TryOpen(FinishStartupTutorial)) return;
+            tutorialRunning = false;
+            playerTurn = true;
+        }
+        FinishStartupTutorial();
+    }
+
+    // My Additional
+    private void FinishStartupTutorial()
+    {
+        tutorialRunning = false;
+        playerTurn = true;
+        ShowFirstKingDialogText();
         StartCoroutine(SaveCheckpoint());
     }
 
@@ -176,7 +196,7 @@ public class GameManager : MonoBehaviour
     void Update()
     {
         // My Additional
-        if (Keyboard.current == null) return;
+        if (tutorialRunning || Keyboard.current == null) return;
 
         if (Keyboard.current.iKey.wasPressedThisFrame)
             ToggleHexText();
@@ -804,6 +824,8 @@ public class GameManager : MonoBehaviour
 
     public void EuropePanel()
     {
+        // My Additional
+        if (tutorialRunning) return;
         UIManager.instance.CheckEuropePanel();
     }
 

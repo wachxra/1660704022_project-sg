@@ -266,8 +266,6 @@ public class UIManager : MonoBehaviour
             DisableAllCargoSlots(cargoSlots);
             DeleteAllCargoDragsInSlots(cargoSlots);
         }
-        // My Additional
-        if (townPanel.activeSelf != show) AudioManager.Instance?.PlaySFX(show ? "Town_Open" : "Town_Close");
         townPanel.SetActive(show);
     }
 
@@ -583,8 +581,6 @@ public class UIManager : MonoBehaviour
 
     public void ToggleEuropePanel(bool flag)
     {
-        // My Additional
-        if (europePanel.activeSelf != flag) AudioManager.Instance?.PlaySFX(flag ? "UI_PanelOpen" : "UI_PanelClose");
         if (flag == false)
         {
             DestroyAllShipsEuropeIcons();
@@ -748,8 +744,6 @@ public class UIManager : MonoBehaviour
         ShipInPort shipIcon = unitObj.GetComponent<ShipInPort>();
         shipIcon.UnitInit(ship, true);
 
-        // My Additional
-        AudioManager.Instance?.PlaySFX("Trade_BuyShip");
         GameManager.instance.PayShipPrice(i);
         UpdateMoneyEuropeText();
         TogglePurchasePanel(false);
@@ -820,8 +814,6 @@ public class UIManager : MonoBehaviour
         if (curLandUnit == null)
             return;
 
-        // My Additional
-        AudioManager.Instance?.PlaySFX("Unit_Order");
         switch (i)
         {
             case 0:
@@ -847,6 +839,8 @@ public class UIManager : MonoBehaviour
                 }
                 break;
         }
+        // My Additional
+        if (i >= 0 && i <= 2) AudioManager.Instance?.PlaySFX("Unit_Order");
         ToggleOrderPanel(false);
     }
 
@@ -872,8 +866,6 @@ public class UIManager : MonoBehaviour
         UnitDrag unitDrag = unitObj.GetComponent<UnitDrag>();
         unitDrag.UnitInit(landUnit);
 
-        // My Additional
-        AudioManager.Instance?.PlaySFX("Unit_Train");
         GameManager.instance.PayUnitPrice(i);
         UpdateMoneyEuropeText();
         ToggleTrainPanel(false);

@@ -124,8 +124,6 @@ public class LandUnit : Unit
     {
         unitStatus = UnitStatus.None;
         gameObject.transform.parent = faction.UnitParent.transform;
-        // My Additional
-        if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX("Unit_Disembark");
         transportShip.Passengers.Remove(this);
         transportShip = null;
     }
@@ -156,6 +154,8 @@ public class LandUnit : Unit
             unitStatus = UnitStatus.Clearing;
             toolsNum -= 20;
             ChangeStatusIcon();
+            // My Additional
+            if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX("Unit_Order");
         }
     }
 
@@ -192,6 +192,8 @@ public class LandUnit : Unit
             unitStatus = UnitStatus.Building;
             toolsNum -= 20;
             ChangeStatusIcon();
+            // My Additional
+            if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX("Unit_Order");
         }
     }
 
@@ -218,12 +220,12 @@ public class LandUnit : Unit
 
     public void BoardingShip(NavalUnit ship)
     {
-        // My Additional
-        if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX("Unit_BoardShip");
         ship.Passengers.Add(this);
         transportShip = ship;
         gameObject.transform.parent = ship.PassengerParent.transform;
         unitStatus = UnitStatus.OnBoard;
+        // My Additional
+        if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX("Unit_BoardShip");
     }
 
     public override void StayOnHex(Hex hex)

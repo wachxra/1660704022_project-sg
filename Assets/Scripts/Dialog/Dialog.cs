@@ -30,6 +30,9 @@ public class Dialog : MonoBehaviour
     private Image charImage;
 
     [Header("Combat Dialog")]
+    // My Additional
+    [SerializeField] private TMP_Text attackerFactionNameText;
+    [SerializeField] private TMP_Text defenderFactionNameText;
 
     //Attacker
     [SerializeField]
@@ -88,6 +91,10 @@ public class Dialog : MonoBehaviour
         // My Additional
         if (attacker == null || defender == null || attacker.UnitSprite == null || defender.UnitSprite == null)
             return;
+
+        // My Additional
+        if (attackerFactionNameText != null) attackerFactionNameText.text = attacker.Faction != null ? attacker.Faction.Nation.ToString() : string.Empty;
+        if (defenderFactionNameText != null) defenderFactionNameText.text = defender.Faction != null ? defender.Faction.Nation.ToString() : string.Empty;
 
         //Debug.Log(attackerFactionImage);
         // My Additional
