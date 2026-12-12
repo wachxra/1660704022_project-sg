@@ -46,7 +46,7 @@ public class StockSlot : MonoBehaviour, IDropHandler
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     public void OnDrop(PointerEventData eventData)
@@ -85,13 +85,15 @@ public class StockSlot : MonoBehaviour, IDropHandler
         Debug.Log("CargoDrag - On Drop - on StockSlot");
         uiMgr.ToggleStockDragRaycast(true);
 
+        // My Additional
+        if (cargoDrag.Cargo.Quantity > 0) AudioManager.Instance?.PlaySFX(uiMgr.InEurope ? "Trade_Sell" : "Trade_UnloadCargo");
         Destroy(obj);
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void StockInit(int i, Town t, bool Europe)
@@ -101,11 +103,11 @@ public class StockSlot : MonoBehaviour, IDropHandler
         town = t;
         productId = i;
         quantity = town.Warehouse[productId];
-        
+
         image.sprite = gameMgr.ProductData[i].icons[0];
 
         if (Europe)
-            stockText.text = 
+            stockText.text =
                 $"{EUMgr.EuropeStocks[i].BidPrice}/{EUMgr.EuropeStocks[i].AskPrice}";
         else
             stockText.text = quantity.ToString();

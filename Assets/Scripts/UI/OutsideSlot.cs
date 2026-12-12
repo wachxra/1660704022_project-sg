@@ -28,6 +28,10 @@ public class OutsideSlot : MonoBehaviour, IDropHandler
 
         unitDrag.IconParent = transform;
 
+        // My Additional
+        var currentTown = GameManager.instance.CurTown;
+        var buildingSystem = currentTown != null ? currentTown.GetComponent<TownBuildings>() : null;
+        AudioManager.Instance?.PlaySFX(buildingSystem != null && buildingSystem.Contains(unitDrag.LandUnit) ? "Building_RemoveWorker" : "Unit_Drop");
         unitDrag.QuitOldTerrainSlot(); //old slot remove this labor
         unitDrag.LandUnit.UnitStatus = UnitStatus.None;
         // My Additional

@@ -33,13 +33,13 @@ public class CargoSlot : MonoBehaviour, IDropHandler
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void SlotInit(NavalUnit ship, int holdId)
@@ -66,8 +66,10 @@ public class CargoSlot : MonoBehaviour, IDropHandler
         /*cargoDrag.IconParent = transform;
         cargoObj.transform.position = transform.position;*/
 
+        // My Additional
+        int audioQuantityBefore = stockDrag.Cargo.Quantity;
         int cargoLeft = ship.AddCargo(holdId, stockDrag.Cargo);
-        
+
         if (uiMgr.InEurope)
         {
             uiMgr.UpdateCargoSlots(ship, uiMgr.CargoSlotsEurope);
@@ -82,6 +84,8 @@ public class CargoSlot : MonoBehaviour, IDropHandler
         else
             uiMgr.UpdateCargoSlots(ship, uiMgr.CargoSlots);
 
+        // My Additional
+        if (audioQuantityBefore > cargoLeft) AudioManager.Instance?.PlaySFX(uiMgr.InEurope ? "Trade_Buy" : "Trade_LoadCargo");
         stockDrag.Cargo.Quantity = cargoLeft;
     }
 }

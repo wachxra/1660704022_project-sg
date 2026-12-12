@@ -98,17 +98,37 @@ public class BuildingManager : MonoBehaviour
         button.onClick.AddListener(action);
     }
 
+    public BuildingKind? AudioSelectedKind => selectedSlot != null ? (BuildingKind?)selectedSlot.Kind : null;
+
     void Select(BuildingSlot slot)
     {
         if (slot == null || !slot.IsBoundToCurrentTown) return;
         foreach (var item in slots.Values)
             if (item != null) item.gameObject.SetActive(item == slot);
+        AudioManager.Instance?.PlaySFX("Building_Select");
+        AudioManager.Instance?.PlaySFX(ProductionPreview(slot.Kind));
         selectedSlot = slot;
         slot.Refresh();
         if (informationPanel != null) informationPanel.Show(GetInformationSprite(slot.Kind));
         if (backButton != null) backButton.gameObject.SetActive(true);
     }
 
+    string ProductionPreview(BuildingKind kind)
+    {
+        switch (kind)
+        {
+            case BuildingKind.Armory: case BuildingKind.Stockade: return "Production_Musket";
+            case BuildingKind.Blacksmith: return "Production_Tools";
+            case BuildingKind.Carpenter: return "Production_Carpenter";
+            case BuildingKind.Dock: return "Production_Fish";
+            case BuildingKind.FurTrader: return "Production_Coats";
+            case BuildingKind.RumDistiller: return "Production_Rum";
+            case BuildingKind.Tobacconist: return "Production_Cigar";
+            case BuildingKind.Weaver: return "Production_Clothes";
+            case BuildingKind.Stable: return "Production_Horse";
+            default: return null;
+        }
+    }
     Sprite GetInformationSprite(BuildingKind kind)
     {
         switch (kind)
@@ -135,6 +155,7 @@ public class BuildingManager : MonoBehaviour
 
     public void CloseSelection()
     {
+        if (selectedSlot != null) AudioManager.Instance?.PlaySFX("Building_Close");
         selectedSlot = null;
         if (buildingsRoot != null)
             foreach (var slot in buildingsRoot.GetComponentsInChildren<BuildingSlot>(true))

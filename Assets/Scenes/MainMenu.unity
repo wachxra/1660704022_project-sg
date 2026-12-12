@@ -1771,9 +1771,324 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a7ee88b647fc6540b87a0d576c0f4f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  bgm: []
-  sfx: []
-  sceneMusic: []
+  ambient:
+  - keyId: AMB_MainMenu
+    clip: {fileID: 8300000, guid: eeda47b004296274b9472709cd550334, type: 3}
+    volume: 0.2
+  - keyId: AMB_SelectNation
+    clip: {fileID: 8300000, guid: 7b82782f8b251dc4ebcc368479625a4d, type: 3}
+    volume: 0.2
+  - keyId: AMB_Gameplay
+    clip: {fileID: 8300000, guid: 7b82782f8b251dc4ebcc368479625a4d, type: 3}
+    volume: 0.2
+  - keyId: AMB_Town
+    clip: {fileID: 8300000, guid: 886b00a1e69afc540b86a6082123d6ae, type: 3}
+    volume: 0.2
+  - keyId: AMB_NativeVillage
+    clip: {fileID: 8300000, guid: 54c7b565f879c424aae4df42f26b9135, type: 3}
+    volume: 0.2
+  - keyId: AMB_EuropePort
+    clip: {fileID: 8300000, guid: ae21af67adf8c1a4d91157a1869483e0, type: 3}
+    volume: 0.2
+  - keyId: AMB_Ship
+    clip: {fileID: 8300000, guid: 842796a62fadf90449bf52e8eea34537, type: 3}
+    volume: 0.2
+  - keyId: AMB_Ocean
+    clip: {fileID: 8300000, guid: 23976927e5cb8054a99f7163370597a2, type: 3}
+    volume: 0.2
+  - keyId: AMB_Coast
+    clip: {fileID: 8300000, guid: b8e77c9170c32ed4fabe31a735cd7d39, type: 3}
+    volume: 0.2
+  - keyId: AMB_Forest
+    clip: {fileID: 8300000, guid: 9f1b2479f0b95b944a8ea0e3f421df3a, type: 3}
+    volume: 0.2
+  - keyId: AMB_Forest
+    clip: {fileID: 8300000, guid: 9f1b2479f0b95b944a8ea0e3f421df3a, type: 3}
+    volume: 0.2
+  - keyId: AMB_Grassland
+    clip: {fileID: 8300000, guid: 5fd470d65790ae84c9ac6e14641f2554, type: 3}
+    volume: 0.2
+  - keyId: AMB_Mountain
+    clip: {fileID: 8300000, guid: 6e7e071222fb7d447849a17e9265c81d, type: 3}
+    volume: 0.2
+  - keyId: AMB_River
+    clip: {fileID: 8300000, guid: 7baf12b4dd951764382fd9ab727ca43c, type: 3}
+    volume: 0.2
+  - keyId: AMB_Wind
+    clip: {fileID: 8300000, guid: cfd6faba8cc0d754eab0e2fc157757bb, type: 3}
+    volume: 0.2
+  sceneAmbient:
+  - sceneName: MainMenu
+    ambientKeyId: AMB_MainMenu
+  - sceneName: SelectNation
+    ambientKeyId: AMB_SelectNation
+  - sceneName: Map01
+    ambientKeyId: AMB_Gameplay
+  bgm:
+  - keyId: MainMenu_BGM
+    clip: {fileID: 8300000, guid: d30db9581b5846e49a2ff8bb3f1ec636, type: 3}
+    volume: 1
+  - keyId: SelectNation_BGM
+    clip: {fileID: 8300000, guid: 33721dea20b3e8442bd198688eb83f21, type: 3}
+    volume: 1
+  - keyId: Gameplay_BGM
+    clip: {fileID: 8300000, guid: 45183318cd65697428c52b51f2f2d079, type: 3}
+    volume: 1
+  sfx:
+  - keyId: UI_Click
+    clip: {fileID: 8300000, guid: f1598f824c8e44c4a8c5cd2c7b98d942, type: 3}
+    volume: 1
+  - keyId: UI_Hover
+    clip: {fileID: 8300000, guid: 99c366c9f832e024da35f09fa2e10e2f, type: 3}
+    volume: 1
+  - keyId: UI_Back
+    clip: {fileID: 8300000, guid: d8301e25d00ce4946a310b99559308de, type: 3}
+    volume: 1
+  - keyId: UI_Confirm
+    clip: {fileID: 8300000, guid: b442e60338ca462448c86f98fda67a31, type: 3}
+    volume: 1
+  - keyId: UI_Error
+    clip: {fileID: 8300000, guid: a17b7b47386ecc4418969d6a6b0b551d, type: 3}
+    volume: 1
+  - keyId: UI_PanelOpen
+    clip: {fileID: 8300000, guid: 5c573939effe3d94eb62370bd0bd31e7, type: 3}
+    volume: 1
+  - keyId: UI_PanelClose
+    clip: {fileID: 8300000, guid: 630e3db1fc3a2dc42b34baf464c98ff0, type: 3}
+    volume: 1
+  - keyId: UI_SelectNation
+    clip: {fileID: 8300000, guid: 25080c0c52c30404aa9abaf260c6370c, type: 3}
+    volume: 1
+  - keyId: UI_StartGame
+    clip: {fileID: 8300000, guid: 54e69d339de5837499a004c643e0f72b, type: 3}
+    volume: 1
+  - keyId: UI_LoadGame
+    clip: {fileID: 8300000, guid: 7f33d887df345dc488e1ab5e9245efaf, type: 3}
+    volume: 1
+  - keyId: Unit_Select
+    clip: {fileID: 8300000, guid: c038c5d9dfd634d428b19cd532088aaf, type: 3}
+    volume: 1
+  - keyId: Unit_Move
+    clip: {fileID: 8300000, guid: fff7c873524d1cf4294036ff902289f4, type: 3}
+    volume: 1
+  - keyId: Unit_MoveComplete
+    clip: {fileID: 8300000, guid: d91ac1eca8e577249b11b64a74be21e4, type: 3}
+    volume: 1
+  - keyId: Unit_Order
+    clip: {fileID: 8300000, guid: 45bbc9a997cbd6f41b1c17b6b2241fc3, type: 3}
+    volume: 1
+  - keyId: Unit_Drag
+    clip: {fileID: 8300000, guid: 6a63ca70bde081d4594fa926cc4c53c3, type: 3}
+    volume: 1
+  - keyId: Unit_Drop
+    clip: {fileID: 8300000, guid: 43a7058d806e12e40ab3544fced5b0bb, type: 3}
+    volume: 1
+  - keyId: "Unit_AssignTerrain\t"
+    clip: {fileID: 8300000, guid: 43a7058d806e12e40ab3544fced5b0bb, type: 3}
+    volume: 1
+  - keyId: Unit_BoardShip
+    clip: {fileID: 8300000, guid: 77902ddff469c11418c6c736dd357e8f, type: 3}
+    volume: 1
+  - keyId: Unit_Disembark
+    clip: {fileID: 8300000, guid: 77902ddff469c11418c6c736dd357e8f, type: 3}
+    volume: 1
+  - keyId: Unit_Train
+    clip: {fileID: 8300000, guid: 7dea0a35204e68749b95ef3895004318, type: 3}
+    volume: 1
+  - keyId: Ship_Select
+    clip: {fileID: 8300000, guid: 285c5c89cc0aec44884a9e6117079621, type: 3}
+    volume: 1
+  - keyId: Ship_Move
+    clip: {fileID: 8300000, guid: adc08dc1c25fce24fbdfd5425657b895, type: 3}
+    volume: 1
+  - keyId: Ship_Arrive
+    clip: {fileID: 8300000, guid: 81f2ac6f6080eed4697fad2745dcf8f2, type: 3}
+    volume: 1
+  - keyId: Ship_ToEurope
+    clip: {fileID: 8300000, guid: 1f9d5a9506d4b9f4887b60452fcacc76, type: 3}
+    volume: 1
+  - keyId: Ship_ToNewWorld
+    clip: {fileID: 8300000, guid: 1f9d5a9506d4b9f4887b60452fcacc76, type: 3}
+    volume: 1
+  - keyId: Explore_NewLand
+    clip: {fileID: 8300000, guid: 7a24009ec3c15ad4491d363ac9a64727, type: 3}
+    volume: 1
+  - keyId: Explore_FirstLandfall
+    clip: {fileID: 8300000, guid: 7a24009ec3c15ad4491d363ac9a64727, type: 3}
+    volume: 1
+  - keyId: Town_Open
+    clip: {fileID: 8300000, guid: c7432efc4861cfc459eaddbe6a80621f, type: 3}
+    volume: 1
+  - keyId: Town_Close
+    clip: {fileID: 8300000, guid: 5fdc73d9a9f75ab408c5283be4bcf72e, type: 3}
+    volume: 1
+  - keyId: Town_BuildSettlement
+    clip: {fileID: 8300000, guid: 333631166cb1f9e47b91756324420989, type: 3}
+    volume: 1
+  - keyId: Town_ClearForest
+    clip: {fileID: 8300000, guid: dc751da6ef7da4c44994692120882309, type: 3}
+    volume: 1
+  - keyId: Building_Select
+    clip: {fileID: 8300000, guid: eb2a596b8d00ed840a09f2757c0e8b93, type: 3}
+    volume: 1
+  - keyId: Building_Select
+    clip: {fileID: 8300000, guid: eb2a596b8d00ed840a09f2757c0e8b93, type: 3}
+    volume: 1
+  - keyId: Building_Close
+    clip: {fileID: 8300000, guid: eb2a596b8d00ed840a09f2757c0e8b93, type: 3}
+    volume: 1
+  - keyId: Building_AssignWorker
+    clip: {fileID: 8300000, guid: 43a7058d806e12e40ab3544fced5b0bb, type: 3}
+    volume: 1
+  - keyId: Building_AssignSpecialist
+    clip: {fileID: 8300000, guid: e149d738a46f4414e9b36d54cb27995a, type: 3}
+    volume: 1
+  - keyId: Building_RemoveWorker
+    clip: {fileID: 8300000, guid: 6a63ca70bde081d4594fa926cc4c53c3, type: 3}
+    volume: 1
+  - keyId: Turn_Start
+    clip: {fileID: 8300000, guid: 38618f8025d46f34888f0283dc6169cd, type: 3}
+    volume: 1
+  - keyId: Turn_End
+    clip: {fileID: 8300000, guid: bb0be1de63d71da4fb9821bb56cca793, type: 3}
+    volume: 1
+  - keyId: Event_Notification
+    clip: {fileID: 8300000, guid: 325dca688512f474db5ac7076736a684, type: 3}
+    volume: 1
+  - keyId: Event_King
+    clip: {fileID: 8300000, guid: 97b79e114a84a664b9e76e5b35af0a0f, type: 3}
+    volume: 1
+  - keyId: Event_Immigration
+    clip: {fileID: 8300000, guid: 98430f4c5b2192e40a4ea5a1684f4773, type: 3}
+    volume: 1
+  - keyId: Event_DialogOpen
+    clip: {fileID: 8300000, guid: 96a74f62d6622e34e8a05d3ac670fabb, type: 3}
+    volume: 1
+  - keyId: Game_Victory
+    clip: {fileID: 8300000, guid: 630e3db1fc3a2dc42b34baf464c98ff0, type: 3}
+    volume: 1
+  - keyId: Game_Defeat
+    clip: {fileID: 8300000, guid: e44d2b9031f24a344ae01f8e7bd66849, type: 3}
+    volume: 1
+  - keyId: Combat_Start
+    clip: {fileID: 8300000, guid: 06f23f43769bc8344b3de3f7415ce042, type: 3}
+    volume: 1
+  - keyId: Combat_Start
+    clip: {fileID: 8300000, guid: a5358c24157d581409b99b1f3e70d198, type: 3}
+    volume: 1
+  - keyId: Combat_CannonFire
+    clip: {fileID: 8300000, guid: 757b1089a16cb404b825a23d9c87b007, type: 3}
+    volume: 1
+  - keyId: Combat_Melee
+    clip: {fileID: 8300000, guid: d371f4ade74f990439129b0a60e00561, type: 3}
+    volume: 1
+  - keyId: Combat_Hit
+    clip: {fileID: 8300000, guid: 2e934e6f4fa6ea8479fa74cec6e4c4ed, type: 3}
+    volume: 1
+  - keyId: Combat_UnitDeath
+    clip: {fileID: 8300000, guid: 283b4d322307e034eb06f239d803c0f9, type: 3}
+    volume: 1
+  - keyId: Combat_ShipDestroyed
+    clip: {fileID: 8300000, guid: 53d8539af03f8c943920271f59f15a8a, type: 3}
+    volume: 1
+  - keyId: Combat_Victory
+    clip: {fileID: 8300000, guid: e44d2b9031f24a344ae01f8e7bd66849, type: 3}
+    volume: 1
+  - keyId: Combat_Defeat
+    clip: {fileID: 8300000, guid: 2c8d82f58ba4d2c4786be8e96f963b4c, type: 3}
+    volume: 1
+  - keyId: Diplomacy_FirstContact
+    clip: {fileID: 8300000, guid: f3a947a3e7c7c68438111e22856af6cb, type: 3}
+    volume: 1
+  - keyId: Diplomacy_MakePeace
+    clip: {fileID: 8300000, guid: 228d1ee5d8b7dbc45aa3e020201e7073, type: 3}
+    volume: 1
+  - keyId: Diplomacy_DeclareWar
+    clip: {fileID: 8300000, guid: 354f1a0a39fac9e4a8f974d8cf9a810e, type: 3}
+    volume: 1
+  - keyId: Trade_Buy
+    clip: {fileID: 8300000, guid: d9abc893c885b3546bcc9d8390783667, type: 3}
+    volume: 1
+  - keyId: Trade_Sell
+    clip: {fileID: 8300000, guid: 3057d6fe7320c564cb827f95227894b0, type: 3}
+    volume: 1
+  - keyId: Trade_LoadCargo
+    clip: {fileID: 8300000, guid: 19e435875da6b354b9c91ab893d93094, type: 3}
+    volume: 1
+  - keyId: Trade_UnloadCargo
+    clip: {fileID: 8300000, guid: 24c1ae29be173384193fd6971914b771, type: 3}
+    volume: 1
+  - keyId: Trade_BuyShip
+    clip: {fileID: 8300000, guid: f782e830bc239d34397cc20df51829c4, type: 3}
+    volume: 1
+  - keyId: Trade_NotEnoughGold
+    clip: {fileID: 8300000, guid: 06d5c1eef2de39f43b61ecca86ae4392, type: 3}
+    volume: 1
+  - keyId: Trade_PriceChange
+    clip: {fileID: 8300000, guid: d1b3c652249aec5489cb3e579a9af78a, type: 3}
+    volume: 1
+  - keyId: Trade_AutoExport
+    clip: {fileID: 8300000, guid: e6fb4614a0ec3ca479e075c127b0cafd, type: 3}
+    volume: 1
+  - keyId: Production_Food
+    clip: {fileID: 8300000, guid: add0067313a45e042b783f11b37aedf2, type: 3}
+    volume: 1
+  - keyId: Production_Fish
+    clip: {fileID: 8300000, guid: eca5bd5fd9f4184419c4fe4f5c356c7b, type: 3}
+    volume: 1
+  - keyId: Production_Tobacco
+    clip: {fileID: 8300000, guid: 80d93839bbe40dd4cbac90b6078b22cb, type: 3}
+    volume: 1
+  - keyId: Production_Cotton
+    clip: {fileID: 8300000, guid: 44db4b4d649c1204da24693705a2cb62, type: 3}
+    volume: 1
+  - keyId: Production_Fur
+    clip: {fileID: 8300000, guid: c05c8d851715122458f985e754a16236, type: 3}
+    volume: 1
+  - keyId: Production_Lumber
+    clip: {fileID: 8300000, guid: 3769eb36f4619d64e923970994e6a627, type: 3}
+    volume: 1
+  - keyId: Production_IronOre
+    clip: {fileID: 8300000, guid: 37fb1cea98b175c448fd5f6e10ea2147, type: 3}
+    volume: 1
+  - keyId: Production_Silver
+    clip: {fileID: 8300000, guid: e85fc98a39ce90b4787f6b986d87d8c1, type: 3}
+    volume: 1
+  - keyId: Production_Horse
+    clip: {fileID: 8300000, guid: 3dc59e30490f6ba488b1267671c6450f, type: 3}
+    volume: 1
+  - keyId: Production_Rum
+    clip: {fileID: 8300000, guid: 73d36e44827578c4bbb0b0ac1dfda4c1, type: 3}
+    volume: 1
+  - keyId: Production_Cigar
+    clip: {fileID: 8300000, guid: 59f4287940807ac46ba7289f3e8cfeac, type: 3}
+    volume: 1
+  - keyId: Production_Coats
+    clip: {fileID: 8300000, guid: f8d94731934e0bf48aff0c6a6619eea3, type: 3}
+    volume: 1
+  - keyId: Production_Tools
+    clip: {fileID: 8300000, guid: c309da666c237844db7e9b2f10053a29, type: 3}
+    volume: 1
+  - keyId: Production_Musket
+    clip: {fileID: 8300000, guid: 75d372c6112641148b836ea7fe3022d5, type: 3}
+    volume: 1
+  - keyId: Production_Carpenter
+    clip: {fileID: 8300000, guid: 8a2b69aaf4eb4b74da4db8e1d36df13a, type: 3}
+    volume: 1
+  - keyId: Production_Complete
+    clip: {fileID: 8300000, guid: 420b2895e76ab474d961db218514a323, type: 3}
+    volume: 1
+  - keyId: Production_NoResource
+    clip: {fileID: 8300000, guid: 06d5c1eef2de39f43b61ecca86ae4392, type: 3}
+    volume: 1
+  sceneMusic:
+  - sceneName: MainMenu
+    bgmKeyId: MainMenu_BGM
+  - sceneName: SelectNation
+    bgmKeyId: SelectNation_BGM
+  - sceneName: Map01
+    bgmKeyId: Gameplay_BGM
+  contextualAmbient: 1
 --- !u!4 &597405289
 Transform:
   m_ObjectHideFlags: 0

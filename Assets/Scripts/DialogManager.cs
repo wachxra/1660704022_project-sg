@@ -78,12 +78,16 @@ public class DialogManager : MonoBehaviour
 
     public void WhetherToDeclareWarOnNation()
     {
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Event_DialogOpen");
         GameManager.instance.CurForeignFaction.MetByPlayer = true;
         dialogs[2].ToDeclareWarQuestion(GameManager.instance.CurForeignFaction);
     }
 
     public void LetsDeclareWarOnThem()//Map with Yes (Declare war on them) button
     {
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Diplomacy_DeclareWar");
         GameManager.instance.CurForeignFaction.AtPeaceWithPlayer = false;
         dialogs[2].YouHaveDeclaredWarByAttack(GameManager.instance.CurForeignFaction);
     }
@@ -206,6 +210,8 @@ public class DialogManager : MonoBehaviour
     public void ShowColonyNotifyBuildSettlement()
     {
         ToggleColonyDialog(true);
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Event_Notification");
         dialogs[6].NotifyAboutBuildingSettlement();
     }
     #endregion
@@ -220,6 +226,8 @@ public class DialogManager : MonoBehaviour
     {
         dialogs[7].gameObject.SetActive(true);
 
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Trade_PriceChange");
         string productName = GameManager.instance.ProductData[id].productName;
         string newPriceString = newPrice.ToString();
 
@@ -237,6 +245,8 @@ public class DialogManager : MonoBehaviour
     {
         ToggleReligiousDialog(true);
 
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Event_Immigration");
         string unitName = GameManager.instance.LandUnitData[id].unitName;
         dialogs[8].NotifyAboutImmigrantsWaiting(unitName);
     }

@@ -144,6 +144,8 @@ public class Unit : MonoBehaviour, IPointerClickHandler
         {
             if (faction == gameMgr.PlayerFaction)
             {
+                // My Additional
+                if (unitStatus != UnitStatus.WorkInField && !gameMgr.IsPendingDeath(this)) AudioManager.Instance?.PlaySFX(unitType == UnitType.Naval ? "Ship_Select" : "Unit_Select");
                 gameMgr.SelectPlayerUnit(this);
             }
         }
@@ -221,6 +223,8 @@ public class Unit : MonoBehaviour, IPointerClickHandler
         if (target.MoveCost > movePoint)
             return;
 
+        // My Additional
+        if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX(unitType == UnitType.Naval ? "Ship_Move" : "Unit_Move");
         isMoving = true;
         targetHex = target;
         //Debug.Log($"Target Pos:{targetHex.transform.position.x},{targetHex.transform.position.y}");
@@ -263,6 +267,8 @@ public class Unit : MonoBehaviour, IPointerClickHandler
 
         if (curPos == targetHex.Pos) //Reach Destination
         {
+            // My Additional
+            if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX(unitType == UnitType.Naval ? "Ship_Arrive" : "Unit_MoveComplete");
             movePoint -= targetHex.MoveCost;
             StayOnHex(targetHex);
 

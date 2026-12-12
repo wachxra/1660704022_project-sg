@@ -89,6 +89,8 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         if (uiMgr.InEurope)
             return;
 
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Unit_Drag");
         iconParent = transform.parent;
         transform.SetParent(transform.root);
         transform.SetAsLastSibling();

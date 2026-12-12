@@ -59,13 +59,13 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void OnDrop(PointerEventData eventData)
@@ -88,6 +88,8 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
         unitDrag.LandUnit.UnitStatus = UnitStatus.WorkInField;
         hex.Labor = unitDrag.LandUnit;
 
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Unit_AssignTerrain");
         uiMgr.SelectProfession(this);
     }
 

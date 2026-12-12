@@ -69,7 +69,7 @@ public class LandUnit : Unit
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
@@ -124,6 +124,8 @@ public class LandUnit : Unit
     {
         unitStatus = UnitStatus.None;
         gameObject.transform.parent = faction.UnitParent.transform;
+        // My Additional
+        if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX("Unit_Disembark");
         transportShip.Passengers.Remove(this);
         transportShip = null;
     }
@@ -216,6 +218,8 @@ public class LandUnit : Unit
 
     public void BoardingShip(NavalUnit ship)
     {
+        // My Additional
+        if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX("Unit_BoardShip");
         ship.Passengers.Add(this);
         transportShip = ship;
         gameObject.transform.parent = ship.PassengerParent.transform;

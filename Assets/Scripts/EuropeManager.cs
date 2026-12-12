@@ -73,6 +73,8 @@ public class EuropeManager : MonoBehaviour
     public void AllowToGoToEurope()
     {
         ShipInTransit shipInTransit = new ShipInTransit(curShip, EUROPE_DISTANCE);
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Ship_ToEurope");
         shipsToEurope.Add(shipInTransit);
 
         GameManager.instance.LeaveSeenFogAroundUnit(curShip);
@@ -90,6 +92,8 @@ public class EuropeManager : MonoBehaviour
         {
             if (shipInTransit.TurnLeft == 1)
             {
+                // My Additional
+                AudioManager.Instance?.PlaySFX("Ship_Arrive");
                 shipsInEurope.Add(shipInTransit.Ship);
                 shipsReachEurope.Add(shipInTransit);
 
@@ -128,6 +132,8 @@ public class EuropeManager : MonoBehaviour
                 NavalUnit ship = shipInTransit.Ship;
 
                 //Show up in Map01
+                // My Additional
+                AudioManager.Instance?.PlaySFX("Ship_Arrive");
                 GameManager.instance.CheckToGenerateShipFromEurope(ship);
                 shipsReachNewWorld.Add(shipInTransit);
             }
@@ -168,6 +174,8 @@ public class EuropeManager : MonoBehaviour
         if (!shipsFromEurope.Contains(shipInTransit))
             shipsFromEurope.Add(shipInTransit);
 
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Ship_ToNewWorld");
         shipsInEurope.Remove(ship);
 
         UIManager.instance.UpdateIconsFromEuropeToNewWorld();

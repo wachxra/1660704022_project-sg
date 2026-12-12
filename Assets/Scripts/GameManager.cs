@@ -592,6 +592,8 @@ public class GameManager : MonoBehaviour
     {
         if (unit.UnitStatus == UnitStatus.Clearing)
         {
+            // My Additional
+            if (faction == playerFaction) AudioManager.Instance?.PlaySFX("Town_ClearForest");
             unit.CurHex.ClearForest();
             unit.UnitStatus = UnitStatus.None;
             unit.ChangeStatusIcon();
@@ -602,6 +604,8 @@ public class GameManager : MonoBehaviour
     {
         if (unit.UnitStatus == UnitStatus.Building)
         {
+            // My Additional
+            if (faction == playerFaction) AudioManager.Instance?.PlaySFX("Town_BuildSettlement");
             GenerateTown(faction, unit.CurHex);
             unit.UnitStatus = UnitStatus.None;
             unit.ChangeStatusIcon();
@@ -658,6 +662,8 @@ public class GameManager : MonoBehaviour
         if (curUnit != null)
             curUnit.ToggleBorder(false, Color.green);
 
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Turn_End");
         year++;
         DialogManager.instance.ToggleAiMoveDialog(true);
 
@@ -744,6 +750,8 @@ public class GameManager : MonoBehaviour
 
     public void StartNewTurn()
     {
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Turn_Start");
         playerTurn = true;
         SelectPlayerFirstUnit();
         AccumulateStockAllTowns();
@@ -942,6 +950,10 @@ public class GameManager : MonoBehaviour
 
         if (playerUnit != null)
         {
+            // My Additional
+            AudioManager.Instance?.PlaySFX("Combat_Hit");
+            AudioManager.Instance?.PlaySFX(loser.UnitType == UnitType.Naval ? "Combat_ShipDestroyed" : "Combat_UnitDeath");
+            AudioManager.Instance?.PlaySFX(winner.Faction == playerFaction ? "Combat_Victory" : "Combat_Defeat");
             if (playerUnit.UnitType == UnitType.Naval)
                 DialogManager.instance.ShowNavalCombatResult(winner, loser);
             else
@@ -982,6 +994,12 @@ public class GameManager : MonoBehaviour
         // My Additional
         if (!CanStartCombat(attacker, defender)) return;
 
+        // My Additional
+        if (attacker.Faction == playerFaction || defender.Faction == playerFaction)
+        {
+            AudioManager.Instance?.PlaySFX("Combat_Start");
+            AudioManager.Instance?.PlaySFX(attacker.UnitType == UnitType.Naval ? "Combat_CannonFire" : attacker is LandUnit land && land.HasMusket ? "Combat_MusketFire" : "Combat_Melee");
+        }
         DialogManager.instance.CombatAnalysisInit(attacker, defender);
 
         if (attacker.Faction == playerFaction || defender.Faction == playerFaction)
@@ -1016,6 +1034,8 @@ public class GameManager : MonoBehaviour
 
         if (faction != null)
         {
+            // My Additional
+            AudioManager.Instance?.PlaySFX("Diplomacy_FirstContact");
             curForeignFaction = faction;
             DialogManager.instance.ToggleForeignDialog(true);
         }
@@ -1233,6 +1253,8 @@ public class GameManager : MonoBehaviour
             if (CheckIfHexAroundHasLand(hex))
             {
                 DialogManager.instance.ToggleNewLandEvent(true);
+                // My Additional
+                AudioManager.Instance?.PlaySFX("Explore_NewLand");
                 foundNewLand = true;
             }
         }
@@ -1243,6 +1265,8 @@ public class GameManager : MonoBehaviour
         if (firstTimeMakeLandfall == false && hex.HexType != HexType.Ocean)
         {
             DialogManager.instance.ToggleMakeLandfallEvent(true);
+            // My Additional
+            AudioManager.Instance?.PlaySFX("Explore_FirstLandfall");
             firstTimeMakeLandfall = true;
         }
     }

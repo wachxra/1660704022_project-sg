@@ -103,6 +103,7 @@ public class TownBuildings : MonoBehaviour
         if (sold <= 0) return;
         int priceBonus = exportProduct == 13 ? Bonus(BuildingKind.PrintingPress) : 0;
         town.Faction.Money += Mathf.FloorToInt(sold * stock.BidPrice * (1f + priceBonus / 100f));
+        if (GameManager.instance != null && town.Faction == GameManager.instance.PlayerFaction) AudioManager.Instance?.PlaySFX("Trade_AutoExport");
         w[exportProduct] -= sold;
         stock.Quantity += sold;
         EuropeManager.instance.UpdateEuropePrice(exportProduct);

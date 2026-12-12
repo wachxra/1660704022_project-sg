@@ -56,6 +56,7 @@ public class BuildingSlot : MonoBehaviour, IDropHandler
         var system = TownBuildings.For(town); system.Clean(work);
         if (work.workers.Contains(u) || work.workers.Count >= work.capacity) return;
         drag.QuitOldTerrainSlot();
+        AudioManager.Instance?.PlaySFX(TownBuildings.IsSpecialist(kind, u.LandUnitType) ? "Building_AssignSpecialist" : "Building_AssignWorker");
         work.workers.Add(u);
         u.UnitStatus = UnitStatus.WorkInField; u.DestinationHex = null;
         drag.IconParent = workerParent;
