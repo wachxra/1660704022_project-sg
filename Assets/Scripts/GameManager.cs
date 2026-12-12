@@ -174,6 +174,7 @@ public class GameManager : MonoBehaviour
         GenerateAllNativeUnits();
 
         // My Additional
+        if (tutorialPanel == null) tutorialPanel = TutorialPanel.Instance;
         if (tutorialPanel != null)
         {
             tutorialRunning = true;
@@ -182,6 +183,7 @@ public class GameManager : MonoBehaviour
             tutorialRunning = false;
             playerTurn = true;
         }
+        else Debug.LogWarning("Startup tutorial missing: assign Tutorial Panel in GameManager.", this);
         FinishStartupTutorial();
     }
 
