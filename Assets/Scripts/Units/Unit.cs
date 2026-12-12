@@ -213,6 +213,8 @@ public class Unit : MonoBehaviour, IPointerClickHandler
 
     public virtual void PrepareMoveToHex(Hex target) //Begin to move by RC or AI auto movement
     {
+        // My Additional
+        if (unitStatus == UnitStatus.WorkInField) return;
         //Debug.Log($"MoveCost-{target.MoveCost}");
         //Debug.Log($"UnitMovementP-{movePoint}");
 
@@ -271,6 +273,8 @@ public class Unit : MonoBehaviour, IPointerClickHandler
 
     public void AttackUnit(Hex target, Unit defender) //Begin to Attack
     {
+        // My Additional
+        if (unitStatus == UnitStatus.WorkInField) return;
         //Debug.Log($"MoveCost-{target.MoveCost}");
         //Debug.Log($"UnitMovementP-{movePoint}");
         //Debug.Log("Attack");

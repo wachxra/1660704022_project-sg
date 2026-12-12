@@ -25,21 +25,41 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     [SerializeField]
     private UIManager uiMgr;
 
+    // My Additional
+    private Vector3 originalLocalScale;
+    private bool scaleInitialized;
+
+    private void CaptureOriginalScale()
+    {
+        if (scaleInitialized) return;
+        originalLocalScale = transform.localScale;
+        scaleInitialized = true;
+    }
+
+    private void ApplySlotScale(Transform target)
+    {
+        CaptureOriginalScale();
+        var building = target != null ? target.GetComponentInParent<BuildingSlot>(true) : null;
+        transform.localScale = originalLocalScale * (building != null ? building.WorkerScale : 1f);
+    }
+
     void Awake()
     {
         uiMgr = UIManager.instance;
+        // My Additional
+        CaptureOriginalScale();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void OnPointerClick(PointerEventData eventData)
@@ -60,6 +80,8 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     {
         unitImage.sprite = landUnit.UnitSprite.sprite;
         this.landUnit = landUnit;
+        // My Additional
+        ApplySlotScale(transform.parent);
     }
 
     public void OnBeginDrag(PointerEventData eventData)
@@ -86,12 +108,22 @@ public class UnitDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         if (uiMgr.InEurope)
             return;
 
-        transform.SetParent(iconParent);
+        // My Additional
+        transform.SetParent(iconParent, false);
+        ApplySlotScale(iconParent);
         unitImage.raycastTarget = true;
     }
 
     public void QuitOldTerrainSlot()
     {
+        // My Additional
+        var town = GameManager.instance.CurTown;
+        if (town != null)
+        {
+            var buildings = town.GetComponent<TownBuildings>();
+            if (buildings != null) buildings.Remove(landUnit);
+            BuildingSlot.RefreshAll();
+        }
         if (terrainSlot != null)
         {
             terrainSlot.Hex.Labor = null;

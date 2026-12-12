@@ -162,13 +162,13 @@ public class UIManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void SetupHexSlots(Hex centerHex, Hex[] aroundHexes)
@@ -254,6 +254,9 @@ public class UIManager : MonoBehaviour
 
     public void ToggleTownPanel(bool show)
     {
+        // My Additional
+        foreach (var manager in townPanel.GetComponentsInChildren<BuildingManager>(true)) manager.CloseSelection();
+        foreach (var info in townPanel.GetComponentsInChildren<BuildingInformationPanel>(true)) info.Close();
         if (show == false)
         {
             DestroyOldUnitDrag();
@@ -268,6 +271,8 @@ public class UIManager : MonoBehaviour
 
     public void SetupCurrentTown(Hex curHex, Hex[] aroundHexes)
     {
+        // My Additional
+        foreach (var manager in townPanel.GetComponentsInChildren<BuildingManager>(true)) manager.CloseSelection();
         //Terrain
         SetupHexSlots(curHex, aroundHexes);
 
@@ -279,6 +284,8 @@ public class UIManager : MonoBehaviour
 
         //Working Workers
         SetupUnitDragWorkingInTerrain();
+        // My Additional
+        SetupBuildingWorkers();
         SetupYieldInTerrain();
 
         //Town Info
@@ -291,6 +298,15 @@ public class UIManager : MonoBehaviour
 
         //Text
         UpdateMoneyText();
+    }
+
+    // My Additional
+    private void SetupBuildingWorkers()
+    {
+        var town = GameManager.instance.CurTown;
+        if (town == null) return;
+        foreach (var slot in townPanel.GetComponentsInChildren<BuildingSlot>(true))
+            slot.Bind(town, unitDragPrefab, this);
     }
 
     private void SetupYieldInTerrain()
@@ -818,6 +834,8 @@ public class UIManager : MonoBehaviour
                 {
                     SetupUnitDragOutsideTown(GameManager.instance.CurTown.CurHex);
                     SetupUnitDragWorkingInTerrain();
+                    // My Additional
+                    SetupBuildingWorkers();
                 }
                 break;
         }

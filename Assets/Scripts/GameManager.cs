@@ -340,6 +340,8 @@ public class GameManager : MonoBehaviour
     {
         // My Additional
         if (unit == null || pendingDeadUnits.Contains(unit)) return;
+        // My Additional
+        if (unit.UnitStatus == UnitStatus.WorkInField) return;
         if (curUnit != null)
         {
             ClearToggleBorder(curUnit);
@@ -639,6 +641,8 @@ public class GameManager : MonoBehaviour
         foreach (Unit firstUnit in playerFaction.Units)
         {
             if (firstUnit == null || pendingDeadUnits.Contains(firstUnit)) continue;
+            // My Additional
+            if (firstUnit.UnitStatus == UnitStatus.WorkInField) continue;
             SelectPlayerUnit(firstUnit);
             CameraController.instance.MoveCamera(firstUnit.CurPos);
             break;

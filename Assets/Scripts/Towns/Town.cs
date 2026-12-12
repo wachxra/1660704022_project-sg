@@ -54,13 +54,13 @@ public class Town : MonoBehaviour, IPointerClickHandler
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void TownInit(GameManager gameMgr, Faction fact)
@@ -77,6 +77,9 @@ public class Town : MonoBehaviour, IPointerClickHandler
         {
             warehouse[i] += totalYieldThisTurn[i];
         }
+        // My Additional
+        var buildings = GetComponent<TownBuildings>();
+        if (buildings != null) buildings.Produce();
     }
 
     public void OnPointerClick(PointerEventData eventData)
