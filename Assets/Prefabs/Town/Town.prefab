@@ -212,13 +212,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TownBuildings
   buildings: []
-  constructionPoints: 0
-  educationPoints: 0
-  storagePoints: 0
-  defensePoints: 0
   exportProduct: 9
   exportReserve: 10
-  autoExport: 0
+  autoExport: 1
+  specialistMultiplier: 2
 --- !u!1 &5112192201204226452
 GameObject:
   m_ObjectHideFlags: 0

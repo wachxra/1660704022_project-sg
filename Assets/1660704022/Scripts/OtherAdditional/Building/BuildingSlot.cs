@@ -8,6 +8,7 @@ public class BuildingSlot : MonoBehaviour, IDropHandler
     [SerializeField] Transform workerParent;
     [SerializeField] int capacity = 3;
     [SerializeField] int rate = 3;
+    [SerializeField] bool useRecommendedRate = true;
     [SerializeField, Range(0.1f, 1f)] float workerScale = 0.6f;
     public float WorkerScale => Mathf.Clamp(workerScale, 0.1f, 1f);
     [SerializeField] bool available = true;
@@ -33,7 +34,7 @@ public class BuildingSlot : MonoBehaviour, IDropHandler
         if (workerParent == null) return;
         var system = TownBuildings.For(town);
         work = system.Get(kind);
-        work.capacity = Mathf.Max(0, capacity); work.rate = Mathf.Max(0, rate); work.enabled = available;
+        work.capacity = Mathf.Max(0, capacity); work.rate = useRecommendedRate ? TownBuildings.DefaultRate(kind) : Mathf.Max(0, rate); work.enabled = available;
         system.Clean(work);
         foreach (var unit in work.workers)
         {
