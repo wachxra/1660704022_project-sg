@@ -252,16 +252,43 @@ public class UIManager : MonoBehaviour
         }
     }
 
+    // My Additional
+    private void CloseBuildingPanels()
+    {
+        if (townPanel == null) return;
+        foreach (var manager in townPanel.GetComponentsInChildren<BuildingManager>(true)) manager.CloseSelection();
+        foreach (var info in townPanel.GetComponentsInChildren<BuildingInformationPanel>(true)) info.Close();
+    }
+
+    // My Additional
+    private void SwitchSubPanel(GameObject keep)
+    {
+        if (professionPanel != keep) { professionPanel.SetActive(false); currentSlot = null; }
+        if (orderPanel != keep) { orderPanel.SetActive(false); curLandUnit = null; curUnitIcon = null; }
+        if (purchaseShipPanel != keep) purchaseShipPanel.SetActive(false);
+        if (trainUnitPanel != keep) trainUnitPanel.SetActive(false);
+        blockImage.SetActive(keep == professionPanel || keep == orderPanel);
+    }
+
+    // My Additional
+    public void PrepareBuildingSelection()
+    {
+        SwitchSubPanel(null);
+    }
+
     public void ToggleTownPanel(bool show)
     {
         // My Additional
+        if (show && europePanel.activeSelf) ToggleEuropePanel(false);
+        SwitchSubPanel(null);
+        // My Additional
         foreach (var manager in townPanel.GetComponentsInChildren<BuildingManager>(true)) manager.CloseSelection();
         foreach (var info in townPanel.GetComponentsInChildren<BuildingInformationPanel>(true)) info.Close();
-        if (show == false)
+        if (show == false && townPanel.activeSelf)
         {
             DestroyOldUnitDrag();
             RemoveAllYieldIcons();
-            HideUnitWorkInTown(GameManager.instance.CurTown.CurHex);
+            if (GameManager.instance.CurTown != null) HideUnitWorkInTown(GameManager.instance.CurTown.CurHex);
             DestroyAllShipIcons();
             DisableAllCargoSlots(cargoSlots);
             DeleteAllCargoDragsInSlots(cargoSlots);
@@ -371,6 +398,10 @@ public class UIManager : MonoBehaviour
 
     public void SelectProfession(TerrainSlot slot)
     {
+        // My Additional
+        if (!townPanel.activeInHierarchy || slot == null) return;
+        CloseBuildingPanels();
+        SwitchSubPanel(professionPanel);
         currentSlot = slot;
 
         UpdateLabelQuestionText();
@@ -390,8 +421,10 @@ public class UIManager : MonoBehaviour
         blockImage.SetActive(false);
         professionPanel.SetActive(false);
 
-        if (currentSlot.Hex.YieldID == 0)
+        if (currentSlot != null && currentSlot.Hex.YieldID == 0)
             UpdateTotalFoodIcons();
+        // My Additional
+        currentSlot = null;
     }
 
     public void SetupParentSpacing(int n, Transform parent, int iconWidth, int parentWidth)
@@ -583,6 +616,8 @@ public class UIManager : MonoBehaviour
 
     public void ToggleEuropePanel(bool flag)
     {
+        // My Additional
+        SwitchSubPanel(null);
         if (flag == false)
         {
             DestroyAllShipsEuropeIcons();
@@ -592,7 +627,8 @@ public class UIManager : MonoBehaviour
         }
         else
         {
-            townPanel.SetActive(false);
+            // My Additional
+            if (townPanel.activeSelf) ToggleTownPanel(false);
             europePanel.SetActive(true);
             inEurope = true;
 
@@ -732,6 +768,12 @@ public class UIManager : MonoBehaviour
 
     public void TogglePurchasePanel(bool flag)
     {
+        // My Additional
+        if (flag)
+        {
+            if (!europePanel.activeInHierarchy) return;
+            SwitchSubPanel(purchaseShipPanel);
+        }
         purchaseShipPanel.SetActive(flag);
         // My Additional
         if (flag) TutorialPanel.Request(TutorialPanel.Topic.PurchaseShip);
@@ -763,8 +805,16 @@ public class UIManager : MonoBehaviour
 
     public void ToggleOrderPanel(bool flag)
     {
-        blockImage.SetActive(flag);
+        // My Additional
+        if (flag)
+        {
+            if (!townPanel.activeInHierarchy && !europePanel.activeInHierarchy) return;
+            CloseBuildingPanels();
+            SwitchSubPanel(orderPanel);
+        }
         orderPanel.SetActive(flag);
+        blockImage.SetActive(professionPanel.activeSelf || orderPanel.activeSelf);
+        if (!flag) { curLandUnit = null; curUnitIcon = null; }
         // My Additional
         if (flag) TutorialPanel.Request(TutorialPanel.Topic.OrderPanel);
     }
@@ -859,6 +909,12 @@ public class UIManager : MonoBehaviour
 
     public void ToggleTrainPanel(bool flag)
     {
+        // My Additional
+        if (flag)
+        {
+            if (!europePanel.activeInHierarchy) return;
+            SwitchSubPanel(trainUnitPanel);
+        }
         trainUnitPanel.SetActive(flag);
         // My Additional
         if (flag) TutorialPanel.Request(TutorialPanel.Topic.RecruitUnit);

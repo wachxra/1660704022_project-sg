@@ -103,6 +103,7 @@ public class BuildingManager : MonoBehaviour
     void Select(BuildingSlot slot)
     {
         if (slot == null || !slot.IsBoundToCurrentTown) return;
+        UIManager.instance?.PrepareBuildingSelection();
         foreach (var item in slots.Values)
             if (item != null) item.gameObject.SetActive(item == slot);
         AudioManager.Instance?.PlaySFX("Building_Select");

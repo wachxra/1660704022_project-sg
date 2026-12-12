@@ -63,12 +63,14 @@ public class MainMenu : MonoBehaviour
             ConfirmNewGame();
             return;
         }
+        // My Additional
+        if (settingsPanel != null) settingsPanel.SetActive(false);
         if (confirmNewGamePanel != null) confirmNewGamePanel.SetActive(true);
         else Debug.LogError("Confirm New Game Panel is not assigned.");
     }
     public void ConfirmNewGame() { /* My Additional */ AudioManager.Instance?.PlaySFX("UI_Confirm"); SaveManager.Pending = null; Settings.playerNationId = 0; SceneManager.LoadScene(nextScene); }
     public void LoadGame() { /* My Additional */ AudioManager.Instance?.PlaySFX(SaveManager.HasSave ? "UI_LoadGame" : "UI_Error"); SaveManager.LoadGame(); }
-    public void OpenSettings() { /* My Additional */ AudioManager.Instance?.PlaySFX("UI_PanelOpen"); if (settingsPanel != null) settingsPanel.SetActive(true); }
+    public void OpenSettings() { /* My Additional */ AudioManager.Instance?.PlaySFX("UI_PanelOpen"); if (confirmNewGamePanel != null) confirmNewGamePanel.SetActive(false); if (settingsPanel != null) settingsPanel.SetActive(true); }
     public void Back() { if (settingsPanel != null) settingsPanel.SetActive(false); if (confirmNewGamePanel != null) confirmNewGamePanel.SetActive(false); }
     public void ExitGame() { Application.Quit(); }
 }
