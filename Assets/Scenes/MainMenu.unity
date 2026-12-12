@@ -2081,6 +2081,12 @@ MonoBehaviour:
   - keyId: Production_NoResource
     clip: {fileID: 8300000, guid: 06d5c1eef2de39f43b61ecca86ae4392, type: 3}
     volume: 1
+  - keyId: TutorialPanel_Open
+    clip: {fileID: 8300000, guid: 5c573939effe3d94eb62370bd0bd31e7, type: 3}
+    volume: 1
+  - keyId: TutorialPanel_Close
+    clip: {fileID: 8300000, guid: 630e3db1fc3a2dc42b34baf464c98ff0, type: 3}
+    volume: 1
   sceneMusic:
   - sceneName: MainMenu
     bgmKeyId: MainMenu_BGM

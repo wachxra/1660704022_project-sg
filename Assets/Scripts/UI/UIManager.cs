@@ -152,6 +152,11 @@ public class UIManager : MonoBehaviour
     private UnitDrag curUnitIcon; //current land Unit icon a player has selected
     public UnitDrag CurUnitIcon { get { return curUnitIcon; } set { curUnitIcon = value; } }
 
+    // My Additional
+    [SerializeField] private Button townRecruitButton;
+    [SerializeField, Min(1)] private int townRecruitFoodCost = 100;
+    [SerializeField] private TMPro.TMP_Text townRecruitCostText;
+
     public static UIManager instance;
 
     void Awake()
@@ -168,7 +173,40 @@ public class UIManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        // My Additional
+        if (townRecruitButton != null) townRecruitButton.interactable = CanRecruitTownColonist();
+        if (townRecruitCostText != null && GameManager.instance != null)
+            townRecruitCostText.text = NationalTraits.RecruitCost(GameManager.instance.PlayerFaction, townRecruitFoodCost) + " Food";
+    }
 
+    // My Additional
+    private bool CanRecruitTownColonist()
+    {
+        var g = GameManager.instance;
+        if (g == null || !g.PlayerTurn || TutorialPanel.Blocking || inEurope ||
+            townPanel == null || !townPanel.activeInHierarchy || g.PlayerFaction == null ||
+            (DialogManager.instance != null && DialogManager.instance.TutorialDialogOpen)) return false;
+        var town = g.CurTown;
+        return town != null && town.Faction == g.PlayerFaction && town.CurHex != null &&
+            town.Warehouse != null && town.Warehouse.Length > 0 &&
+            town.Warehouse[0] >= NationalTraits.RecruitCost(town.Faction, townRecruitFoodCost) &&
+            g.LandUnitData != null && System.Array.Exists(g.LandUnitData, d => d != null && d.landUnitType == LandUnitType.FreeColonists);
+    }
+
+    // My Additional
+    public void RecruitTownColonist()
+    {
+        if (!CanRecruitTownColonist() || unitDragPrefab == null || outsideTownParent == null ||
+            unitDragPrefab.GetComponent<UnitDrag>() == null) return;
+        var g = GameManager.instance;
+        var unit = g.RecruitTownColonist(g.CurTown, NationalTraits.RecruitCost(g.PlayerFaction, townRecruitFoodCost));
+        if (unit == null) { AudioManager.Instance?.PlaySFX("UI_Error"); return; }
+        GameObject icon = Instantiate(unitDragPrefab, outsideTownParent.transform);
+        allUnitDrags.Add(icon);
+        icon.GetComponent<UnitDrag>().UnitInit(unit);
+        SetupStockSlots(g.CurTown.CurHex);
+        if (townRecruitButton != null) townRecruitButton.interactable = CanRecruitTownColonist();
+        AudioManager.Instance?.PlaySFX("Unit_Train");
     }
 
     public void SetupHexSlots(Hex centerHex, Hex[] aroundHexes)

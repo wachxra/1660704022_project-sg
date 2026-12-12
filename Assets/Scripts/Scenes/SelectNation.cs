@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using TMPro;
 
 public class SelectNation : MonoBehaviour
 {
@@ -24,6 +25,8 @@ public class SelectNation : MonoBehaviour
 
     // My Additional
     [SerializeField] private Button backButton;
+    [SerializeField] private GameObject nationInformationPanel;
+    [SerializeField] private TMP_Text nationInformationText;
     [SerializeField] private string mainMenuScene = "MainMenu";
 
     // My Additional
@@ -31,6 +34,7 @@ public class SelectNation : MonoBehaviour
     {
         if (backButton != null)
             backButton.onClick.AddListener(Back);
+        RefreshNationInformation();
     }
 
     // My Additional
@@ -52,11 +56,21 @@ public class SelectNation : MonoBehaviour
     {
         // My Additional
         AudioManager.Instance?.PlaySFX("UI_SelectNation");
+        if (i < 0 || i >= 5 || leaderSprites == null || i >= leaderSprites.Length) return;
         index = i;
         Settings.playerNationId = index;
 
         if (leaderSprites[index] != null)
             leaderImage.sprite = leaderSprites[index];
+        // My Additional
+        RefreshNationInformation();
+    }
+
+    // My Additional
+    private void RefreshNationInformation()
+    {
+        if (nationInformationText != null) nationInformationText.text = NationalTraits.Description(index);
+        if (nationInformationPanel != null) nationInformationPanel.SetActive(true);
     }
 
     public void StartGame()

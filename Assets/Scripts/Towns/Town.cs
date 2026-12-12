@@ -78,7 +78,8 @@ public class Town : MonoBehaviour, IPointerClickHandler
     {
         for (int i = 0; i < 16; i++)
         {
-            warehouse[i] += totalYieldThisTurn[i];
+            // My Additional
+            warehouse[i] += totalYieldThisTurn[i] + Mathf.RoundToInt(Mathf.Max(0, totalYieldThisTurn[i]) * NationalTraits.TerrainPercent(Faction) / 100f);
         }
         // My Additional
         if (GameManager.instance != null && Faction == GameManager.instance.PlayerFaction)

@@ -98,8 +98,9 @@ public class LandUnit : Unit
         flagSprite.sprite = fact.ShieldIcon;
 
         unitName = data.unitName;
-        movePointMax = data.movePointMax;
-        movePoint = data.movePointMax;
+        // My Additional
+        movePointMax = data.movePointMax + NationalTraits.LandMovement(fact);
+        movePoint = movePointMax;
         strength = data.strength;
         visualRange = data.visualRange;
         unitSprite.sprite = data.unitIcon;

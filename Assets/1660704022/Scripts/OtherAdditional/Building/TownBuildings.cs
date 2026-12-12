@@ -104,7 +104,7 @@ public class TownBuildings : MonoBehaviour
         if (stock == null || stock.BidPrice <= 0) return;
         int sold = Mathf.Min(Bonus(BuildingKind.CustomHouse), Mathf.Max(0, w[exportProduct] - Mathf.Max(0, exportReserve)));
         if (sold <= 0) return;
-        int priceBonus = exportProduct == 13 ? Bonus(BuildingKind.PrintingPress) : 0;
+        int priceBonus = (exportProduct == 13 ? Bonus(BuildingKind.PrintingPress) : 0) + NationalTraits.TradePercent(town.Faction);
         int moneyBefore = town.Faction.Money;
         town.Faction.Money += Mathf.FloorToInt(sold * stock.BidPrice * (1f + priceBonus / 100f));
         if (GameManager.instance != null && town.Faction == GameManager.instance.PlayerFaction) AudioManager.Instance?.PlaySFX("Trade_AutoExport");
@@ -119,7 +119,7 @@ public class TownBuildings : MonoBehaviour
         int batches = Bonus(kind) / perBatch;
         int requestedBatches = batches;
         int discount = Mathf.Clamp(Bonus(BuildingKind.Warehouse), 0, 90);
-        int school = Bonus(BuildingKind.Schoolhouse);
+        int school = Bonus(BuildingKind.Schoolhouse) + NationalTraits.ProductionPercent(GetComponent<Town>().Faction);
         while (batches > 0)
         {
             int cost = Mathf.CeilToInt(batches * amount * (100 - discount) / 100f);

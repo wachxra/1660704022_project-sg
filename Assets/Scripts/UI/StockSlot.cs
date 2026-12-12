@@ -71,7 +71,8 @@ public class StockSlot : MonoBehaviour, IDropHandler
             uiMgr.UpdateCargoSlots(cargoDrag.Ship, uiMgr.CargoSlotsEurope);
             //Sell to market
             gameMgr.PlayerFaction.Money +=
-                cargoDrag.Cargo.Quantity * EUMgr.EuropeStocks[productId].BidPrice;
+                Mathf.FloorToInt(cargoDrag.Cargo.Quantity * EUMgr.EuropeStocks[productId].BidPrice *
+                    (1f + NationalTraits.TradePercent(gameMgr.PlayerFaction) / 100f));
 
             uiMgr.UpdateMoneyEuropeText();
 

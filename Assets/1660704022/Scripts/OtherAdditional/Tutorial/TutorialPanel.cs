@@ -30,6 +30,7 @@ public class TutorialPanel : MonoBehaviour
     void ClearSession()
     {
         queue.Clear(); activeTopics.Clear(); current = null; index = 0;
+        if (opened) AudioManager.Instance?.PlaySFX("TutorialPanel_Close");
         opened = false; completed = null;
         if (panelRoot) panelRoot.SetActive(false);
     }
@@ -65,7 +66,7 @@ public class TutorialPanel : MonoBehaviour
         if (callback == null) while (queue.Count > 0) AppendTopic(queue.Dequeue(), valid);
         if (valid.Count == 0) return false;
         current = valid.ToArray(); completed = callback; index = 0; opened = true;
-        panelRoot.transform.SetAsLastSibling(); panelRoot.SetActive(true); Refresh(); return true;
+        panelRoot.transform.SetAsLastSibling(); panelRoot.SetActive(true); AudioManager.Instance?.PlaySFX("TutorialPanel_Open"); Refresh(); return true;
     }
     void AppendQueuedTopics()
     {
@@ -81,6 +82,6 @@ public class TutorialPanel : MonoBehaviour
         while (queue.Count > 0) if (Open(queue.Dequeue(), null)) break;
     }
     public void Previous() { if (opened && index > 0) { index--; Refresh(); } }
-    public void Next() { if (!opened) return; AppendQueuedTopics(); if (index + 1 < current.Length) { index++; Refresh(); return; } foreach (var id in activeTopics) seen.Add(id.ToString()); activeTopics.Clear(); opened = false; panelRoot.SetActive(false); var callback = completed; completed = null; callback?.Invoke(); }
+    public void Next() { if (!opened) return; AppendQueuedTopics(); if (index + 1 < current.Length) { index++; Refresh(); return; } foreach (var id in activeTopics) seen.Add(id.ToString()); activeTopics.Clear(); opened = false; panelRoot.SetActive(false); AudioManager.Instance?.PlaySFX("TutorialPanel_Close"); var callback = completed; completed = null; callback?.Invoke(); }
     void Refresh() { pageImage.sprite = current[index]; pageImage.enabled = true; if (pageNumberText) pageNumberText.text = $"{index + 1} / {current.Length}"; previousButton.interactable = index > 0; }
 }

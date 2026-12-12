@@ -600,6 +600,37 @@ public class GameManager : MonoBehaviour
         faction.Units.Add(unit);
     }
 
+    // My Additional
+    public LandUnit RecruitTownColonist(Town town, int foodCost)
+    {
+        if (!playerTurn || TutorialPanel.Blocking || town == null || town != curTown ||
+            playerFaction == null || town.Faction != playerFaction || town.CurHex == null ||
+            town.Warehouse == null || town.Warehouse.Length == 0 || foodCost < 1 ||
+            town.Warehouse[0] < foodCost || landUnitPrefab == null || landUnitData == null)
+            return null;
+        if (DialogManager.instance != null && DialogManager.instance.TutorialDialogOpen) return null;
+
+        LandUnitData data = System.Array.Find(landUnitData, d => d != null && d.landUnitType == LandUnitType.FreeColonists);
+        if (data == null || landUnitPrefab.GetComponent<LandUnit>() == null) return null;
+
+        Hex hex = town.CurHex;
+        bool anotherVisible = hex.UnitsInHex.Exists(u => u != null && u.Faction == playerFaction &&
+            u.UnitType == UnitType.Land && u.gameObject.activeInHierarchy && u.UnitStatus != UnitStatus.WorkInField);
+        GameObject obj = Instantiate(landUnitPrefab, hex.Pos, Quaternion.identity, playerFaction.UnitParent);
+        LandUnit unit = obj.GetComponent<LandUnit>();
+        unit.UnitInit(this, UIManager.instance, playerFaction, data);
+        unit.SetupPosition(hex);
+        unit.Visible = true;
+        unit.ShowHideSprite(true);
+        unit.ToggleBorder(false, Color.green);
+        unit.ChangeStatusIcon();
+        playerFaction.Units.Add(unit);
+        if (!hex.UnitsInHex.Contains(unit)) hex.UnitsInHex.Add(unit);
+        obj.SetActive(!anotherVisible);
+        town.Warehouse[0] -= foodCost;
+        return unit;
+    }
+
     private void GenerateAllNativeUnits()
     {
         for (int i = 5; i < factions.Length; i++)
