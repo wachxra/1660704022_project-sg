@@ -2687,11 +2687,11 @@ RectTransform:
   - {fileID: 868321653}
   - {fileID: 709106001}
   - {fileID: 616892765}
+  - {fileID: 638945319}
   - {fileID: 1367631184}
   - {fileID: 1906666015}
   - {fileID: 1716314638}
   - {fileID: 188587030}
-  - {fileID: 638945319}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -3144,7 +3144,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1098245280}
   m_Direction: 2
   m_Value: 0
-  m_Size: 1
+  m_Size: 0.99999624
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -3500,7 +3500,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.0009367903}
+  m_AnchoredPosition: {x: 0, y: 0.00026044744}
   m_SizeDelta: {x: 0, y: 715}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1344004149
