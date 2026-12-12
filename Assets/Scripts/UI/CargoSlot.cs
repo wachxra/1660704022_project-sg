@@ -68,6 +68,7 @@ public class CargoSlot : MonoBehaviour, IDropHandler
 
         // My Additional
         int audioQuantityBefore = stockDrag.Cargo.Quantity;
+        int moneyBefore = gameMgr.PlayerFaction.Money;
         int cargoLeft = ship.AddCargo(holdId, stockDrag.Cargo);
 
         if (uiMgr.InEurope)
@@ -86,6 +87,7 @@ public class CargoSlot : MonoBehaviour, IDropHandler
 
         // My Additional
         if (audioQuantityBefore > cargoLeft) AudioManager.Instance?.PlaySFX(uiMgr.InEurope ? "Trade_Buy" : "Trade_LoadCargo");
+        if (uiMgr.InEurope && gameMgr.PlayerFaction.Money < moneyBefore) AudioManager.Instance?.PlaySFX("Trade_GoldSpend");
         stockDrag.Cargo.Quantity = cargoLeft;
     }
 }

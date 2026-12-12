@@ -30,6 +30,14 @@ public class DialogManager : MonoBehaviour
 
     }
 
+    // My Additional
+    private void SetDialogActive(GameObject panel, bool active)
+    {
+        bool closing = panel.activeSelf && !active;
+        panel.SetActive(active);
+        if (closing) AudioManager.Instance?.PlaySFX("Event_DialogClose");
+    }
+
     #region Naval Dialog
     public void GoToEuropeQuestion()
     {
@@ -39,18 +47,18 @@ public class DialogManager : MonoBehaviour
 
     public void YesGoToEurope()
     {
-        dialogs[0].gameObject.SetActive(false);
+        SetDialogActive(dialogs[0].gameObject, false);
         EuropeManager.instance.AllowToGoToEurope();
     }
 
     public void NoGoToEurope()
     {
-        dialogs[0].gameObject.SetActive(false);
+        SetDialogActive(dialogs[0].gameObject, false);
     }
 
     public void ToggleNavalDialog(bool flag)
     {
-        dialogs[0].gameObject.SetActive(flag);
+        SetDialogActive(dialogs[0].gameObject, flag);
     }
 
     public void ShowNavalCombatResult(Unit winner, Unit loser)
@@ -73,7 +81,7 @@ public class DialogManager : MonoBehaviour
     #region Army Dialog
     public void ToggleArmyDialog(bool flag)
     {
-        dialogs[2].gameObject.SetActive(flag);
+        SetDialogActive(dialogs[2].gameObject, flag);
     }
 
     public void WhetherToDeclareWarOnNation()
@@ -125,7 +133,7 @@ public class DialogManager : MonoBehaviour
     #region Foreign Dialog
     public void ToggleForeignDialog(bool flag)
     {
-        dialogs[3].gameObject.SetActive(flag);
+        SetDialogActive(dialogs[3].gameObject, flag);
 
         if (flag)
             dialogs[3].DialogFactionIntroInit(GameManager.instance.CurForeignFaction);
@@ -139,7 +147,11 @@ public class DialogManager : MonoBehaviour
         GameManager.instance.CurForeignFaction.AtPeaceWithPlayer = flag;
 
         if (flag)
+        {
+            // My Additional
+            AudioManager.Instance?.PlaySFX("Diplomacy_MakePeace");
             ToggleForeignDialog(false);
+        }
         else
             dialogs[3].ThisMeansWar(GameManager.instance.CurForeignFaction);
     }
@@ -148,7 +160,7 @@ public class DialogManager : MonoBehaviour
     #region Scout Dialog
     public void ToggleScoutDialog(bool flag)
     {
-        dialogs[4].gameObject.SetActive(flag);
+        SetDialogActive(dialogs[4].gameObject, flag);
     }
 
     public void ShowScoutCombatResult(Unit winner, Unit loser)
@@ -167,7 +179,7 @@ public class DialogManager : MonoBehaviour
     #region King Dialog
     public void ToggleKingDialog(bool flag)
     {
-        dialogs[5].gameObject.SetActive(flag);
+        SetDialogActive(dialogs[5].gameObject, flag);
     }
 
     public void ShowFirstKingQuestDialogText()
@@ -182,7 +194,7 @@ public class DialogManager : MonoBehaviour
     #region Colony Dialog
     public void ToggleColonyDialog(bool flag)
     {
-        dialogs[6].gameObject.SetActive(flag);
+        SetDialogActive(dialogs[6].gameObject, flag);
     }
 
     public void ShowColonyClearLandText()
@@ -219,7 +231,7 @@ public class DialogManager : MonoBehaviour
     #region Trade Dialog
     public void ToggleTradeDialog(bool flag)
     {
-        dialogs[7].gameObject.SetActive(flag);
+        SetDialogActive(dialogs[7].gameObject, flag);
     }
 
     public void PriceChangeNotification(int id, int newPrice)
@@ -238,7 +250,7 @@ public class DialogManager : MonoBehaviour
     #region Religious Dialog
     public void ToggleReligiousDialog(bool flag)
     {
-        dialogs[8].gameObject.SetActive(flag);
+        SetDialogActive(dialogs[8].gameObject, flag);
     }
 
     public void ImmigrantsNotification(int id)
@@ -264,7 +276,7 @@ public class DialogManager : MonoBehaviour
     {
         // My Additional
         if (dialogs == null || dialogs.Length <= 9 || dialogs[9] == null) return;
-        dialogs[9].gameObject.SetActive(flag);
+        SetDialogActive(dialogs[9].gameObject, flag);
     }
     #endregion
 

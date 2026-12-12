@@ -60,6 +60,8 @@ public class StockSlot : MonoBehaviour, IDropHandler
         if (cargoDrag.Cargo.ProductID != productId)
             return;
 
+        // My Additional
+        int moneyBefore = gameMgr.PlayerFaction.Money;
         UpdateQuantityStock(cargoDrag.Cargo.Quantity);
 
         cargoDrag.RemoveCargoListFromShip();
@@ -87,6 +89,7 @@ public class StockSlot : MonoBehaviour, IDropHandler
 
         // My Additional
         if (cargoDrag.Cargo.Quantity > 0) AudioManager.Instance?.PlaySFX(uiMgr.InEurope ? "Trade_Sell" : "Trade_UnloadCargo");
+        if (uiMgr.InEurope && gameMgr.PlayerFaction.Money > moneyBefore) AudioManager.Instance?.PlaySFX("Trade_GoldGain");
         Destroy(obj);
     }
 

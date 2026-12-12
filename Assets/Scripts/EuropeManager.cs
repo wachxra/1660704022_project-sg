@@ -81,6 +81,8 @@ public class EuropeManager : MonoBehaviour
         curShip.CurHex.UnitsInHex.Remove(curShip);
         curShip.CurHex = null;
         curShip.gameObject.SetActive(false);
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Ship_Departure");
     }
 
     public void UpdateShipInTransitTurn()
@@ -177,6 +179,8 @@ public class EuropeManager : MonoBehaviour
         // My Additional
         AudioManager.Instance?.PlaySFX("Ship_ToNewWorld");
         shipsInEurope.Remove(ship);
+        // My Additional
+        AudioManager.Instance?.PlaySFX("Ship_Departure");
 
         UIManager.instance.UpdateIconsFromEuropeToNewWorld();
     }

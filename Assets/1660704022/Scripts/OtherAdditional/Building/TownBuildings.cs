@@ -80,13 +80,16 @@ public class TownBuildings : MonoBehaviour
         return n;
     }
     public int Bonus(BuildingKind kind) { return EffectiveWorkers(kind) * Mathf.Max(0, Get(kind).rate); }
+    private bool IsPlayerTown => GameManager.instance != null && GetComponent<Town>().Faction == GameManager.instance.PlayerFaction;
     public void Produce()
     {
         var town = GetComponent<Town>(); var w = town.Warehouse;
         if (w == null || w.Length < 16) return;
         int terrain = Bonus(BuildingKind.TownHall);
         for (int i = 0; i < 16; i++) w[i] += Mathf.RoundToInt(Mathf.Max(0, town.TotalYieldThisTurn[i]) * terrain / 100f);
-        w[0] += Bonus(BuildingKind.Church) + Bonus(BuildingKind.Dock);
+        int foodBonus = Bonus(BuildingKind.Church) + Bonus(BuildingKind.Dock);
+        w[0] += foodBonus;
+        if (IsPlayerTown && foodBonus > 0) AudioManager.Instance?.PlaySFX("Production_Complete");
         Recipe(BuildingKind.Blacksmith, 14, 1, 6, 1);
         Recipe(BuildingKind.Carpenter, 13, 2, 5, 3);
         Recipe(BuildingKind.FurTrader, 12, 2, 4, 3);
@@ -102,8 +105,10 @@ public class TownBuildings : MonoBehaviour
         int sold = Mathf.Min(Bonus(BuildingKind.CustomHouse), Mathf.Max(0, w[exportProduct] - Mathf.Max(0, exportReserve)));
         if (sold <= 0) return;
         int priceBonus = exportProduct == 13 ? Bonus(BuildingKind.PrintingPress) : 0;
+        int moneyBefore = town.Faction.Money;
         town.Faction.Money += Mathf.FloorToInt(sold * stock.BidPrice * (1f + priceBonus / 100f));
         if (GameManager.instance != null && town.Faction == GameManager.instance.PlayerFaction) AudioManager.Instance?.PlaySFX("Trade_AutoExport");
+        if (IsPlayerTown && town.Faction.Money > moneyBefore) AudioManager.Instance?.PlaySFX("Trade_GoldGain");
         w[exportProduct] -= sold;
         stock.Quantity += sold;
         EuropeManager.instance.UpdateEuropePrice(exportProduct);
@@ -112,6 +117,7 @@ public class TownBuildings : MonoBehaviour
     {
         var w = GetComponent<Town>().Warehouse;
         int batches = Bonus(kind) / perBatch;
+        int requestedBatches = batches;
         int discount = Mathf.Clamp(Bonus(BuildingKind.Warehouse), 0, 90);
         int school = Bonus(BuildingKind.Schoolhouse);
         while (batches > 0)
@@ -123,9 +129,15 @@ public class TownBuildings : MonoBehaviour
                 w[input] -= cost;
                 if (input2 >= 0) w[input2] -= cost2;
                 w[output] += Mathf.RoundToInt(batches * perBatch * (1f + school / 100f));
+                if (IsPlayerTown)
+                {
+                    AudioManager.Instance?.PlaySFX("Production_Complete");
+                    if (batches < requestedBatches) AudioManager.Instance?.PlaySFX("Production_NoResource");
+                }
                 return;
             }
             batches--;
         }
+        if (IsPlayerTown && requestedBatches > 0) AudioManager.Instance?.PlaySFX("Production_NoResource");
     }
 }

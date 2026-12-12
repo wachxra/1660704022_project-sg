@@ -71,11 +71,30 @@ public class Town : MonoBehaviour, IPointerClickHandler
         townSprite.sprite = fact.TownIcon;
     }
 
+    // My Additional
+    private int productionAudioCursor;
+
     public void AccumulateToWarehouse()
     {
         for (int i = 0; i < 16; i++)
         {
             warehouse[i] += totalYieldThisTurn[i];
+        }
+        // My Additional
+        if (GameManager.instance != null && Faction == GameManager.instance.PlayerFaction)
+        {
+            string[] keys = { "Production_Food", "Production_Sugar", "Production_Tobacco", "Production_Cotton", "Production_Fur", "Production_Lumber", "Production_IronOre", "Production_Silver" };
+            bool produced = false;
+            for (int offset = 0; offset < keys.Length; offset++)
+            {
+                int i = (productionAudioCursor + offset) % keys.Length;
+                if (totalYieldThisTurn[i] <= 0) continue;
+                AudioManager.Instance?.PlaySFX(keys[i]);
+                productionAudioCursor = (i + 1) % keys.Length;
+                produced = true;
+                break;
+            }
+            if (produced) AudioManager.Instance?.PlaySFX("Production_Complete");
         }
         // My Additional
         var buildings = GetComponent<TownBuildings>();

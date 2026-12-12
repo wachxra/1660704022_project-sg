@@ -1060,7 +1060,11 @@ public class GameManager : MonoBehaviour
     public bool CheckShipPriceAndMoney(int i)
     {
         if (playerFaction.Money < navalUnitData[i].price)
+        {
+            // My Additional
+            AudioManager.Instance?.PlaySFX("Trade_NotEnoughGold");
             return false;
+        }
         else
             return true;
     }
@@ -1068,12 +1072,18 @@ public class GameManager : MonoBehaviour
     public void PayShipPrice(int i)
     {
         playerFaction.Money -= navalUnitData[i].price;
+        // My Additional
+        if (navalUnitData[i].price > 0) AudioManager.Instance?.PlaySFX("Trade_GoldSpend");
     }
 
     public bool CheckLandUnitPriceAndMoney(int i)
     {
         if (playerFaction.Money < landUnitData[i].price)
+        {
+            // My Additional
+            AudioManager.Instance?.PlaySFX("Trade_NotEnoughGold");
             return false;
+        }
         else
             return true;
     }
@@ -1097,6 +1107,8 @@ public class GameManager : MonoBehaviour
     public void PayUnitPrice(int i)
     {
         playerFaction.Money -= landUnitData[i].price;
+        // My Additional
+        if (landUnitData[i].price > 0) AudioManager.Instance?.PlaySFX("Trade_GoldSpend");
     }
 
     public void CheckIfPassengerReadyToBoardShip(NavalUnit ship, Hex hex, Faction faction)
