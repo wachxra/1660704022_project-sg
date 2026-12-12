@@ -2399,7 +2399,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -2419,7 +2419,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -5473,7 +5473,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -5493,7 +5493,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -12974,7 +12974,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -12994,7 +12994,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -13778,7 +13778,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -13798,7 +13798,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -15895,7 +15895,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -15915,7 +15915,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -18995,7 +18995,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -19015,7 +19015,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -25650,7 +25650,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -25670,7 +25670,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -26237,7 +26237,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -26257,7 +26257,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -26896,7 +26896,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -26916,7 +26916,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -29826,7 +29826,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -29846,7 +29846,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -31056,7 +31056,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -31076,7 +31076,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -35848,6 +35848,7 @@ MonoBehaviour:
   curUnitIcon: {fileID: 0}
   townRecruitButton: {fileID: 1922209933}
   townRecruitFoodCost: 20
+  townRecruitCostText: {fileID: 0}
 --- !u!114 &1472359759
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36100,7 +36101,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -36120,7 +36121,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -39491,7 +39492,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -39511,7 +39512,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -43298,7 +43299,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -43318,7 +43319,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -44746,7 +44747,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -44766,7 +44767,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -50935,7 +50936,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSize
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontStyle
@@ -50955,7 +50956,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontSizeBase
-      value: 35
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5211337425425153722, guid: 989f12513c0db9240b9c9de828ff488a, type: 3}
       propertyPath: m_fontColor32.rgba
