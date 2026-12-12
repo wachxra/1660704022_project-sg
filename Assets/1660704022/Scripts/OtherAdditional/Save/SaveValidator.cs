@@ -41,6 +41,26 @@ public static class SaveValidator
             Require(!u.listed || u.cell >= 0, "unit cell");
             if (g != null) Require(Index(u.data, u.naval ? g.NavalUnitData.Length : g.LandUnitData.Length), "unit data");
         }
+        var buildingWorkers = new HashSet<int>();
+        var terrainWorkers = new HashSet<int>();
+        foreach (var c in s.cells) if (c.labor >= 0) terrainWorkers.Add(c.labor);
+        foreach (var t in s.towns)
+        {
+            var b = t.buildingState;
+            if (b == null) continue;
+            Require(b.entries != null && Index(b.exportProduct, 16) && b.exportReserve >= 0 && b.specialistMultiplier >= 1, "building settings");
+            var kinds = new HashSet<BuildingKind>();
+            foreach (var entry in b.entries)
+            {
+                Require(entry != null && Enum.IsDefined(typeof(BuildingKind), entry.kind) && kinds.Add(entry.kind) && entry.capacity >= 0 && entry.rate >= 0 && entry.workers != null, "building entry");
+                foreach (int i in entry.workers)
+                {
+                    Require(Index(i, s.units.Count) && buildingWorkers.Add(i) && !terrainWorkers.Contains(i), "building worker reference");
+                    var u = s.units[i];
+                    Require(!u.naval && u.faction == t.faction && u.cell == t.cell && u.status == UnitStatus.WorkInField && u.ship == -1, "building worker state");
+                }
+            }
+        }
         var passengers = new HashSet<int>();
         for (int i = 0; i < s.units.Count; i++)
         {

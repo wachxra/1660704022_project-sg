@@ -25,7 +25,31 @@ public static class SaveManager
     [Serializable] public class Cell { public int data, terrain, forest, cost, yield, labor, town; public int[] resources; public bool hasForest, river, special, visible, dark, fog; }
     [Serializable] public class People { public int money; public bool met, peace; }
     [Serializable] public class Pawn { public int faction, data, cell, destination, strength, move, ship, tools, muskets, horses; public Vector2 position; public bool naval, active, visible, sprite, listed, armed, musket, horse; public UnitStatus status; public List<Cargo> cargo; public int[] passengers; }
-    [Serializable] public class Settlement { public int faction, cell, cross, bell; public int[] warehouse, production; }
+    [Serializable] public class Settlement { public int faction, cell, cross, bell; public int[] warehouse, production; public BuildingState buildingState; }
+    [Serializable] public class BuildingState { public int exportProduct, exportReserve, specialistMultiplier; public bool autoExport; public List<BuildingEntry> entries = new List<BuildingEntry>(); }
+    [Serializable] public class BuildingEntry { public BuildingKind kind; public int capacity, rate; public bool enabled; public int[] workers; }
+    private static BuildingState CaptureBuildings(Town town, List<Unit> units)
+    {
+        var system = town.GetComponent<TownBuildings>();
+        if (system == null) return null;
+        var state = new BuildingState { exportProduct = system.exportProduct, exportReserve = system.exportReserve, specialistMultiplier = system.specialistMultiplier, autoExport = system.autoExport };
+        foreach (var b in system.buildings)
+        {
+            system.Clean(b);
+            state.entries.Add(new BuildingEntry { kind = b.kind, capacity = b.capacity, rate = b.rate, enabled = b.enabled, workers = b.workers.Select(u => units.IndexOf(u)).ToArray() });
+        }
+        return state;
+    }
+    private static void RestoreBuildings(Town town, BuildingState state, List<Unit> units)
+    {
+        if (state == null) return;
+        var system = TownBuildings.For(town);
+        system.exportProduct = state.exportProduct; system.exportReserve = state.exportReserve;
+        system.specialistMultiplier = state.specialistMultiplier; system.autoExport = state.autoExport;
+        system.buildings.Clear();
+        foreach (var b in state.entries)
+            system.buildings.Add(new BuildingWork { kind = b.kind, capacity = b.capacity, rate = b.rate, enabled = b.enabled, workers = b.workers.Select(i => (LandUnit)units[i]).ToList() });
+    }
     [Serializable] public class Transit { public int unit, turns; }
     public static State Pending;
     public static bool Restored;
@@ -75,7 +99,7 @@ public static class SaveManager
             foreach (var f in g.Factions)
             {
                 s.factions.Add(new People { money = f.Money, met = f.MetByPlayer, peace = f.AtPeaceWithPlayer });
-                foreach (var t in f.Towns) s.towns.Add(new Settlement { faction = Array.IndexOf(g.Factions, f), cell = CellId(t.CurHex), cross = t.CrossNum, bell = t.BellNum, warehouse = t.Warehouse, production = t.TotalYieldThisTurn });
+                foreach (var t in f.Towns) s.towns.Add(new Settlement { faction = Array.IndexOf(g.Factions, f), cell = CellId(t.CurHex), cross = t.CrossNum, bell = t.BellNum, warehouse = t.Warehouse, production = t.TotalYieldThisTurn, buildingState = CaptureBuildings(t, units) });
             }
             foreach (var u in units)
             {
@@ -129,6 +153,7 @@ public static class SaveManager
             u.gameObject.SetActive(p.active);
         }
         for (int i = 0; i < s.cells.Count; i++) if (s.cells[i].labor >= 0) At(g, i).Labor = units[s.cells[i].labor];
+        for (int i = 0; i < restoredTowns.Count; i++) RestoreBuildings(restoredTowns[i], s.towns[i].buildingState, units);
         var e = EuropeManager.instance; e.EuropeStocks = s.stocks; e.ShipsInEurope = s.ships.Where(i => i >= 0).Select(i => (NavalUnit)units[i]).ToList(); e.LandUnitsInEurope = s.immigrants.Where(i => i >= 0).Select(i => (LandUnit)units[i]).ToList();
         e.ShipsToEurope = s.toEurope.Where(t => t.unit >= 0).Select(t => new ShipInTransit((NavalUnit)units[t.unit], t.turns)).ToList(); e.ShipsFromEurope = s.fromEurope.Where(t => t.unit >= 0).Select(t => new ShipInTransit((NavalUnit)units[t.unit], t.turns)).ToList();
         Restored = true;

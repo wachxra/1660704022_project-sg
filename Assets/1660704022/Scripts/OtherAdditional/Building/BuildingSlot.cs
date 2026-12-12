@@ -9,8 +9,8 @@ public class BuildingSlot : MonoBehaviour, IDropHandler
     [SerializeField] int capacity = 3;
     [SerializeField] int rate = 3;
     [SerializeField] bool useRecommendedRate = true;
-    [SerializeField, Range(0.1f, 1f)] float workerScale = 0.6f;
-    public float WorkerScale => Mathf.Clamp(workerScale, 0.1f, 1f);
+    [SerializeField, Range(0.1f, 3f)] float workerScale = 0.6f;
+    public float WorkerScale => Mathf.Clamp(workerScale, 0.1f, 3f);
     [SerializeField] bool available = true;
     [SerializeField] TMP_Text countText;
     [SerializeField] GameObject workerStatusIcon;
