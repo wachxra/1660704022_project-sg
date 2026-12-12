@@ -228,6 +228,8 @@ public class Hex : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        // My Additional
+        if (TutorialPanel.Blocking) return;
         if (eventData.button == PointerEventData.InputButton.Right)
         {
             // My Additional

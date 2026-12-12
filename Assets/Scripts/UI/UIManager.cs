@@ -267,6 +267,8 @@ public class UIManager : MonoBehaviour
             DeleteAllCargoDragsInSlots(cargoSlots);
         }
         townPanel.SetActive(show);
+        // My Additional
+        if (show) { TutorialPanel.Request(TutorialPanel.Topic.TownOverview); TutorialPanel.Request(TutorialPanel.Topic.TerrainWorkers); TutorialPanel.Request(TutorialPanel.Topic.TownStock); }
     }
 
     public void SetupCurrentTown(Hex curHex, Hex[] aroundHexes)
@@ -602,6 +604,8 @@ public class UIManager : MonoBehaviour
             SetupUnitDragInEuropePort();
             SetupStockSlotsEurope();
             UpdateMoneyEuropeText();
+            // My Additional
+            TutorialPanel.Request(TutorialPanel.Topic.EuropeOverview);
         }
     }
 
@@ -713,6 +717,8 @@ public class UIManager : MonoBehaviour
     {
         SetupCargoSlot(ship, cargoSlots);
         UpdateCargoSlots(ship, cargoSlots);
+        // My Additional
+        if (ship != null) { TutorialPanel.Request(TutorialPanel.Topic.TownPort); TutorialPanel.Request(TutorialPanel.Topic.CargoTransfer); }
     }
 
     //Setup selected ship's cargo slot in Europe
@@ -720,11 +726,15 @@ public class UIManager : MonoBehaviour
     {
         SetupCargoSlot(ship, cargoSlotsEurope);
         UpdateCargoSlots(ship, cargoSlotsEurope);
+        // My Additional
+        if (ship != null) { TutorialPanel.Request(TutorialPanel.Topic.EuropeTrading); TutorialPanel.Request(TutorialPanel.Topic.ReturnToNewWorld); }
     }
 
     public void TogglePurchasePanel(bool flag)
     {
         purchaseShipPanel.SetActive(flag);
+        // My Additional
+        if (flag) TutorialPanel.Request(TutorialPanel.Topic.PurchaseShip);
     }
 
     public void AddNewShipInEurope(int i)
@@ -755,11 +765,14 @@ public class UIManager : MonoBehaviour
     {
         blockImage.SetActive(flag);
         orderPanel.SetActive(flag);
+        // My Additional
+        if (flag) TutorialPanel.Request(TutorialPanel.Topic.OrderPanel);
     }
 
     public void CheckShipArriveWithPassenger(Hex hex)
     {
-        foreach (Unit unit in hex.UnitsInHex)
+        // My Additional
+        foreach (Unit unit in new List<Unit>(hex.UnitsInHex))
         {
             if (unit.UnitType == UnitType.Naval)
             {
@@ -847,6 +860,8 @@ public class UIManager : MonoBehaviour
     public void ToggleTrainPanel(bool flag)
     {
         trainUnitPanel.SetActive(flag);
+        // My Additional
+        if (flag) TutorialPanel.Request(TutorialPanel.Topic.RecruitUnit);
     }
 
     public void CreateUnitDragInEuropePort(int i) //Map with Train Each Unit Button

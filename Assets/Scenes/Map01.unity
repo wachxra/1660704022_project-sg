@@ -575,8 +575,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 10}
-  m_SizeDelta: {x: 1500, y: 650}
+  m_AnchoredPosition: {x: 0, y: -23.052902}
+  m_SizeDelta: {x: 1500, y: 716.1058}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &34685031
 MonoBehaviour:
@@ -1963,7 +1963,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &91963969
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1990,7 +1990,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 91963968}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -2891,7 +2891,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &140527444
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2918,7 +2918,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 140527443}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -4772,23 +4772,87 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialPanel
   panelRoot: {fileID: 285380293}
-  pages:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  pages: []
+  tutorialGroups:
+  - tutorialId: 0
+    pages:
+    - {fileID: 21300000, guid: ed43bbd9191eb0f4fb6cbe9c34468dc1, type: 3}
+    - {fileID: 21300000, guid: 22b3d7311422d104d9e83a4eae289ef4, type: 3}
+    - {fileID: 21300000, guid: 5c407e4d703bc2047aaff4317211f10c, type: 3}
+  - tutorialId: 1
+    pages:
+    - {fileID: 21300000, guid: 7ce76ac4327e7a142894c3660f906989, type: 3}
+  - tutorialId: 2
+    pages:
+    - {fileID: 21300000, guid: 764dec19ba5af464db60937a973a72e3, type: 3}
+  - tutorialId: 3
+    pages:
+    - {fileID: 21300000, guid: bb95faf8599634346b9934bbe3f81afc, type: 3}
+    - {fileID: 21300000, guid: b8f2d93222f1a134685015ad58475de3, type: 3}
+  - tutorialId: 4
+    pages:
+    - {fileID: 21300000, guid: 3832f31f798f39242b24e821da13831a, type: 3}
+  - tutorialId: 5
+    pages:
+    - {fileID: 21300000, guid: 362677ece17bf0142b89ad1c67c4d510, type: 3}
+  - tutorialId: 6
+    pages:
+    - {fileID: 21300000, guid: 54f9b29b8ec0cf04db01509088184116, type: 3}
+    - {fileID: 21300000, guid: 7c7f0d786a6d23149916678c5d39d576, type: 3}
+  - tutorialId: 7
+    pages:
+    - {fileID: 21300000, guid: 088ba3da9fc45224590447f89af7d858, type: 3}
+  - tutorialId: 8
+    pages:
+    - {fileID: 21300000, guid: bda184a1f32c09745a02e5609e9a0d8d, type: 3}
+  - tutorialId: 9
+    pages:
+    - {fileID: 21300000, guid: 0fa70705a958d13448dbec1127a2242a, type: 3}
+  - tutorialId: 10
+    pages:
+    - {fileID: 21300000, guid: a51d889ed272e634f9413f734cb5edb1, type: 3}
+  - tutorialId: 11
+    pages:
+    - {fileID: 21300000, guid: 1132efd048cfa64498148dfb30076e86, type: 3}
+  - tutorialId: 12
+    pages:
+    - {fileID: 21300000, guid: c6f55a8af5a0e274b835319b89e1e494, type: 3}
+  - tutorialId: 13
+    pages:
+    - {fileID: 21300000, guid: 890ccd63880a20941afa5c5f8326e877, type: 3}
+  - tutorialId: 14
+    pages:
+    - {fileID: 21300000, guid: 6cfc09bb46f7a3b4fb2e903c4e8ad415, type: 3}
+  - tutorialId: 15
+    pages: []
+  - tutorialId: 16
+    pages:
+    - {fileID: 21300000, guid: f94416902085e4d48b86632589c06c7a, type: 3}
+  - tutorialId: 17
+    pages:
+    - {fileID: 21300000, guid: 9a420e0686c328245bd969f6a2d4f183, type: 3}
+    - {fileID: 21300000, guid: 9380a20e38e3c3a4a908e78cee5e9078, type: 3}
+  - tutorialId: 18
+    pages:
+    - {fileID: 21300000, guid: cc2b7a8938930634c9984fcf2e60fe7b, type: 3}
+    - {fileID: 21300000, guid: 8edc408e57225b840a4567df28b0b3ac, type: 3}
+  - tutorialId: 19
+    pages:
+    - {fileID: 21300000, guid: a991c390fd56fac46b8462ce15e317dc, type: 3}
+  - tutorialId: 20
+    pages:
+    - {fileID: 21300000, guid: d45a000d8bc1bd84e8e778d53bccff62, type: 3}
+  - tutorialId: 21
+    pages:
+    - {fileID: 21300000, guid: 0e038b7afd6468e4cbbb685d87d73bb0, type: 3}
+  - tutorialId: 22
+    pages:
+    - {fileID: 21300000, guid: 5bcba4d871f06b44aae8c73952499443, type: 3}
+  - tutorialId: 23
+    pages: []
+  - tutorialId: 24
+    pages:
+    - {fileID: 21300000, guid: 9cbba022dea1408448098dee24aa53dc, type: 3}
   pageImage: {fileID: 34685031}
   pageNumberText: {fileID: 1891356944}
   previousButton: {fileID: 1781580038}
@@ -4810,7 +4874,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &223118885
 RectTransform:
   m_ObjectHideFlags: 0
@@ -4837,7 +4901,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 223118884}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -7385,7 +7449,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &293670225
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7412,7 +7476,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 293670224}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -7581,7 +7645,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 558740842}
+  statusImage: {fileID: 558740844}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &310199867
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7663,7 +7730,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &311911011
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7690,7 +7757,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 311911010}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -10189,7 +10256,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 293670224}
+  statusImage: {fileID: 293670226}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &431590251
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10491,7 +10561,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 991590196}
+  statusImage: {fileID: 991590198}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &448746667
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11489,7 +11562,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 902022768}
+  statusImage: {fileID: 902022770}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &495772865
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12587,7 +12663,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &558050956
 RectTransform:
   m_ObjectHideFlags: 0
@@ -12614,7 +12690,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 558050955}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -12662,7 +12738,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &558740843
 RectTransform:
   m_ObjectHideFlags: 0
@@ -12689,7 +12765,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 558740842}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -14965,7 +15041,11 @@ MonoBehaviour:
         m_SelectedSource:
           rid: -2
         m_Provider2DCache:
-          rid: -2
+          rid: 8450895020170936403
+    - rid: 8450895020170936403
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0
@@ -17507,7 +17587,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &731098742
 RectTransform:
   m_ObjectHideFlags: 0
@@ -17534,7 +17614,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 731098741}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -17719,7 +17799,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &747670468
 RectTransform:
   m_ObjectHideFlags: 0
@@ -17746,7 +17826,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 747670467}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -21054,7 +21134,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &902022769
 RectTransform:
   m_ObjectHideFlags: 0
@@ -21081,7 +21161,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 902022768}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -21640,7 +21720,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 91963968}
+  statusImage: {fileID: 91963970}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &916091089
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21722,7 +21805,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &916121949
 RectTransform:
   m_ObjectHideFlags: 0
@@ -21749,7 +21832,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 916121948}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -22263,7 +22346,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 1586133824}
+  statusImage: {fileID: 1586133826}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &929933235
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23598,7 +23684,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 1294027570}
+  statusImage: {fileID: 1294027572}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &963960438
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24313,7 +24402,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &991590197
 RectTransform:
   m_ObjectHideFlags: 0
@@ -24340,7 +24429,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 991590196}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -26387,7 +26476,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 140527443}
+  statusImage: {fileID: 140527445}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &1066236411
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28544,7 +28636,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 747670467}
+  statusImage: {fileID: 747670469}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &1204616313
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30207,7 +30302,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1294027571
 RectTransform:
   m_ObjectHideFlags: 0
@@ -30234,7 +30329,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1294027570}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -31413,7 +31508,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 223118884}
+  statusImage: {fileID: 223118886}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &1332208502
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31761,7 +31859,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1340077495
 RectTransform:
   m_ObjectHideFlags: 0
@@ -31788,7 +31886,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1340077494}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -33700,7 +33798,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 1340077494}
+  statusImage: {fileID: 1340077496}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &1438055906
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35634,7 +35735,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 558050955}
+  statusImage: {fileID: 558050957}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &1487172304
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37040,7 +37144,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1586133825
 RectTransform:
   m_ObjectHideFlags: 0
@@ -37067,7 +37171,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1586133824}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -38183,7 +38287,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 1731830045}
+  statusImage: {fileID: 1731830047}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &1613194878
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38927,7 +39034,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 731098741}
+  statusImage: {fileID: 731098743}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &1642123966
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40702,7 +40812,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1731830046
 RectTransform:
   m_ObjectHideFlags: 0
@@ -40729,7 +40839,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1731830045}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -42520,7 +42630,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 916121948}
+  statusImage: {fileID: 916121950}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &1824510037
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43923,7 +44036,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1891356943
 RectTransform:
   m_ObjectHideFlags: 0
@@ -49393,7 +49506,10 @@ MonoBehaviour:
   workerScale: 1.25
   available: 1
   countText: {fileID: 0}
-  workerStatusIcon: {fileID: 311911010}
+  statusImage: {fileID: 311911012}
+  workerStatusSprite: {fileID: 21300000, guid: 19a3a810ec1043742b0ed9b4f19c73b1, type: 3}
+  specialistStatusSprite: {fileID: 21300000, guid: 7c896e9cb6d339d4a811cbd14421d6a4, type: 3}
+  mixedStatusSprite: {fileID: 21300000, guid: 9060a855b3055824a987bdb6ab25f850, type: 3}
 --- !u!114 &2043756736
 MonoBehaviour:
   m_ObjectHideFlags: 0

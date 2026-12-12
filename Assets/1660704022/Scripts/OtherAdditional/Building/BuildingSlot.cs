@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 using TMPro;
 
 public class BuildingSlot : MonoBehaviour, IDropHandler
@@ -13,17 +14,36 @@ public class BuildingSlot : MonoBehaviour, IDropHandler
     public float WorkerScale => Mathf.Clamp(workerScale, 0.1f, 3f);
     [SerializeField] bool available = true;
     [SerializeField] TMP_Text countText;
-    [SerializeField] GameObject workerStatusIcon;
+    [SerializeField] Image statusImage;
+    [SerializeField] Sprite workerStatusSprite;
+    [SerializeField] Sprite specialistStatusSprite;
+    [SerializeField] Sprite mixedStatusSprite;
     public bool IsBoundToCurrentTown => town != null && work != null && GameManager.instance != null && GameManager.instance.CurTown == town;
     public void RefreshStatus()
     {
-        if (workerStatusIcon == null) return;
-        bool occupied = false;
+        bool hasWorker = false;
+        bool hasSpecialist = false;
         if (IsBoundToCurrentTown)
         {
-            occupied = work.workers.Exists(unit => unit != null && unit.CurHex == town.CurHex && unit.Faction == town.Faction && unit.UnitStatus == UnitStatus.WorkInField && !GameManager.instance.IsPendingDeath(unit));
+            foreach (var unit in work.workers)
+            {
+                if (unit == null || unit.CurHex != town.CurHex || unit.Faction != town.Faction || unit.UnitStatus != UnitStatus.WorkInField || GameManager.instance.IsPendingDeath(unit)) continue;
+                if (TownBuildings.IsSpecialist(kind, unit.LandUnitType)) hasSpecialist = true;
+                else hasWorker = true;
+            }
         }
-        if (workerStatusIcon.activeSelf != occupied) workerStatusIcon.SetActive(occupied);
+        if (statusImage == null) return;
+
+        Sprite selectedSprite = null;
+        if (hasWorker && hasSpecialist)
+            selectedSprite = mixedStatusSprite;
+        else if (hasSpecialist)
+            selectedSprite = specialistStatusSprite;
+        else if (hasWorker)
+            selectedSprite = workerStatusSprite;
+
+        statusImage.sprite = selectedSprite;
+        statusImage.enabled = selectedSprite != null;
     }
     public BuildingKind Kind => kind;
     Town town;

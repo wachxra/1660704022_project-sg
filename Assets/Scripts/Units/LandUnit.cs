@@ -220,10 +220,15 @@ public class LandUnit : Unit
 
     public void BoardingShip(NavalUnit ship)
     {
-        ship.Passengers.Add(this);
+        // My Additional
+        if (ship == null || transportShip == ship) return;
+        if (transportShip != null) transportShip.Passengers.Remove(this);
+        if (!ship.Passengers.Contains(this)) ship.Passengers.Add(this);
         transportShip = ship;
         gameObject.transform.parent = ship.PassengerParent.transform;
         unitStatus = UnitStatus.OnBoard;
+        // My Additional
+        ship.SynchronizePassengers(ship.CurHex);
         // My Additional
         if (faction == gameMgr.PlayerFaction) AudioManager.Instance?.PlaySFX("Unit_BoardShip");
     }

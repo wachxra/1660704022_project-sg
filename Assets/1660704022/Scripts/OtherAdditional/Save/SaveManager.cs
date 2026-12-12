@@ -14,6 +14,7 @@ public static class SaveManager
         public string menuScene;
         public string scene;
         public bool found, landed;
+        public string[] completedTutorials;
         public List<Cell> cells = new List<Cell>();
         public List<People> factions = new List<People>();
         public List<Pawn> units = new List<Pawn>();
@@ -88,6 +89,7 @@ public static class SaveManager
             if (g.HasPendingActions()) return;
             var e = EuropeManager.instance;
             var s = new State { oceanEdge = g.OceanEdgeIndex, nation = Settings.playerNationId, turn = g.GameTurn, year = g.Year, scene = SceneManager.GetActiveScene().name, found = g.FoundNewLand, landed = g.FirstTimeMakeLandfall, stocks = e.EuropeStocks };
+            s.completedTutorials = TutorialPanel.Capture();
             var towns = g.Factions.SelectMany(f => f.Towns).ToList();
             var units = g.Factions.SelectMany(f => f.Units).Where(u => u != null).ToList();
             foreach (var h in g.AllHexes)
@@ -156,6 +158,9 @@ public static class SaveManager
         for (int i = 0; i < restoredTowns.Count; i++) RestoreBuildings(restoredTowns[i], s.towns[i].buildingState, units);
         var e = EuropeManager.instance; e.EuropeStocks = s.stocks; e.ShipsInEurope = s.ships.Where(i => i >= 0).Select(i => (NavalUnit)units[i]).ToList(); e.LandUnitsInEurope = s.immigrants.Where(i => i >= 0).Select(i => (LandUnit)units[i]).ToList();
         e.ShipsToEurope = s.toEurope.Where(t => t.unit >= 0).Select(t => new ShipInTransit((NavalUnit)units[t.unit], t.turns)).ToList(); e.ShipsFromEurope = s.fromEurope.Where(t => t.unit >= 0).Select(t => new ShipInTransit((NavalUnit)units[t.unit], t.turns)).ToList();
+        foreach (var ship in units.OfType<NavalUnit>())
+            ship.SynchronizePassengers(ship.CurHex);
+        TutorialPanel.Restore(s.completedTutorials);
         Restored = true;
         g.PlayerTurn = true;
         var first = g.PlayerFaction.Units.FirstOrDefault(u => u.gameObject.activeInHierarchy && u.CurHex != null && u.UnitStatus != UnitStatus.Hidden && u.UnitStatus != UnitStatus.OnBoard);

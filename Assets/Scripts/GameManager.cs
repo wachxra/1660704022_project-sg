@@ -163,6 +163,8 @@ public class GameManager : MonoBehaviour
             return;
         }
         SaveManager.Restored = false;
+        // My Additional
+        TutorialPanel.ResetNewGame();
         DetermineOcean();
         GenerateAllHexes();
 
@@ -196,7 +198,7 @@ public class GameManager : MonoBehaviour
     void Update()
     {
         // My Additional
-        if (tutorialRunning || Keyboard.current == null) return;
+        if (tutorialRunning || TutorialPanel.Blocking || Keyboard.current == null) return;
 
         if (Keyboard.current.iKey.wasPressedThisFrame)
             ToggleHexText();
@@ -384,6 +386,10 @@ public class GameManager : MonoBehaviour
 
         HideOtherLandUnits(curUnit);
         FocusPlayerUnit(curUnit);
+        // My Additional
+        if (unit is LandUnit && unit.Faction == playerFaction && unit.CurHex != null && unit.UnitStatus != UnitStatus.OnBoard)
+            foreach (var ship in playerFaction.Units)
+                if (ship is NavalUnit && ship.CurHex != null && CheckIfHexIsAdjacent(unit.CurHex, ship.CurHex)) { TutorialPanel.Request(TutorialPanel.Topic.BoardingShip); break; }
         //Debug.Log(curUnit);
     }
 
@@ -627,6 +633,8 @@ public class GameManager : MonoBehaviour
             // My Additional
             if (faction == playerFaction) AudioManager.Instance?.PlaySFX("Town_BuildSettlement");
             GenerateTown(faction, unit.CurHex);
+            // My Additional
+            if (faction == playerFaction) TutorialPanel.Request(TutorialPanel.Topic.EnterTown);
             unit.UnitStatus = UnitStatus.None;
             unit.ChangeStatusIcon();
         }
@@ -825,7 +833,7 @@ public class GameManager : MonoBehaviour
     public void EuropePanel()
     {
         // My Additional
-        if (tutorialRunning) return;
+        if (tutorialRunning || TutorialPanel.Blocking) return;
         UIManager.instance.CheckEuropePanel();
     }
 
@@ -858,7 +866,15 @@ public class GameManager : MonoBehaviour
 
         Debug.Log($"Position: {hex.Pos}");
 
+        // My Additional
+        if (ship.CurHex != null) ship.CurHex.UnitsInHex.RemoveAll(u => u == ship);
         ship.SetupPosition(hex);
+        ship.UnitStatus = UnitStatus.None;
+        ship.IsMoving = false;
+        ship.TargetHex = null;
+        ship.DestinationHex = null;
+        if (!hex.UnitsInHex.Contains(ship)) hex.UnitsInHex.Add(ship);
+        ship.SynchronizePassengers(hex);
         ship.gameObject.SetActive(true);
         ship.gameObject.transform.position = ship.CurPos;
 
@@ -875,7 +891,9 @@ public class GameManager : MonoBehaviour
         if (!playerFaction.Units.Contains(ship))
         {
             Debug.Log("New Ship");
-            GenerateEuropeanShip(playerFaction, y);
+            // My Additional
+            playerFaction.Units.Add(ship);
+            MoveEuropeanShip(ship);
         }
         else
         {
@@ -1137,7 +1155,7 @@ public class GameManager : MonoBehaviour
     {
         List<Unit> unitsToRemove = new List<Unit>();
 
-        foreach (Unit unit in hex.UnitsInHex)
+        foreach (Unit unit in new List<Unit>(hex.UnitsInHex))
         {
             if (unit.UnitType == UnitType.Land && unit.UnitStatus == UnitStatus.ToBoard)
             {
@@ -1146,7 +1164,7 @@ public class GameManager : MonoBehaviour
                     LandUnit landUnit = (LandUnit)unit;
                     landUnit.BoardingShip(ship);
                     landUnit.gameObject.SetActive(false);
-                    unitsToRemove.Add(unit);
+                    // My Additional: passenger remains registered at the ship hex.
                 }
             }
         }
@@ -1162,8 +1180,17 @@ public class GameManager : MonoBehaviour
             //ArriveAtPort
             unit.UnitStatus = UnitStatus.None;
             unit.ChangeStatusIcon();
-            gameObject.transform.parent = faction.UnitParent.transform;
+            // My Additional
+            if (unit.CurHex != null) unit.CurHex.UnitsInHex.RemoveAll(u => u == unit);
+            unit.transform.SetParent(faction.UnitParent.transform, true);
+            unit.SetupPosition(hex);
+            unit.transform.position = hex.Pos;
             unit.TransportShip = null;
+            unit.IsMoving = false;
+            unit.TargetHex = null;
+            unit.DestinationHex = null;
+            if (!hex.UnitsInHex.Contains(unit)) hex.UnitsInHex.Add(unit);
+            unit.gameObject.SetActive(false);
         }
         ship.Passengers.Clear();
     }

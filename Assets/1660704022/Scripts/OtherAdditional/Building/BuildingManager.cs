@@ -108,6 +108,10 @@ public class BuildingManager : MonoBehaviour
         AudioManager.Instance?.PlaySFX("Building_Select");
         AudioManager.Instance?.PlaySFX(ProductionPreview(slot.Kind));
         selectedSlot = slot;
+        TutorialPanel.Request(TutorialPanel.Topic.BuildingWorkers);
+        TutorialPanel.Request(TutorialPanel.Topic.Specialists);
+        TutorialPanel.Request(TutorialPanel.Topic.ProductionChain);
+        if (slot.Kind == BuildingKind.CustomHouse) TutorialPanel.Request(TutorialPanel.Topic.AutoExport);
         slot.Refresh();
         if (informationPanel != null) informationPanel.Show(GetInformationSprite(slot.Kind));
         if (backButton != null) backButton.gameObject.SetActive(true);

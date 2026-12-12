@@ -74,16 +74,8 @@ public class NavalUnit : Unit
     {
         base.StayOnHex(hex);
 
-        foreach (LandUnit passenger in passengers)
-        {
-            //Remove passenger from old ocean hex
-            passenger.CurHex.UnitsInHex.Remove(passenger);
-            //Add passenger to new ocean hex
-            hex.UnitsInHex.Add(passenger);
-
-            passenger.CurHex = hex;
-            passenger.CurPos = hex.Pos;
-        }
+        // My Additional
+        SynchronizePassengers(hex);
 
         gameMgr.CheckUnmetFaction(this);
 
@@ -94,6 +86,28 @@ public class NavalUnit : Unit
 
         if (destinationHex != null)
             CheckMoveToDestination();
+    }
+
+    // My Additional
+    public void SynchronizePassengers(Hex hex)
+    {
+        foreach (LandUnit passenger in passengers)
+        {
+            if (passenger == null) continue;
+            if (passenger.CurHex != null)
+                passenger.CurHex.UnitsInHex.RemoveAll(u => u == passenger);
+            passenger.TransportShip = this;
+            passenger.UnitStatus = UnitStatus.OnBoard;
+            passenger.IsMoving = false;
+            passenger.TargetHex = null;
+            passenger.DestinationHex = null;
+            passenger.transform.SetParent(PassengerParent.transform, true);
+            passenger.CurHex = hex;
+            passenger.CurPos = hex != null ? hex.Pos : CurPos;
+            passenger.transform.position = passenger.CurPos;
+            if (hex != null) hex.UnitsInHex.Add(passenger);
+            passenger.gameObject.SetActive(false);
+        }
     }
 
     public int AddCargo(int id, Cargo newCargo)

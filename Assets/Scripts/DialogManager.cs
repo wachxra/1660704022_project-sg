@@ -13,6 +13,9 @@ public class DialogManager : MonoBehaviour
 
     public static DialogManager instance;
 
+    // My Additional
+    public bool TutorialDialogOpen { get { if (dialogs != null) foreach (var d in dialogs) if (d != null && d.gameObject.activeInHierarchy) return true; if (eventPanels != null) foreach (var p in eventPanels) if (p != null && p.activeInHierarchy) return true; return false; } }
+
     void Awake()
     {
         instance = this;
@@ -43,6 +46,8 @@ public class DialogManager : MonoBehaviour
     {
         dialogs[0].gameObject.SetActive(true);
         dialogs[0].DialogGoToEuropeInit(dialogData[0]);
+        // My Additional
+        TutorialPanel.Request(TutorialPanel.Topic.TravelToEurope);
     }
 
     public void YesGoToEurope()
@@ -136,7 +141,11 @@ public class DialogManager : MonoBehaviour
         SetDialogActive(dialogs[3].gameObject, flag);
 
         if (flag)
+        {
             dialogs[3].DialogFactionIntroInit(GameManager.instance.CurForeignFaction);
+            // My Additional
+            TutorialPanel.Request(TutorialPanel.Topic.Diplomacy);
+        }
         else
             GameManager.instance.CurForeignFaction = null;
     }
@@ -200,6 +209,8 @@ public class DialogManager : MonoBehaviour
     public void ShowColonyClearLandText()
     {
         ToggleColonyDialog(true);
+        // My Additional
+        TutorialPanel.Request(TutorialPanel.Topic.PioneerCommands);
         string text = "You must build a settlement on cleared land or hill, not forest or mountain. Press <color=yellow>P</color> to clear forest.";
         dialogs[6].ShowNotiText(text);
     }
@@ -225,6 +236,8 @@ public class DialogManager : MonoBehaviour
         // My Additional
         AudioManager.Instance?.PlaySFX("Event_Notification");
         dialogs[6].NotifyAboutBuildingSettlement();
+        // My Additional
+        TutorialPanel.Request(TutorialPanel.Topic.PioneerCommands);
     }
     #endregion
 
@@ -261,6 +274,8 @@ public class DialogManager : MonoBehaviour
         AudioManager.Instance?.PlaySFX("Event_Immigration");
         string unitName = GameManager.instance.LandUnitData[id].unitName;
         dialogs[8].NotifyAboutImmigrantsWaiting(unitName);
+        // My Additional
+        TutorialPanel.Request(TutorialPanel.Topic.Immigration);
     }
     #endregion
 
@@ -270,6 +285,8 @@ public class DialogManager : MonoBehaviour
         // My Additional
         if (dialogs == null || dialogs.Length <= 9 || dialogs[9] == null) return;
         dialogs[9].DialogCombatAnalysisInit(ourUnit, enemyUnit);
+        // My Additional
+        if (ourUnit.Faction == GameManager.instance.PlayerFaction || enemyUnit.Faction == GameManager.instance.PlayerFaction) TutorialPanel.Request(TutorialPanel.Topic.Combat);
     }
 
     public void ToggleCombatPanel(bool flag)
@@ -284,11 +301,16 @@ public class DialogManager : MonoBehaviour
     public void ToggleNewLandEvent(bool flag)
     {
         eventPanels[0].SetActive(flag);
+        // My Additional
+        if (flag) TutorialPanel.Request(TutorialPanel.Topic.Exploration);
     }
 
     public void ToggleMakeLandfallEvent(bool flag)
     {
         eventPanels[1].SetActive(flag);
+        // My Additional
+        if (flag) TutorialPanel.Request(TutorialPanel.Topic.Landfall);
+        if (flag) TutorialPanel.Request(TutorialPanel.Topic.PioneerCommands);
     }
     #endregion
 }

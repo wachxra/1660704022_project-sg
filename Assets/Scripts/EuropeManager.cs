@@ -80,6 +80,8 @@ public class EuropeManager : MonoBehaviour
         GameManager.instance.LeaveSeenFogAroundUnit(curShip);
         curShip.CurHex.UnitsInHex.Remove(curShip);
         curShip.CurHex = null;
+        // My Additional
+        curShip.SynchronizePassengers(null);
         curShip.gameObject.SetActive(false);
         // My Additional
         AudioManager.Instance?.PlaySFX("Ship_Departure");
@@ -102,8 +104,13 @@ public class EuropeManager : MonoBehaviour
                 //Passenger arrives Europe
                 foreach (LandUnit passenger in shipInTransit.Ship.Passengers)
                 {
+                    // My Additional
                     passenger.UnitStatus = UnitStatus.None;
-                    landUnitsInEurope.Add(passenger);
+                    passenger.TransportShip = null;
+                    passenger.transform.SetParent(passenger.Faction.UnitParent.transform, true);
+                    passenger.CurHex = null;
+                    passenger.gameObject.SetActive(false);
+                    if (!landUnitsInEurope.Contains(passenger)) landUnitsInEurope.Add(passenger);
                 }
                 shipInTransit.Ship.Passengers.Clear();
             }
@@ -179,6 +186,10 @@ public class EuropeManager : MonoBehaviour
         // My Additional
         AudioManager.Instance?.PlaySFX("Ship_ToNewWorld");
         shipsInEurope.Remove(ship);
+        // My Additional
+        if (ship.CurHex != null) ship.CurHex.UnitsInHex.RemoveAll(u => u == ship);
+        ship.CurHex = null;
+        ship.SynchronizePassengers(null);
         // My Additional
         AudioManager.Instance?.PlaySFX("Ship_Departure");
 
